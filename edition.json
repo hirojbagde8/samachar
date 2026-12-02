@@ -1,0 +1,472 @@
+{
+  "date": "2026-12-02",
+  "edition": 2,
+  "updated": "2026-12-02T05:55:00+05:30",
+  "stories": [
+    {
+      "id": "india-delimitation-passes",
+      "cat": "india",
+      "title": "The Two-Thirds Line",
+      "headline": "Lok Sabha passes delimitation amendment by 363 votes to 166, linking new seats to the women's quota",
+      "sub": "Two companion bills clear by voice vote; the Rajya Sabha takes up the package on Wednesday",
+      "dek": "Eight months after a defeat in April, a different result.",
+      "body": [
+        "The Lok Sabha on Tuesday passed the Constitution (132nd Amendment) Bill by 363 votes to 166, clearing the special two-thirds majority it needed. Two companion bills, on delimitation and on Union Territories, went through by voice vote. Together they tie a fresh redrawing of constituencies to reserving a third of seats for women. A similar amendment fell short in April.",
+        "The amendment raises the Lok Sabha's maximum strength to 850, gives every state and Union Territory 50% more seats and lifts the cap on assembly size from 500 to 650. It also extends the freeze on how seats are shared between states until 2051. INDIA bloc parties voted against the package, while the DMK backed it. The Rajya Sabha debates it on Wednesday."
+      ],
+      "points": [
+        "Vote: 363 for, 166 against",
+        "Lok Sabha cap rises to 850 seats",
+        "Inter-state seat freeze extended to 2051"
+      ],
+      "source": "LiveLaw",
+      "url": "https://www.livelaw.in/top-stories/delimitation-lok-sabha-passes-constitution-132nd-amendment-bill-by-363-166-560828"
+    },
+    {
+      "id": "world-hormuz-mines",
+      "cat": "world",
+      "title": "Mines in the Strait",
+      "headline": "Iran says three oil tankers hit mines in the Strait of Hormuz, sending crude prices up nearly 5%",
+      "sub": "Brent climbs to $94.67 a barrel as Tehran warns it could block other countries' Gulf oil exports",
+      "dek": "The world's most watched oil chokepoint, on edge again.",
+      "body": [
+        "Iran's Revolutionary Guard navy said on Tuesday that three oil tankers struck mines while crossing the Strait of Hormuz, causing explosions and fires. The claim could not be independently verified, and the Guard did not name the vessels or say whether anyone was hurt. Brent crude rose 4.68% to $94.67 a barrel by Tuesday evening in the UAE, and US crude gained 4.92%.",
+        "Parliament speaker Mohammad Bagher Ghalibaf said Iran would block other nations' Gulf oil exports if its own were stopped, adding that Tehran would not start a pre-emptive war but would act if Washington kept its maritime blockade. Yemen's Houthis have also stepped up attacks on Saudi energy sites, and OPEC+ remains split over 2027 output targets."
+      ],
+      "points": [
+        "Brent up 4.68% to $94.67",
+        "WTI up 4.92% to $86.45",
+        "Mine claims not independently verified"
+      ],
+      "source": "The National",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/01/oil-up-nearly-5-on-supply-concerns-amid-rising-regional-tension/"
+    },
+    {
+      "id": "world-kim-xi-summit",
+      "cat": "world",
+      "title": "Great Hall Welcome",
+      "headline": "Xi Jinping hosts Kim Jong Un in Beijing as the two leaders pledge closer trade and infrastructure ties",
+      "sub": "Public accounts of the talks made no mention of denuclearisation or of contacts with Washington",
+      "dek": "Old allies, with a new list of priorities.",
+      "body": [
+        "Kim Jong Un arrived in Beijing by private train on Tuesday and was welcomed by Xi Jinping at the Great Hall of the People with a military honour guard and a 21-gun salute. It is the first state visit by a North Korean leader in 44 years and Kim's seventh trip to China since taking power. A banquet and a cultural performance followed the summit.",
+        "Kim called relations with China the top priority of his diplomacy and raised trade, infrastructure and tourism. Xi urged better cross-border links and easier movement of people and goods in an uncertain external environment. Neither side's public account mentioned denuclearisation or mediation with the US. Kim may go on to visit cities such as Shanghai or Qingdao."
+      ],
+      "points": [
+        "First North Korean state visit in 44 years",
+        "Kim's seventh trip to China as leader",
+        "No public mention of denuclearisation"
+      ],
+      "source": "SBS News",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008873125"
+    },
+    {
+      "id": "world-israel-knesset-rally",
+      "cat": "world",
+      "title": "Rally at the Knesset",
+      "headline": "Netanyahu urges supporters to oppose an Arab-backed government as Eisenkot moves to form a coalition",
+      "sub": "A few thousand right-wing protesters gathered outside the Knesset; Eisenkot rejected a unity offer",
+      "dek": "Coalition arithmetic spills onto the street.",
+      "body": [
+        "A few thousand right-wing protesters rallied outside the Knesset on Tuesday night after Benjamin Netanyahu called on supporters to oppose an emerging government led by Gadi Eisenkot. In a recorded video message, Netanyahu said a coalition relying on Arab parties would be a disaster for Israel and repeated his call for a unity government that includes his outgoing coalition partners.",
+        "Eisenkot rejected that offer and met privately with his partners. His Yashar party condemned the rally, citing chants of traitor as incitement. Ministers Bezalel Smotrich and Itamar Ben Gvir told the crowd such a government would not take office. Eisenkot has signed agreements with the parties in his bloc but has not set a firm timeline."
+      ],
+      "points": [
+        "Rally held outside the Knesset on Tuesday",
+        "Eisenkot rejected Netanyahu's unity offer",
+        "Vigils planned outside 11 lawmakers' homes"
+      ],
+      "source": "The Times of Israel",
+      "url": "https://www.timesofisrael.com/thousands-of-right-wingers-protest-at-knesset-netanyahu-coalition-with-arabs-would-destroy-israel"
+    },
+    {
+      "id": "india-us-trade-deal",
+      "cat": "india",
+      "title": "Deal in Sight",
+      "headline": "India-US trade agreement is at an advanced stage, MEA says, as Washington's chief negotiator visits Delhi",
+      "sub": "Modi travels to the US this month for the G20 summit and may meet Trump on the sidelines",
+      "dek": "Tariff talks enter the home stretch.",
+      "body": [
+        "The India-US bilateral trade agreement is at an advanced stage, External Affairs Ministry spokesperson Randhir Jaiswal said on Tuesday, with both sides aiming for a balanced and commercially meaningful deal. Brendan Lynch, the Assistant US Trade Representative for South and Central Asia and Washington's chief negotiator, is in New Delhi for the latest round of talks.",
+        "His visit follows a US proposal for 25% tariffs on Indian imports, which would be capped at 17% if the two countries reach a deal. External Affairs Minister S Jaishankar said last month that most issues had been resolved. Prime Minister Narendra Modi is due in the US this month for the G20 summit; it is unclear whether a deal will be announced then."
+      ],
+      "points": [
+        "Proposed US tariff: 25%, capped at 17% with a deal",
+        "US chief negotiator in New Delhi",
+        "Modi heads to the G20 in the US this month"
+      ],
+      "source": "ThePrint (PTI)",
+      "url": "https://theprint.in/india/india-us-trade-deal-at-an-advanced-stage-mea/3114292/"
+    },
+    {
+      "id": "world-california-floods",
+      "cat": "world",
+      "title": "Rain on the Burn Scars",
+      "headline": "Extreme rain floods Southern California, prompting rescues and evacuations in wildfire-scarred hills",
+      "sub": "Up to 7 inches fell in 24 hours in places as a rare high-risk rainfall warning covered Los Angeles",
+      "dek": "After the fires, the mudslide risk.",
+      "body": [
+        "A powerful storm dropped more than an inch of rain an hour on parts of Southern California on Tuesday, and some spots received up to 7 inches in 24 hours. Five people and a dog were rescued from a mound in the Santa Clara River, and two people were lifted to safety after a tractor-trailer toppled off a freeway bridge into fast-moving water.",
+        "A few hundred homeowners in steep burn-scar neighbourhoods were ordered to evacuate on Monday, with the mudslide risk highest around Pacific Palisades and Altadena. Forecasters issued a rare high-risk warning for excessive rainfall across the Los Angeles region, and rockslides closed roads through the Santa Monica Mountains. No deaths had been reported."
+      ],
+      "points": [
+        "Up to 7 inches of rain in 24 hours",
+        "Rare high-risk warning for excessive rain",
+        "No deaths reported"
+      ],
+      "source": "AP via CapRadio",
+      "url": "https://www.capradio.org/articles/2026/12/01/storm-pounding-southern-california-with-extreme-rains-and-causing-water-rescues/"
+    },
+    {
+      "id": "world-sarkozy-appeal",
+      "cat": "world",
+      "title": "Verdict in Paris",
+      "headline": "Paris appeals court upholds Nicolas Sarkozy's conspiracy conviction and five-year sentence in Libya case",
+      "sub": "The former president also gets a five-year voting ban and will take his case to France's top court",
+      "dek": "A former head of state, convicted a second time.",
+      "body": [
+        "A Paris appeals court on Monday confirmed Nicolas Sarkozy's conviction for criminal conspiracy over efforts to secure Libyan money for his 2007 presidential campaign, finding that he played a decisive role. It upheld his five-year prison term, fined him €100,000 and imposed a five-year voting ban, which means he cannot vote in France's 2027 presidential election.",
+        "Sarkozy, who denies wrongdoing, was cleared of illegal campaign financing and of receiving embezzled Libyan funds. His lawyer said he will appeal to the Court of Cassation, and he stays out of prison until it rules, which could take a year or more. Former minister Claude Guéant was also given five years and Brice Hortefeux two."
+      ],
+      "points": [
+        "Five-year sentence upheld",
+        "€100,000 fine and five-year voting ban",
+        "Appeal to the Court of Cassation next"
+      ],
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/11/30/france-appeal-court-says-sarkozy-guilty-in-libya-financing-case"
+    },
+    {
+      "id": "india-rbi-policy",
+      "cat": "india",
+      "title": "The Rate Call",
+      "headline": "RBI's rate panel begins a three-day meeting, with economists split between 25 and 50 basis point hikes",
+      "sub": "October retail inflation of 6.09% breached the top of the RBI's tolerance band",
+      "dek": "Growth is strong; prices are the worry.",
+      "body": [
+        "The Reserve Bank of India's Monetary Policy Committee, headed by Governor Sanjay Malhotra, meets from December 2 to 4 with the repo rate at 5.5%. SBI Research said in a November 29 report that a 50 basis point rise now looks likely, and rating agency ICRA has also flagged a higher chance of the bigger move, which would take the repo rate to 6%.",
+        "Retail inflation rose to 6.09% in October, above the RBI's 2-6% band, while the economy grew 7.9% in July to September, beating the central bank's estimate. SBI Research expects this to be the last increase of the cycle and puts a 70% chance on a shift to a neutral stance in the first half of 2027-28."
+      ],
+      "points": [
+        "Repo rate now 5.5%",
+        "October CPI inflation: 6.09%",
+        "A 50 bp hike would take repo to 6%"
+      ],
+      "source": "Upstox News",
+      "url": "https://upstox.com/news/business-news/economy/rbi-mpc-meeting-why-experts-think-50-bps-rate-hike-more-likely-in-december/article-204249/"
+    },
+    {
+      "id": "biz-gst-november",
+      "cat": "business",
+      "title": "Tax Take Jumps",
+      "headline": "India's gross GST collections rise 27.2% in November to ₹2.16 lakh crore",
+      "sub": "Revenue from imports surges 40.7% while refunds more than double; net collections rise 16.8%",
+      "dek": "A strong month at the tax counter.",
+      "body": [
+        "India's gross goods and services tax collections rose 27.2% in November to ₹2.16 lakh crore, from ₹1.70 lakh crore a year earlier, according to figures released on Tuesday. Domestic revenue grew 22.2% to ₹1,51,850 crore, while tax collected on imports jumped 40.7% to ₹64,697 crore, the sharper of the two increases.",
+        "Refunds more than doubled, rising 113.6% to ₹38,865 crore, which held net collections to ₹1,77,682 crore, an increase of 16.8%. For April to November, gross collections total ₹16.94 lakh crore, up 14.8% on the same period last year, and net collections stand at ₹14.47 lakh crore, up 13.1%."
+      ],
+      "points": [
+        "Gross: ₹2.16 lakh crore, up 27.2%",
+        "Refunds up 113.6%",
+        "Net: ₹1.78 lakh crore, up 16.8%"
+      ],
+      "source": "Webindia123",
+      "url": "https://news.webindia123.com/news/Articles/Business/20261201/4526745.html"
+    },
+    {
+      "id": "biz-sensex-slips",
+      "cat": "business",
+      "title": "Red Before the RBI",
+      "headline": "Sensex falls 538 points and Nifty ends at 25,893 as investors brace for the RBI's rate decision",
+      "sub": "Auto and realty shares lead the decline; a firm dollar and US Treasury yields weigh on sentiment",
+      "dek": "Markets lean into tighter money.",
+      "body": [
+        "The Sensex fell 537.94 points, or 0.63%, to 84,483.08 on Tuesday, and the Nifty 50 lost 257.30 points, or 0.98%, to settle at 25,893.25. Auto stocks were the weakest sector and realty also fell more than 1%, though the Nifty Smallcap 100 bucked the trend with a gain of 0.79%.",
+        "Analysts pointed to concerns about demand after the festive season, higher financing costs and El Niño risks to rural incomes. A stronger dollar and firm US Treasury yields added pressure, with markets pricing in another US Federal Reserve hike in December. Attention now turns to the RBI policy meeting, where a hike is widely expected."
+      ],
+      "points": [
+        "Sensex: 84,483.08, down 0.63%",
+        "Nifty 50: 25,893.25, down 0.98%",
+        "Smallcap index up 0.79%"
+      ],
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
+    },
+    {
+      "id": "india-satna-crash",
+      "cat": "india",
+      "title": "NH-39, Satna",
+      "headline": "Twenty-six killed as a dumper truck overturns onto a passenger bus in Madhya Pradesh's Satna district",
+      "sub": "Rescuers used earth movers to free trapped passengers; the state and the Centre announce compensation",
+      "dek": "A highway collision, and a heavy toll.",
+      "body": [
+        "Twenty-six people died on Monday when a passenger bus collided with a dumper truck near the Kachnar turn on National Highway 39, in the Nagod police station area of Satna district. The truck overturned onto the bus and crushed it, trapping passengers inside. Rescuers used JCB machines to reach them, and about a dozen ambulances took the injured to the district hospital.",
+        "Eyewitnesses quoted by NDTV said the bus driver had been overtaking recklessly; no official finding has been reported. Chief Minister Mohan Yadav announced ₹4 lakh for each victim's family and up to ₹1 lakh for the injured, while the Prime Minister's National Relief Fund will pay ₹2 lakh to each bereaved family."
+      ],
+      "points": [
+        "26 dead in bus-truck collision",
+        "State aid: ₹4 lakh per victim's family",
+        "PMNRF: ₹2 lakh per victim's family"
+      ],
+      "source": "NewsGram",
+      "url": "https://www.newsgram.com/madhya-pradesh/2026/11/30/satna-bus-truck-accident-26-dead-compensation"
+    },
+    {
+      "id": "tech-huang-congress",
+      "cat": "tech",
+      "title": "Behind Closed Doors",
+      "headline": "Jensen Huang tells House panels Nvidia obeyed export laws and he did not see Alice Huang as a spy",
+      "sub": "The closed-door format split lawmakers along party lines; Huang testifies publicly in the Senate Thursday",
+      "dek": "A chip chief under Congress's microscope.",
+      "body": [
+        "Nvidia chief executive Jensen Huang sat for a closed-door interview on Tuesday with the House Foreign Affairs Committee and the House China Committee. In prepared remarks he said Nvidia had complied with all export control and national security laws, and that he did not believe former Megaspeed executive Alice Huang was a Chinese intelligence asset or that he gave her sensitive information.",
+        "Republican committee chairs said the closed format limited theatrics and that he was under oath, while House Minority Leader Hakeem Jeffries called the arrangement obstruction. The Intelligence Committee was left out of the session. Nvidia's general counsel faces questions on Wednesday, and Huang testifies publicly before the Senate Banking Committee on Thursday."
+      ],
+      "points": [
+        "Two House committees questioned Huang",
+        "Says Nvidia followed all export laws",
+        "Public Senate testimony set for Thursday"
+      ],
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/"
+    },
+    {
+      "id": "tech-openai-limits",
+      "cat": "tech",
+      "title": "A Ceiling for AI",
+      "headline": "OpenAI's Altman and Brockman call for evolving limits on how smart superintelligence can become",
+      "sub": "The proposal echoes Anthropic's call to pace AI but sets out no enforcement and no role for government",
+      "dek": "Two labs, one theme: slow the frontier.",
+      "body": [
+        "In a blog post, OpenAI's Sam Altman and Greg Brockman proposed limits on how capable superintelligent systems may become relative to people, loosening or tightening as safety, security and alignment methods improve. Companies would have to show adequate safeguards at successive capability thresholds, under shared standards meant to stop cautious developers from losing ground to rivals.",
+        "The post came hours after Anthropic chief executive Dario Amodei proposed legislation to pace frontier AI. TechCrunch noted that OpenAI's version has far fewer details, no enforcement mechanism and no government role. It suggests perplexity, a measure of how well a model predicts text, as one basis for thresholds, though OpenAI's chief scientist said it is hard to compare across labs."
+      ],
+      "points": [
+        "Limits would shift as safety improves",
+        "Thresholds could be based on perplexity",
+        "No enforcement or government role proposed"
+      ],
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+    },
+    {
+      "id": "sci-el-nino-odds",
+      "cat": "science",
+      "title": "Six Times as Likely",
+      "headline": "Climate change made a potentially record El Niño about six times more likely, Melbourne study finds",
+      "sub": "An event this strong was once roughly one in 2,000 years; today it is closer to one in 300",
+      "dek": "The odds have shifted under our feet.",
+      "body": [
+        "Researchers at the University of Melbourne and the ARC Centre of Excellence for 21st Century Weather report that human-caused warming has made an El Niño as strong as the one forecast for 2026-27 about six times more likely, with estimates ranging from three to 18 times. The study was published on 1 December in Environmental Research Letters.",
+        "Using an index that strips out background ocean warming, and comparing models of today's climate with a pre-industrial one, the team found such an event would once have been a one-in-2,000-year occurrence, against about one in 300 now. The current event is forecast to reach 3.23°C on that index, which would exceed 1982-83."
+      ],
+      "points": [
+        "About 6 times more likely (range 3 to 18)",
+        "Once 1 in 2,000 years, now about 1 in 300",
+        "Forecast peak: 3.23°C on the RONI index"
+      ],
+      "source": "Brightsurf (University of Melbourne)",
+      "url": "https://www.brightsurf.com/news/12DQ3XO1/climate-change-made-record-breaking-el-nio-six-times-more-likely-study-finds.html"
+    },
+    {
+      "id": "sci-parker-perihelion",
+      "cat": "science",
+      "title": "Closest to the Sun",
+      "headline": "NASA's Parker Solar Probe makes its 30th close pass of the Sun at about 690,000 km/h",
+      "sub": "The spacecraft skims about 6.2 million km above the surface, flying on autopilot and out of contact",
+      "dek": "The fastest machine we have built, diving in again.",
+      "body": [
+        "NASA's Parker Solar Probe was due to make its 30th close approach to the Sun at about 01:00 UTC on 2 December, or 6:30 am in India, skimming roughly 6.2 million km above the solar surface. At that point it travels at about 690,000 km/h, which makes it the fastest object humans have ever built.",
+        "Its heat shield faces temperatures of roughly 870 to 930°C while the instruments behind it stay near room temperature. The probe flies on autopilot and is out of contact around each close pass, so updates are expected later in the week. Solar activity was low, with only minor B-class flares on 30 November and 1 December."
+      ],
+      "points": [
+        "30th close pass of the Sun",
+        "About 6.2 million km from the surface",
+        "Top speed near 690,000 km/h"
+      ],
+      "source": "EarthSky",
+      "url": "https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/"
+    },
+    {
+      "id": "health-dengue-burden",
+      "cat": "health",
+      "title": "The Dengue Climb",
+      "headline": "Dengue's global toll has risen sharply since 1990, with 37.5 million symptomatic infections in 2023",
+      "sub": "A Lancet analysis finds dengue is the only major infectious disease now heavier than in 2000",
+      "dek": "A disease riding warmth and fast-growing cities.",
+      "body": [
+        "Dengue caused about 37.5 million symptomatic infections, 2 million severe cases and 52,700 deaths worldwide in 2023, according to an analysis in The Lancet by the Institute for Health Metrics and Evaluation at the University of Washington. Reviewing the years 1990 to 2023, the team found dengue is the only major infectious disease whose overall burden is higher than in 2000.",
+        "Latin America and the Caribbean accounted for more than 70% of cases. The spread is linked to climate change and rapid, unplanned urban growth, which suit the Aedes aegypti mosquito. The rise in death rates has slowed since 2015, and co-senior author Robert Reiner called for an effort on the scale of the fight against malaria and HIV."
+      ],
+      "points": [
+        "37.5 million symptomatic infections in 2023",
+        "52,700 deaths that year",
+        "Over 70% of cases in Latin America and the Caribbean"
+      ],
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/01/dengue-fever-infections-increase-climate-change-urbanization-lancet/"
+    },
+    {
+      "id": "health-us-flu",
+      "cat": "health",
+      "title": "An Early Flu Season",
+      "headline": "US flu season arrives early as a mutated H1N1 strain drives a 20% weekly jump in hospitalisations",
+      "sub": "Activity is high or very high in 16 states, and about 3,400 people have died so far this season",
+      "dek": "Earlier than usual, and still climbing.",
+      "body": [
+        "Influenza activity is high or very high in 16 US states, with hospitalisations reaching almost 14,000 in the week before Thanksgiving, about 20% more than the week before, according to CDC data. Virtually all current cases are a mutated form of H1N1, a different subtype from the H3N2 virus that dominated last season.",
+        "The CDC estimates at least 4.6 million people have caught flu in recent months and about 3,400 have died, including nine children. Experts told NBC News the season is running one to three weeks ahead of last year's, yet the vaccine still looks like a good match. About 32% of children had been vaccinated by the end of October."
+      ],
+      "points": [
+        "High or very high flu in 16 states",
+        "Nearly 14,000 weekly hospitalisations",
+        "About 3,400 deaths, including 9 children"
+      ],
+      "source": "NBC News via Yahoo",
+      "url": "https://yahoo.com/news/us/articles/flu-rising-fast-across-country-214104118.html"
+    },
+    {
+      "id": "sport-gukesh-sindarov",
+      "cat": "sports",
+      "title": "Geneva Pressure",
+      "headline": "Gukesh falls 4-2 behind as Javokhir Sindarov wins again in the World Chess Championship",
+      "sub": "The Uzbek challenger's sharp Sicilian forced India's champion to resign on move 25 in Game 6",
+      "dek": "Eight games left to turn it round.",
+      "body": [
+        "Defending world champion Gukesh Dommaraju lost Game 6 of the World Chess Championship in Geneva to Javokhir Sindarov of Uzbekistan, who now leads 4-2. Playing Black, Sindarov answered 1.e4 with the Hyperaccelerated Dragon, a sharp Sicilian line, and Gukesh spent nearly 25 minutes on move 11 and 22 more on move 12.",
+        "On move 13 Sindarov gave up a rook for a knight to keep Gukesh's king under fire, and the Indian resigned on move 25. With eight games left, the challenger needs 3.5 more points to take the title. After a rest day, Game 7 is on Wednesday, with Sindarov holding the white pieces."
+      ],
+      "points": [
+        "Sindarov leads 4-2 after six games",
+        "Gukesh resigned on move 25",
+        "Game 7 on Wednesday in Geneva"
+      ],
+      "source": "ABC News (Australia)",
+      "url": "https://www.abc.net.au/news/2026-12-01/sindarov-gukesh-world-chess-championship-game-6/107446874"
+    },
+    {
+      "id": "sport-mlb-lockout",
+      "cat": "sports",
+      "title": "Lights Out at Midnight",
+      "headline": "MLB tells players it will impose a lockout when the labour deal expires, after salary cap talks stall",
+      "sub": "The stoppage is set to begin at 11:59 pm ET Tuesday, 10:29 am IST Wednesday, and could last months",
+      "dek": "Baseball's first work stoppage since 2021-22.",
+      "body": [
+        "Major League Baseball told players it will lock them out when the collective bargaining agreement expires at 11:59 pm Eastern time on Tuesday, ESPN reported, after two days of talks produced no progress. Owners insist on a salary cap and floor from 2028, with a projected ceiling of $258.2 million and a floor of $180.2 million. The players' union rejects any cap.",
+        "The union has instead proposed raising the luxury-tax threshold to $300 million and nearly doubling the minimum salary to $1.5 million. Commissioner Rob Manfred has said owners will not ratify a deal without a cap. The last lockout, in 2021-22, lasted 99 days. Spring training is due to open on 9 February."
+      ],
+      "points": [
+        "Cap plan: $258.2M ceiling, $180.2M floor",
+        "Union wants a $300M tax threshold",
+        "Last lockout lasted 99 days"
+      ],
+      "source": "ESPN",
+      "url": "https://www.espn.com/mlb/story/_/id/50657752/mlb-lock-players-reaching-impasse-salary-cap"
+    },
+    {
+      "id": "sport-neymar-500",
+      "cat": "sports",
+      "title": "Five Hundred",
+      "headline": "Neymar passes 500 career goals with a free kick and a penalty as Santos beat Vitória 3-2",
+      "sub": "The 34-year-old reached the milestone 17 years after scoring his first goal for Santos",
+      "dek": "A milestone, curled in from a set piece.",
+      "body": [
+        "Neymar scored twice as Santos beat Vitória 3-2 in Brazil's league on Sunday night, reaching 500 career goals with a curled free kick before adding a penalty. The 34-year-old scored his first goal for Santos 17 years ago and returned to the club last year after his contract with Al-Hilal was terminated.",
+        "He first played for Santos from 2009 to 2013. Brazil's all-time leading scorer, who passed Pelé in 2023, has said he will not play for the national team again after Brazil's 2-1 round-of-16 defeat by Norway at this summer's World Cup."
+      ],
+      "points": [
+        "Santos 3-2 Vitória",
+        "500th goal came from a free kick",
+        "Brazil's all-time top scorer"
+      ],
+      "source": "Fox Sports (AP)",
+      "url": "https://www.foxsports.com/stories/soccer/neymar-reaches-500-career-goals-scores-twice-for-santos-in-brazilian-league"
+    },
+    {
+      "id": "culture-ai-deepfakes",
+      "cat": "culture",
+      "title": "Faces Not for Sale",
+      "headline": "Judi Dench, Cate Blanchett and Kate Winslet back Equity's call for UK protections against AI deepfakes",
+      "sub": "The actors' union wants personality rights covering a performer's voice, likeness and mannerisms",
+      "dek": "Who owns a face, a voice, a way of moving?",
+      "body": [
+        "Leading actors including Judi Dench, Cate Blanchett, Kate Winslet, Ian McKellen, Emma Thompson and Kenneth Branagh have signed an open letter from Equity, the UK performers' union, to Culture Secretary Lisa Nandy. They ask the government to create personality rights covering a person's voice, mannerisms, movements and likeness, so people can block malicious AI-generated replicas.",
+        "Equity accuses AI companies of training models on artistic work at mass scale in disregard of UK copyright law, and points to sexualised deepfakes of women and fake videos of politicians. The culture department said it will look at protecting image rights while allowing legitimate innovation, with a consultation on digital replicas due before the end of 2026."
+      ],
+      "points": [
+        "Letter addressed to Culture Secretary Lisa Nandy",
+        "Seeks rights over voice and likeness",
+        "UK consultation planned before year-end"
+      ],
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/11/30/judi-dench-and-cate-blanchett-among-actors-urging-uk-government-to-take-action-on-maliciou"
+    },
+    {
+      "id": "culture-behemoth-score",
+      "cat": "culture",
+      "title": "Nine Composers, No Nod",
+      "headline": "Oscars rule the Behemoth! score ineligible for having too many composers, angering Tony Gilroy",
+      "sub": "The film credits nine composers, but new Academy rules cap the number recognised at three",
+      "dek": "When collaboration runs into the rulebook.",
+      "body": [
+        "The Academy's music branch has ruled the original score of Tony Gilroy's Behemoth! ineligible for the 99th Oscars, finding it was assembled from the music of more than one composer. The film credits nine composers, including Michael Giacchino and Henry Jackman, each of whom scored a separate section independently, while this year's updated rules allow no more than three.",
+        "Gilroy told Variety the ruling was narrow and fearful, and argued that few films have celebrated the art of film scoring as his does, while noting that he was not speaking for Searchlight or the composers. The film's song Your God Is Sleeping, by Lukas Frank, remains eligible. Preliminary Oscar voting runs from 7 to 11 December."
+      ],
+      "points": [
+        "Nine credited composers",
+        "Rules now cap recognised composers at three",
+        "Preliminary voting: 7 to 11 December"
+      ],
+      "source": "Yahoo Entertainment",
+      "url": "https://www.yahoo.com/entertainment/movies/articles/tony-gilroy-blasts-oscars-ruling-235312673.html"
+    }
+  ],
+  "briefs": [
+    {
+      "cat": "world",
+      "text": "Sweden's parliament re-elected Ulf Kristersson as prime minister on a third vote, ending a 78-day deadlock after September's election.",
+      "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449"
+    },
+    {
+      "cat": "world",
+      "text": "Vladimir Putin signed Russia's 2027 budget, which assigns 17.15 trillion rubles, or 35.2% of federal spending, to defence.",
+      "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449"
+    },
+    {
+      "cat": "health",
+      "text": "US Health Secretary Robert F. Kennedy Jr. named career FDA scientist Sara Brenner as the agency's acting commissioner.",
+      "url": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/"
+    },
+    {
+      "cat": "india",
+      "text": "Delhi's average AQI on 1 December was 284, still 'poor' but the lowest reading for that date since 2019.",
+      "url": "https://theprint.in/india/delhis-breathes-poor-air-even-as-aqi-for-dec-1-hits-7-year-low-21-stations-log-very-poor-readings/3114786/"
+    },
+    {
+      "cat": "tech",
+      "text": "Canada is investigating a breach of its NEXCOL export controls system, detected on 25 November, that appears to involve AI-enabled tools.",
+      "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449"
+    },
+    {
+      "cat": "sports",
+      "text": "Kimi Antonelli won the Qatar Grand Prix for his 10th victory of 2026; the season ends in Abu Dhabi on 6 December.",
+      "url": "https://www.planetf1.com/news/f1-championship-standings-2026-qatar-grand-prix"
+    },
+    {
+      "cat": "sports",
+      "text": "Minakshi Hooda and five other Indian boxers won bronze medals at the World Boxing Cup Finals.",
+      "url": "https://www.espn.com/espn/story/_/id/50645565/indians-action-guwahati-masters-2026-indian-sports-live-december-1"
+    },
+    {
+      "cat": "sports",
+      "text": "UEFA ordered Marseille's 10 December Europa League home game against Celta Vigo to be played behind closed doors after fan violence.",
+      "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449"
+    },
+    {
+      "cat": "culture",
+      "text": "An AI-assisted track by the music project Meomuru became the first such song to top SBS's Inkigayo chart show in South Korea.",
+      "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449"
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-01",
+  "edition": 1,
+  "updated": "2026-12-01T14:16:00+05:30",
+  "stories": [
+    {
+      "id": "world-spain",
+      "cat": "world",
+      "title": "Madrid Turns Right",
+      "headline": "Spain's conservatives and far right win a majority, ending Sánchez's eight years in power",
+      "sub": "PP and Vox take 184 of 350 seats in a snap election with near-record turnout",
+      "dek": "A first taste of national power for Vox since the return of democracy.",
+      "body": [
+        "Alberto Núñez Feijóo's People's Party won 132 seats in Sunday's snap election and Vox took 52, giving the right-wing bloc 184 seats, comfortably past the 176 needed to govern in the Congress of Deputies. Turnout was close to 80%, the highest in more than four decades.",
+        "The result closes Pedro Sánchez's run as one of Europe's most prominent Socialist leaders and puts Feijóo in line to become prime minister. Vox's jump from 33 to 52 seats makes it the kingmaker, and potentially the first far-right party in a Spanish government since the Franco era."
+      ],
+      "points": ["PP 132 + Vox 52 = 184 seats", "Majority line is 176 of 350", "Turnout about 79.5%, a 40-year high"],
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
+    },
+    {
+      "id": "world-kim-xi",
+      "cat": "world",
+      "title": "The Beijing Train",
+      "headline": "Kim Jong Un arrives in Beijing for the first North Korean state visit to China in 44 years",
+      "sub": "Talks with Xi come weeks before Xi is due to meet Trump at the G20 in Miami",
+      "dek": "Beijing positions itself as the go-between.",
+      "body": [
+        "North Korea's leader reached Beijing by special train on Tuesday afternoon for a state visit hosted by Xi Jinping, with a welcoming ceremony, formal talks and a banquet planned. It is the first state visit by a North Korean leader since Kim Il Sung in 1982, and Kim's seventh trip to China since taking power.",
+        "The timing matters. The visit follows Donald Trump's unsuccessful attempt to meet Kim during a November summit in China, and comes before Xi's expected meeting with Trump at the G20. Economic cooperation and strategy toward Washington are expected to be on the agenda."
+      ],
+      "points": ["First North Korean state visit to China since 1982", "Expected to last two to three days", "Xi meets Trump at the G20 later this month"],
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+    },
+    {
+      "id": "india-delimitation",
+      "cat": "india",
+      "title": "The New House",
+      "headline": "Lok Sabha debates delimitation bills that would expand seats and bring in women's reservation",
+      "sub": "Vote due Tuesday on a package raising seats by 50%, with a one-third quota for women from 2029",
+      "dek": "Redrawing the map of Indian democracy.",
+      "body": [
+        "Parliament opened a four-day special sitting on Monday as the government moved three bills, including a constitutional amendment, that tie a fresh delimitation of constituencies to 33% reservation for women in Parliament and state assemblies. The package proposes a 50% increase in seats.",
+        "Home Minister Amit Shah defended the changes during a heated debate while opposition MPs protested. The DMK shifted its position ahead of Tuesday's vote, and regional demands from Ladakh, Assam and elsewhere over population-based seats featured prominently."
+      ],
+      "points": ["Three bills, including a Constitution amendment", "Women's quota slated to apply from 2029", "Lok Sabha vote scheduled for Tuesday"],
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/india-news/parliament-day-1-recap-delimitation-debate-shah-s-defence-and-dmk-s-shift-126120100197_1.html"
+    },
+    {
+      "id": "world-ukraine",
+      "cat": "world",
+      "title": "The Contact Line",
+      "headline": "Zelensky says he will reject any US-brokered deal that makes Ukraine pay for the war",
+      "sub": "Kyiv offers a ceasefire along current front lines as a path to talks",
+      "dek": "A big compromise, on his terms.",
+      "body": [
+        "In an interview with Al Jazeera, Volodymyr Zelensky said Ukraine is prepared to halt fighting where its forces now stand and move to negotiations, describing that as a major concession. But he said he would not accept a US-mediated agreement that leaves Ukraine alone to bear the cost of ending the conflict.",
+        "The comments come amid growing pressure from Washington to wrap up the war. The Kremlin, meanwhile, has accused European governments of obstructing peace efforts and questioned their role in upcoming negotiations."
+      ],
+      "points": ["Open to a freeze on the current front line", "Rejects terms that put the costs on Kyiv", "Moscow blames Europe for stalled talks"],
+      "source": "Kyiv Post",
+      "url": "https://kyivpost.com/post/91521"
+    },
+    {
+      "id": "biz-cyber-monday",
+      "cat": "business",
+      "title": "Cart Season",
+      "headline": "Cyber Monday heads for a record above $15 billion after a strong Black Friday",
+      "sub": "Adobe lifts its forecast as Black Friday online spending rises 11% to $13.1 billion",
+      "dek": "Inflation-weary, still clicking buy.",
+      "body": [
+        "US shoppers spent $13.1 billion online on Black Friday, up 11.1% on last year, according to Adobe Analytics. Adobe then raised its Cyber Monday outlook to between $15.2 billion and $15.7 billion, which would make it the first single day ever to top $15 billion.",
+        "Buy-now-pay-later is expected to account for more than $1 billion of Monday's spending, and traffic sent to retailers by AI chatbots is up sharply as more shoppers use assistants to hunt for deals."
+      ],
+      "points": ["Black Friday: $13.1B online, up 11.1%", "Cyber Monday forecast: $15.2B to $15.7B", "Buy-now-pay-later: about $1.09B on the day"],
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/cyber-monday-set-to-be-the-biggest-online-shopping-day-of-the-year-adobe-says-170854277.html"
+    },
+    {
+      "id": "india-gdp",
+      "cat": "india",
+      "title": "Seven Point Nine",
+      "headline": "India's economy grows 7.9% in July to September, beating the RBI's forecast",
+      "sub": "Manufacturing, construction and services lead; nominal GDP up 12.5%",
+      "dek": "Still the fastest-growing major economy.",
+      "body": [
+        "Real GDP grew 7.9% in the second quarter of 2026-27, up from 7.8% in the previous quarter and well ahead of the Reserve Bank of India's 7.2% projection, according to data released by the statistics ministry on Monday. Growth was slightly below the 8.1% of the same quarter last year.",
+        "Manufacturing, construction and financial services drove the expansion and investment rose about 10%, while farm growth stayed modest at around 2%. Separately, industrial output jumped 13.2% in October, a high for the current series."
+      ],
+      "points": ["Q2 real GDP: 7.9% (RBI forecast 7.2%)", "Nominal GDP: up 12.5%", "October industrial output: up 13.2%"],
+      "source": "ANI",
+      "url": "https://www.aninews.in/news/business/indias-gdp-grows-79-in-q2-fy27-nominal-gdp-expands-12520261130161922/"
+    },
+    {
+      "id": "sport-hockey",
+      "cat": "sports",
+      "title": "Bhopal Gold",
+      "headline": "India's women beat China 3-1 to win a record fourth Asian Champions Trophy",
+      "sub": "Deepika scores twice as the hosts come from behind to complete a hat-trick of titles",
+      "dek": "A landmark year, capped.",
+      "body": [
+        "Trailing 1-0 at half-time in Saturday's final in Bhopal, India turned the match around after the break to win 3-1, with Deepika scoring twice.",
+        "The victory gives India a record fourth Women's Asian Champions Trophy and a third straight title, rounding off a standout year for the team."
+      ],
+      "points": ["Final: India 3-1 China", "Record fourth title, third in a row", "Deepika with two goals"],
+      "source": "The Statesman",
+      "url": "https://www.thestatesman.com/sports/indian-womens-hockey-team-cap-landmark-year-with-record-fourth-asian-champions-trophy-title-1503668322.html"
+    },
+    {
+      "id": "tech-anthropic-pace",
+      "cat": "tech",
+      "title": "Slow the Frontier",
+      "headline": "Anthropic delays its next frontier model and asks Congress to set rules for the whole industry",
+      "sub": "Pretraining moves from November to January as Dario Amodei outlines five principles for AI law",
+      "dek": "Voluntary brakes, and a call for mandatory ones.",
+      "body": [
+        "In an essay titled We Must Pace the Frontier, Part 2, Anthropic's chief executive said pretraining of the company's next model has been pushed back by at least six weeks to strengthen the security of its weights and improve alignment, with a further delay possible.",
+        "He proposed legislation for labs at the frontier built on risk assessments, independent testing and auditing, embedded evaluators, limits on using AI to rapidly improve itself, and pacing measures, and urged lawmakers to pass chip-security bills in the annual defence authorisation act."
+      ],
+      "points": ["Delay of at least six weeks", "Five proposed principles for legislation", "Backs the MATCH, AI OVERWATCH and Chip Security acts"],
+      "source": "darioamodei.com",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    {
+      "id": "health-ebola",
+      "cat": "health",
+      "title": "Beni, North Kivu",
+      "headline": "Congo's Ebola outbreak passes 6,000 deaths as attacks on health workers disrupt the response",
+      "sub": "More than 12,000 cases since May; only one Ebola outbreak in history has been deadlier",
+      "dek": "Fighting a virus and distrust at once.",
+      "body": [
+        "Health Ministry figures show 12,254 people have contracted Ebola in eastern Congo since the outbreak was declared in mid-May, and at least 6,025 have died. The World Health Organization confirmed on Monday that the toll had passed 6,000.",
+        "Rebel violence, misinformation and attacks on burial and outreach teams are hampering containment in some areas. On Sunday a health centre in Beni was attacked shortly after an Ebola team visited. Only the 2014 to 2016 West African epidemic has killed more people."
+      ],
+      "points": ["12,254 cases and at least 6,025 deaths", "Eight provinces affected", "Second-deadliest Ebola outbreak on record"],
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks/"
+    },
+    {
+      "id": "world-israel",
+      "cat": "world",
+      "title": "Sixty-One",
+      "headline": "Eisenkot edges toward a majority to replace Netanyahu as the coalition deadline nears",
+      "sub": "New deals bring the opposition leader closer to 61 Knesset seats before a 6 December deadline",
+      "dek": "A month after the vote, the arithmetic is still unsettled.",
+      "body": [
+        "Former army chief Gadi Eisenkot, whose Yashar party won 21 seats in October's election, has struck agreements including one with Avigdor Liberman's Yisrael Beytenu as he works toward the 61 seats needed to govern. President Isaac Herzog gave him the first mandate after neither bloc won outright.",
+        "His mandate runs out on 6 December, with a possible two-week extension. Parties opposed to Netanyahu hold a majority of seats on paper but are divided, notably over whether to rely on Arab-led parties, and failure would push Israel toward another election."
+      ],
+      "points": ["Yashar won 21 seats in October", "Deadline: 6 December, extendable by two weeks", "No deal means a fresh election"],
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/11/27/nx-s1-6053018/israels-rival-factions-consider-coalition-deals-as-government-deadlock-continues"
+    },
+    {
+      "id": "sci-rubin-dwarf",
+      "cat": "science",
+      "title": "A Distant World",
+      "headline": "Three amateurs used AI-written code to find a possible dwarf planet in Rubin Observatory data",
+      "sub": "A Rubin astronomer says the roughly 590 km object is likely genuine",
+      "dek": "Hobbyists, open data and a very slow-moving dot.",
+      "body": [
+        "Software engineers Joshua Wolk and Luke Farritor and AI researcher Will DePue used Anthropic's Claude to help write search code that picked out a candidate dwarf planet about 590 km across in public images from the Vera C. Rubin Observatory's early commissioning in 2025.",
+        "Its eccentric orbit ranges between roughly 32 and 79 astronomical units from the Sun. University of Washington astronomer Mario Jurić checked the find with Rubin's verification tools. The International Astronomical Union has not ruled on it."
+      ],
+      "points": ["About 590 km across", "Orbit spans roughly 32 to 79 AU", "Not yet recognised by the IAU"],
+      "source": "AI Weekly",
+      "url": "https://aiweekly.co/alerts/amateurs-use-claude-to-spot-candidate-dwarf-planet-in-rubin-data"
+    },
+    {
+      "id": "sport-test",
+      "cat": "sports",
+      "title": "Rain at Hagley",
+      "headline": "Rain washes out the Christchurch Test as India and New Zealand share the series 0-0",
+      "sub": "India were 150 for 1 chasing 418 when the weather ended hopes of a final-day finish",
+      "dek": "A cliffhanger that never came.",
+      "body": [
+        "Only about an hour of play was possible on day five at Hagley Oval. India, set 418 to win, had reached 150 for 1 and needed 303 more, while New Zealand needed nine wickets.",
+        "Rachin Ravindra was player of the match for his century and KL Rahul player of the series with 223 runs. India had earlier won the T20I series 3-2 and the ODIs 3-1."
+      ],
+      "points": ["NZ 356 & 307/5d; India 246 & 150/1", "Two-Test series drawn 0-0", "Rahul: 223 runs, player of the series"],
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/sports/2026/12/1/new-zealand-india-series-drawn-as-rain-washes-out-second-test"
+    },
+    {
+      "id": "biz-bank-failure",
+      "cat": "business",
+      "title": "Evansville Closes",
+      "headline": "Regulators seize United Fidelity Bank in the biggest US bank failure since 2024",
+      "sub": "First Citizens takes on the Indiana lender's roughly $6 billion in assets",
+      "dek": "Small bank, big number.",
+      "body": [
+        "The Office of the Comptroller of the Currency closed United Fidelity Bank of Evansville, Indiana, on Friday, saying it was in unsafe condition to do business, and named the FDIC as receiver. First Citizens Bank is assuming substantially all of its deposits and assets.",
+        "With nearly $6 billion in assets, it is the largest failure since Republic First Bank in April 2024 and the seventh US bank failure of 2026. The FDIC estimates the cost to its deposit insurance fund at about $1.83 billion."
+      ],
+      "points": ["About $6B in assets", "Seventh US bank failure this year", "Estimated cost to the FDIC fund: $1.83B"],
+      "source": "UPI",
+      "url": "https://www.upi.com/Voices/2026/11/29/bank-failure-united-fidelity-bank-fdic-occ/9651795995467/"
+    },
+    {
+      "id": "india-rapp8",
+      "cat": "india",
+      "title": "First Criticality",
+      "headline": "Rajasthan's RAPP-8 reactor goes critical, India's fourth home-built 700 MW unit",
+      "sub": "The milestone at Rawatbhata advances the goal of 100 GW of nuclear power by 2047",
+      "dek": "A chain reaction, controlled and sustained.",
+      "body": [
+        "Unit 8 of the Rajasthan Atomic Power Project at Rawatbhata has achieved first criticality, the point at which a reactor sustains a controlled fission chain reaction, Prime Minister Narendra Modi announced on Monday night.",
+        "It is the fourth of a planned series of sixteen indigenous 700 MWe pressurised heavy water reactors. Further tests and step-by-step power raising come before it connects to the grid."
+      ],
+      "points": ["700 MWe pressurised heavy water reactor", "Fourth of sixteen indigenous units planned", "Target: 100 GW of nuclear power by 2047"],
+      "source": "ETV Bharat",
+      "url": "https://www.etvbharat.com/en/bharat/unit-8-of-rajasthan-atomic-power-project-has-reached-first-criticality-announces-pm-modi-enn26113008366"
+    },
+    {
+      "id": "tech-nvidia-board",
+      "cat": "tech",
+      "title": "Boardroom Reset",
+      "headline": "Nvidia weighs a board overhaul after Jensen Huang's ouster and return",
+      "sub": "Huang heads to Capitol Hill for closed-door interviews with three House committees",
+      "dek": "Eleven days that shook the chip world.",
+      "body": [
+        "Nvidia is considering expanding or replacing members of its ten-person board, according to reports, after criticism of how directors handled Jensen Huang's abrupt resignation on 12 November and his unanimous reinstatement on 23 November.",
+        "Huang is skipping a scheduled keynote to sit for transcribed interviews with the House Foreign Affairs and Intelligence committees and the select committee on China, as lawmakers examine national-security questions raised during the episode."
+      ],
+      "points": ["Out on 12 November, reinstated on 23 November", "Ten-member board under scrutiny", "Three House committees to question Huang"],
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/"
+    },
+    {
+      "id": "sci-el-nino",
+      "cat": "science",
+      "title": "Super El Niño",
+      "headline": "Hurricane season ends bearing the fingerprints of a potentially historic El Niño",
+      "sub": "Fewest Atlantic named storms since 2014 as NOAA puts the odds of a record event near 60%",
+      "dek": "The Pacific runs hot; the weather follows.",
+      "body": [
+        "The 2026 Atlantic hurricane season closed on 30 November with its fewest named storms since 2014, while the Pacific stayed busy, a pattern NOAA links to an unusually strong El Niño.",
+        "NOAA's latest outlook gives roughly a 60% chance that this event becomes the strongest since records began in 1950, with strong to very strong conditions likely to last into early 2027. Sea temperatures off Ecuador and Peru have run more than 4°C above normal."
+      ],
+      "points": ["About 60% odds of a record El Niño", "Fewest Atlantic named storms since 2014", "Peak expected around December"],
+      "source": "ABC News",
+      "url": "https://abcnews.com/US/atlantic-sees-fewest-named-storms-2014-el-nino/story?id=138522190"
+    },
+    {
+      "id": "world-myanmar",
+      "cat": "world",
+      "title": "After the Verdict",
+      "headline": "UN rights chief says Myanmar's airstrikes go on despite the world court's genocide ruling",
+      "sub": "Around 80 civilians reported killed in strikes on a school, a wedding and homes since last week",
+      "dek": "A court ruling, and no pause.",
+      "body": [
+        "Volker Türk said he was appalled that Myanmar's military rulers have kept up dozens of deadly airstrikes after the International Court of Justice ruled earlier this month that the country had committed genocide.",
+        "Since last Thursday alone, about 80 civilians, including women and children, have reportedly been killed in strikes that hit a school, a wedding venue and a residential neighbourhood, according to the UN human rights office."
+      ],
+      "points": ["World court genocide ruling came earlier in November", "About 80 civilians reported killed since Thursday", "Targets included a school and a wedding venue"],
+      "source": "UN News",
+      "url": "https://news.un.org/en/story/2026/11/1168905"
+    },
+    {
+      "id": "sport-epl",
+      "cat": "sports",
+      "title": "Derby Weekend",
+      "headline": "Arsenal and Manchester City draw 2-2 as Everton hold Liverpool in the Merseyside derby",
+      "sub": "Hull win at Palace and Spurs win at Sunderland in Premier League matchweek 12",
+      "dek": "Points shared at the top.",
+      "body": [
+        "Sunday's headline match at the Emirates ended level at 2-2, while Everton and Liverpool drew 1-1 in the early kick-off.",
+        "Elsewhere, Hull City won 3-2 at Crystal Palace, Tottenham beat Sunderland 2-0, Newcastle won 1-0 at Brighton and Bournemouth won 2-1 at Fulham."
+      ],
+      "points": ["Arsenal 2-2 Manchester City", "Everton 1-1 Liverpool", "Hull win 3-2 away at Palace"],
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released"
+    },
+    {
+      "id": "health-aids-day",
+      "cat": "health",
+      "title": "Access",
+      "headline": "World AIDS Day: UNAIDS warns funding cuts are unravelling HIV prevention",
+      "sub": "32.1 million people are on treatment, but prevention programmes and community services are closing",
+      "dek": "Ending AIDS starts with access.",
+      "body": [
+        "Marking 1 December and its own 30th year, UNAIDS says the world has moved closer to controlling HIV: 32.1 million people now receive treatment and a twice-yearly injection is available for prevention. Yet shifts in international financing are dismantling prevention programmes.",
+        "In 2025, 1.2 million people acquired HIV and 570,000 died of AIDS-related causes, and around 9 million people lacked treatment. UNAIDS did record rising domestic HIV spending in 55 countries."
+      ],
+      "points": ["1.2 million new HIV infections in 2025", "570,000 AIDS-related deaths", "Domestic HIV spending up in 55 countries"],
+      "source": "UNAIDS",
+      "url": "https://www.unaids.org/en/resources/documents/2026/2026-WAD-report"
+    },
+    {
+      "id": "world-mexico-quake",
+      "cat": "world",
+      "title": "Chiapas Shakes",
+      "headline": "A magnitude 6.8 earthquake rocks southern Mexico, felt from Mexico City to Guatemala",
+      "sub": "No deaths reported; churches and a highway damaged in Chiapas",
+      "dek": "Deep enough to spare the worst.",
+      "body": [
+        "The quake struck Chiapas at 7:36 a.m. local time on Monday at an intermediate depth of roughly 110 to 145 km, according to seismic agencies, setting off alerts in the capital and shaking neighbouring Guatemala.",
+        "President Claudia Sheinbaum said there were no immediate reports of deaths. Local reports described damage to churches and a highway, and operations at an oil refinery were paused as a precaution."
+      ],
+      "points": ["Magnitude 6.8, Chiapas state", "Felt in Mexico City, Oaxaca and Guatemala", "No deaths reported so far"],
+      "source": "UPI",
+      "url": "https://www.upi.com/Top_News/World-News/2026/11/30/latam-mexico-chiapas-earthquake/3191796054511/"
+    },
+    {
+      "id": "sport-mlb-lockout",
+      "cat": "sports",
+      "title": "Lockout Eve",
+      "headline": "Baseball braces for a lockout as its labour deal expires in a salary cap fight",
+      "sub": "Owners want a cap and a floor; players call it a non-starter",
+      "dek": "The 2027 season is on the table.",
+      "body": [
+        "MLB's collective bargaining agreement runs out on 1 December, and the league is expected to lock out players just after midnight Eastern time. Commissioner Rob Manfred has said owners will not ratify a deal without a salary cap and floor.",
+        "The proposed system would start at $258.2 million in 2028 with a $180.2 million floor. The players' union has long refused any cap; the last cap push, in 1994, led to a strike that cancelled the World Series."
+      ],
+      "points": ["Labour deal expires 1 December", "Proposed cap $258.2M, floor $180.2M", "Last cap fight: the 1994-95 strike"],
+      "source": "CBC Sports",
+      "url": "https://www.cbc.ca/sports/baseball/mlb/what-to-know-expected-lockout-mlb-salary-cap-issue-9.7441754"
+    },
+    {
+      "id": "culture-box-office",
+      "cat": "culture",
+      "title": "Holiday Reel",
+      "headline": "Hunger Games prequel rules a soft Thanksgiving at the box office",
+      "sub": "Sunrise on the Reaping takes about $83.5 million over five days; Disney's Hexed stumbles",
+      "dek": "Big franchise, quiet holiday.",
+      "body": [
+        "Lionsgate's The Hunger Games: Sunrise on the Reaping led North America for a second weekend with roughly $83.5 million across the five-day holiday, ahead of the comedy Focker In-Law at about $39.5 million and Disney Animation's Hexed at about $32 million.",
+        "Overall holiday ticket sales of around $217 million rank among the weakest Thanksgiving totals in years, though the domestic box office is still up about 19% for 2026 so far. Avengers: Doomsday and Dune: Part Three both open on 18 December."
+      ],
+      "points": ["Sunrise on the Reaping: about $83.5M over five days", "Holiday total: about $217M", "Year to date: about $9.2B, up 19%"],
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/box-office/thanksgiving-box-office-hunger-games-sunrise-on-the-reaping-leads-focker-in-law-hexed-debut-1236960349/"
+    }
+  ],
+  "briefs": [
+    {"cat": "world", "text": "US Congress returns from the Thanksgiving break facing a funding deadline to avoid another partial shutdown.", "url": "https://wng.org/podcasts/tuesday-morning-news-december-1-2026-1796067186"},
+    {"cat": "world", "text": "A wildfire in Gangneung, South Korea, burned about 37 hectares and forced roughly 500 residents to evacuate before it was brought under control.", "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008871888"},
+    {"cat": "science", "text": "Voyager 1 became the first spacecraft to reach one light-day from Earth on 18 November.", "url": "https://space.com/space-exploration/voyager/1-light-day-from-earth-nasas-voyager-1-probe-hits-huge-milestone-in-interstellar-space"},
+    {"cat": "sports", "text": "Andhra chased 189 to beat Mumbai by four wickets in the Syed Mushtaq Ali Trophy Super League.", "url": "https://www.cricinfo.com/series/syed-mushtaq-ali-trophy-2026-27-1546522/andhra-vs-mumbai-super-league-group-b-1546789/full-scorecard"},
+    {"cat": "world", "text": "Ghana's president ordered an investigation into cyberattacks on banks' payment systems.", "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Today-at-the-newsstand-December-1-2026-2063831"},
+    {"cat": "business", "text": "Thailand's stock exchange reinstated the uptick rule for short selling through 30 December.", "url": "https://www.thaienquirer.com/76611/thai-enquirer-news-summary-december-1-2026/"},
+    {"cat": "culture", "text": "Avengers: Doomsday and Dune: Part Three are both set to open on 18 December.", "url": "https://wisevoter.com/world/us/2026/12/01/hunger-games-sunrise-leads-thanksgiving-box-office"},
+    {"cat": "science", "text": "The Atlantic hurricane season ended with four named storms making landfall.", "url": "https://abcnews.com/US/atlantic-sees-fewest-named-storms-2014-el-nino/story?id=138522190"}
+  ]
+}
