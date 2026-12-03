@@ -1,0 +1,486 @@
+{
+ "date": "2026-12-03",
+ "edition": 3,
+ "updated": "2026-12-03T05:55:00+05:30",
+ "stories": [
+  {
+   "id": "world-kyiv-strikes",
+   "cat": "world",
+   "title": "Embassy Row, Kyiv",
+   "headline": "Russian strikes kill 19 across Ukraine as a drone hits the entrance of the German embassy in Kyiv",
+   "sub": "Ten die in Kyiv and six at a Kharkiv bus station, a day after shrapnel hit the UK envoy's residence",
+   "dek": "Diplomatic quarters are no longer at the edge of the map",
+   "body": [
+    "Russian missile and drone attacks on Wednesday killed at least 19 people across Ukraine, according to authorities. Ten died in Kyiv, where more than 50 were injured, and six were killed when a morning strike hit a crowded bus station in Kharkiv. Ukraine's defence ministry said one drone struck the entrance of the German embassy, which faces the National Opera, also reported damaged.",
+    "The attack came a day after shrapnel damaged the British ambassador's residence in Kyiv. Russian foreign ministry spokeswoman Maria Zakharova suggested Ukrainian air defences may have caused that damage and repeated calls for foreign diplomats to leave. President Zelenskyy described the strikes as deliberate terror and urged allies to supply more air defences and speed up interceptor production."
+   ],
+   "points": [
+    "19 killed: 10 in Kyiv, 6 in Kharkiv, 3 elsewhere",
+    "A drone hit the German embassy entrance",
+    "UK envoy's residence was damaged a day earlier"
+   ],
+   "source": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2026-12-03/multiple-killed-in-russian-strike-on-bus-station-in-ukraine/107454308"
+  },
+  {
+   "id": "world-hormuz-lng-tanker",
+   "cat": "world",
+   "title": "Outbound and Hit",
+   "headline": "LNG tanker struck by an unidentified projectile in the Strait of Hormuz; crew, including two Indians, safe",
+   "sub": "Liberian-flagged MT Glasgow was hit while transiting the strait, and no group has claimed the attack",
+   "dek": "Every crossing of the strait is now a calculated risk",
+   "body": [
+    "An LNG tanker was hit by an unidentified projectile on Wednesday while sailing out of the Strait of Hormuz, the UK Maritime Trade Operations agency said, adding that the crew were safe. India's shipping minister, Sarbananda Sonowal, named the vessel as the Liberian-flagged MT Glasgow and said its two Indian seafarers and the rest of the crew were accounted for.",
+    "No one has claimed responsibility, and no damage to the ship has been reported. The strike follows Iranian claims earlier this week that tankers hit mines in the strait, which have not been independently verified. Brent crude rose 1.61% to $96.32 a barrel on Wednesday, adding to the pressure on oil-importing economies such as India."
+   ],
+   "points": [
+    "Vessel: Liberian-flagged LNG tanker MT Glasgow",
+    "Two Indian crew members are safe",
+    "Brent rose 1.61% to $96.32 a barrel"
+   ],
+   "source": "Gulf News (IANS)",
+   "url": "https://gulfnews.com/world/mena/two-indians-among-crew-safe-after-projectile-attack-on-tanker-in-strait-of-hormuz-indian-minister-1.500769112"
+  },
+  {
+   "id": "world-mauritania-boat",
+   "cat": "world",
+   "title": "The Atlantic Route",
+   "headline": "At least 224 migrants die after a boat from Senegal capsizes off Mauritania on its way to the Canary Islands",
+   "sub": "Mauritanian officials say 171 people survived out of 395 aboard the vessel, which set out from Bargny",
+   "dek": "The longest crossing keeps growing more dangerous",
+   "body": [
+    "At least 224 people died when a migrant boat capsized near the Mauritanian city of Nouadhibou, according to figures from Mauritanian officials, who said 395 were aboard and 171 survived. Survivors said the vessel sank shortly after setting out from Bargny, a fishing town in Senegal, bound for Spain's Canary Islands. Local officials in Senegal had put the number aboard at almost 300.",
+    "Departures from Senegal have risen sharply amid economic hardship, youth unemployment and dwindling fish stocks. Spanish interior ministry figures show 24,364 migrants reached the Canary Islands between 1 January and 15 November, up from 14,690 in the same period last year. The crossing covers roughly 1,290 km of open Atlantic."
+   ],
+   "points": [
+    "At least 224 dead and 171 survivors",
+    "The boat left Bargny in Senegal",
+    "Canary Islands arrivals: 24,364 this year"
+   ],
+   "source": "Vatican News",
+   "url": "https://www.vaticannews.va/en/world/news/2026-12/senegal-mauritania-migrant-boat-tragedy-europe-atlantic.html"
+  },
+  {
+   "id": "world-un-lebanon-report",
+   "cat": "world",
+   "title": "The Geneva Findings",
+   "headline": "UN rights office finds reasonable grounds that Israel committed war crimes in Lebanon; Israel rejects report",
+   "sub": "The 188-page report covers March to June 2026 and says some Hezbollah attacks may also be war crimes",
+   "dek": "One report, and two very different readings of it",
+   "body": [
+    "The UN human rights office said it found reasonable grounds to believe Israeli forces committed war crimes in Lebanon between March and June 2026, and that some acts may amount to crimes against humanity. The 188-page report, based on more than 350 interviews, cites the mass forcible transfer of people in the south and drone strikes that killed clearly identifiable paramedics.",
+    "It also says Hezbollah attacks on northern Israel could constitute war crimes, and recommends criminal investigations. UN rights chief Volker Türk called the findings extraordinarily distressing. Israel's ambassador to the UN in Geneva, Jonathan Peled, dismissed the report, and Israel's foreign ministry called it biased, saying it gave Hezbollah a free pass. Israel says it acted within international law."
+   ],
+   "points": [
+    "Covers March to June 2026",
+    "Based on more than 350 interviews",
+    "Israel rejects the findings as biased"
+   ],
+   "source": "The Jerusalem Post",
+   "url": "https://www.jpost.com/middle-east/article-916710"
+  },
+  {
+   "id": "world-yemen-strikes",
+   "cat": "world",
+   "title": "Fire Over Yemen",
+   "headline": "Houthi media report Saudi strikes on Sanaa and Hodeida as Yemen's renewed war intensifies",
+   "sub": "The Saudi-led coalition has not confirmed the raids; Yemen's government says it hit Houthi positions",
+   "dek": "A war that paused for years has found its momentum again",
+   "body": [
+    "Houthi-run media reported Saudi airstrikes early on Wednesday on several cities the group controls, including the capital Sanaa, the Red Sea port of Hodeida and Alturba near Taiz. The Saudi-led coalition did not confirm the operations. Yemen's government forces said they carried out 19 airstrikes on Houthi positions in Taiz and Lahj provinces, without mentioning any Saudi involvement.",
+    "On Tuesday, three Yemeni military sources told AFP that at least 60 soldiers were killed and more than 150 wounded in a Houthi missile strike on the Saudi side of the border. Yemen slid back into war in July, and fighting escalated in September when the Houthis seized the western coastline overlooking the Bab el-Mandeb strait."
+   ],
+   "points": [
+    "Reported targets: Sanaa, Hodeida, Alturba",
+    "The coalition has not confirmed the raids",
+    "At least 60 soldiers killed in a Houthi strike"
+   ],
+   "source": "Free Malaysia Today (AFP)",
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/02/houthi-media-reports-saudi-strikes-on-several-cities-in-yemen"
+  },
+  {
+   "id": "india-rajya-sabha-debate",
+   "cat": "india",
+   "title": "The Upper House Test",
+   "headline": "Rajya Sabha takes up delimitation amendment as Kharge and Amit Shah clash over Manusmriti and Sharia",
+   "sub": "The opposition seeks withdrawal of the bills; the two-day special sitting of the House ends on Thursday",
+   "dek": "Same bills, a different House, and sharper words",
+   "body": [
+    "The Rajya Sabha on Wednesday began debating the Constitution (132nd Amendment) Bill and two companion bills on delimitation and Union Territories, a day after the Lok Sabha passed the amendment by 363 votes to 166. Leader of the Opposition Mallikarjun Kharge called for the bills to be withdrawn and an all-party meeting held, questioning the use of the 2011 Census and the one-year timeline.",
+    "Home Minister Amit Shah said scriptures should be read in their historical context and asked why Congress cited the Manusmriti but not Sharia. The two-day special sitting ends on Thursday. If the amendment passes, at least half of the state legislatures must ratify it before it goes to the President for assent."
+   ],
+   "points": [
+    "Lok Sabha vote was 363 to 166",
+    "Special sitting ends on Thursday",
+    "Half the states must then ratify it"
+   ],
+   "source": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/india/sparks-fly-in-rs-over-manusmriti-sharia/"
+  },
+  {
+   "id": "india-us-trade-talks",
+   "cat": "india",
+   "title": "Talks Wrap in Delhi",
+   "headline": "India and the US conclude three days of talks in Delhi on the first phase of a bilateral trade agreement",
+   "sub": "India is seeking a 17% US tariff on its goods and could face up to 25% if the two sides fail to agree",
+   "dek": "Progress is being claimed; the details are still private",
+   "body": [
+    "India and the United States wrapped up three days of negotiations in New Delhi on Wednesday on the first phase of a proposed bilateral trade agreement. The US team was led by chief negotiator Brendan Lynch, and India's by Darpan Jain, Additional Secretary in the commerce department. Officials gave no details of what was agreed, but both sides said talks were progressing.",
+    "On Tuesday, MEA spokesperson Randhir Jaiswal said the deal had reached an advanced stage. Market access is the central issue: India wants a 17% US tariff on its exports, and without a deal its goods could face duties of up to 25%. Prime Minister Narendra Modi is expected in Florida later this month for the G20 summit."
+   ],
+   "points": [
+    "Talks ran from 30 November to 2 December",
+    "India seeks a 17% tariff on its exports",
+    "Modi expected at the G20 summit in Florida"
+   ],
+   "source": "Free Press Journal",
+   "url": "https://freepressjournal.in/business/india-us-wrap-up-fresh-trade-talks-as-tariff-stakes-rise"
+  },
+  {
+   "id": "india-rohit-pawar-quits",
+   "cat": "india",
+   "title": "Dissent in the Ranks",
+   "headline": "Rohit Pawar quits all NCP (SP) party posts in protest at its support for the delimitation legislation",
+   "sub": "The MLA calls the support a break from the party's progressive ideology and announces a farmers' march",
+   "dek": "A national vote is reshaping a regional party from within",
+   "body": [
+    "Rohit Pawar, an MLA of the Nationalist Congress Party (Sharadchandra Pawar) and grandnephew of its founder Sharad Pawar, resigned on Wednesday as party general secretary, as in-charge of its frontal organisations and from all other organisational posts. In a letter to state party president Shashikant Shinde, he said the delimitation legislation went against democratic and constitutional principles.",
+    "He described the party's backing for the bill as a betrayal of its progressive ideology. National spokesperson Clyde Crasto and state general secretary Sunil Mane had already resigned over the same issue. Pawar also announced a tractor march from Shegaon to Nagpur on 7 to 9 December, focused on farmers, farm labourers and women."
+   ],
+   "points": [
+    "Quits as general secretary and all other posts",
+    "Two office-bearers had resigned earlier",
+    "Tractor march planned for 7 to 9 December"
+   ],
+   "source": "News On AIR",
+   "url": "https://newsonair.gov.in/ncp-sharadchandra-pawar-mla-rohit-pawar-resigns-from-all-organisational-posts/"
+  },
+  {
+   "id": "india-weather-rain-fog",
+   "cat": "india",
+   "title": "Rain South, Fog North",
+   "headline": "IMD issues heavy rain alert for Tamil Nadu and Puducherry as dense fog grips Punjab and parts of the north",
+   "sub": "A low-pressure area over the Bay of Bengal moves west; snow is forecast for Himachal and Uttarakhand",
+   "dek": "Two weather systems, one country, very different mornings",
+   "body": [
+    "The India Meteorological Department has issued a yellow alert for isolated heavy rainfall of 64.5 to 115.5 mm in Tamil Nadu, Puducherry and Karaikal. A low-pressure area over the south-eastern Bay of Bengal and the Andaman and Nicobar region is expected to move westward over the next two days, bringing thunderstorms to Tamil Nadu, Andhra Pradesh and Kerala.",
+    "In the north, dense to very dense fog is forecast in parts of Punjab, with poor early-morning visibility in Haryana, Delhi and eastern Uttar Pradesh. A western disturbance is expected to bring rain and snow to higher reaches of Himachal Pradesh and Uttarakhand from 3 to 5 December. Damoh in Madhya Pradesh recorded 7.5°C, the lowest in the plains."
+   ],
+   "points": [
+    "Yellow alert: Tamil Nadu, Puducherry, Karaikal",
+    "Fishers told to avoid the Andaman Sea",
+    "Hill rain and snow expected 3 to 5 December"
+   ],
+   "source": "Down To Earth",
+   "url": "https://www.downtoearth.org.in/climate-change/daily-weather-tracker-dense-fog-across-northern-india-low-pressure-system-brings-heavy-rain-alert-in-south"
+  },
+  {
+   "id": "biz-buffett-dies",
+   "cat": "business",
+   "title": "The Oracle Rests",
+   "headline": "Warren Buffett, who built Berkshire Hathaway into a company worth about $1 trillion, dies at 96",
+   "sub": "Tributes come from business and politics for the investor who pledged most of his fortune to charity",
+   "dek": "Patience was his method, and his lesson",
+   "body": [
+    "Warren Buffett, the investor known as the Oracle of Omaha, died on Tuesday at the age of 96, Berkshire Hathaway said. Over more than 60 years at the helm he turned the company into one worth about $1 trillion, delivering average annual returns of nearly 19% to shareholders, compared with almost 11% for the S&P 500.",
+    "He handed the chief executive role to Greg Abel at the end of 2025, and Abel called him the greatest investor of all time. Bloomberg put his net worth at $160 billion, and more than 99% of his wealth is set to go to a charitable trust overseen by his three children. Bill Gates, Barack Obama and Tim Cook were among those paying tribute."
+   ],
+   "points": [
+    "Died on 1 December, aged 96",
+    "Nearly 19% average annual return over 60 years",
+    "Greg Abel succeeded him as chief executive"
+   ],
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-131051908.html"
+  },
+  {
+   "id": "biz-sensex-slump",
+   "cat": "business",
+   "title": "A Deeper Red",
+   "headline": "Sensex sinks 852 points and Nifty ends at 25,670 as oil climbs and investors brace for the RBI decision",
+   "sub": "IT and rate-sensitive stocks weigh on a second straight day of losses before Friday's policy announcement",
+   "dek": "Caution has a price, and the market is paying it",
+   "body": [
+    "The BSE Sensex fell 852.39 points, or 1.01%, to close at 83,630.69 on Wednesday, after touching an intraday low of 83,215.06. The Nifty ended 223.25 points lower at 25,670. It was a second straight day of losses, with Tata Consultancy Services, InterGlobe Aviation, HCL Tech, Titan, Bharti Airtel and Power Grid among the biggest drags.",
+    "Brent crude rose 1.61% to $96.32 a barrel amid tension in West Asia, while firm US Treasury yields weighed on the rupee. Stronger-than-expected second-quarter growth has added to expectations of an RBI rate increase, with the policy decision due on 4 December. Trent, Adani Ports, Axis Bank and Mahindra & Mahindra bucked the trend."
+   ],
+   "points": [
+    "Sensex: 83,630.69, down 1.01%",
+    "Nifty: 25,670, down 0.86%",
+    "RBI policy decision due on 4 December"
+   ],
+   "source": "The Pioneer",
+   "url": "https://dailypioneer.com/business/sensex-tumbles-852-points-nifty-ends-at-25670-as-market-decline-continues"
+  },
+  {
+   "id": "biz-car-sales-november",
+   "cat": "business",
+   "title": "Festive Gear Shift",
+   "headline": "Passenger vehicle wholesales rise 10.5% in November to over 4.6 lakh units as Diwali falls in the month",
+   "sub": "Maruti Suzuki grows 12.3% and Tata Motors' EV sales roughly double, while Toyota slips 16%",
+   "dek": "A November Diwali lifted November's numbers",
+   "body": [
+    "Carmakers sent more than 4.6 lakh passenger vehicles to dealers in November, up 10.5% from a year earlier, as Dhanteras and Diwali fell in November this year. Market leader Maruti Suzuki dispatched 1,92,021 units, up 12.3%. Tata Motors grew 5.1% to 60,358, with its electric vehicle sales roughly doubling to 15,892 from 7,911.",
+    "Mahindra was nearly flat at 56,424 units, citing festive holidays, planned maintenance and absenteeism. Hyundai rose 3% to 51,850 and MG jumped 51.3% to 8,708. Toyota fell 16% to 25,283, the only maker down both on the year and on the month. Most companies saw sales dip from October, the peak of the festive season."
+   ],
+   "points": [
+    "Wholesales up 10.5% year on year",
+    "Maruti Suzuki: 1,92,021 units, up 12.3%",
+    "Tata EV sales: 15,892, up from 7,911"
+   ],
+   "source": "Autocar India",
+   "url": "https://www.autocarindia.com/industry/november-2026-car-sales-pv-sales-grow-105-percent-yoy-441469"
+  },
+  {
+   "id": "tech-amazon-ergo",
+   "cat": "tech",
+   "title": "Amazon Opens Up",
+   "headline": "Amazon releases Ergo, its first in-house open-weight AI model, with 1.1 trillion parameters for agents",
+   "sub": "AWS pitches the model as a way for companies to keep prompts and data in-house and control costs",
+   "dek": "The open-model race gains another heavyweight",
+   "body": [
+    "Amazon has released Ergo, its first internally developed open-weight AI model, at its AWS re:Invent conference in Las Vegas. The 1.1-trillion-parameter model is built for long-running tasks such as AI agents and coding, and organisations can download it to run on their own infrastructure or serve it with tools such as SGLang and vLLM.",
+    "AWS chips executive Ron Diamant said customers want privacy and cost control. Amazon presents Ergo as a faster or cheaper alternative to proprietary models on its cloud, including Anthropic's Claude and OpenAI's GPT. Running on Amazon's Trainium3 chips through Bedrock, it generates more than 400 tokens a second, and a turbo mode reaches 2,200."
+   ],
+   "points": [
+    "1.1 trillion parameters",
+    "Open weights that firms can run themselves",
+    "Turbo mode: 2,200 tokens per second"
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+  },
+  {
+   "id": "tech-nvidia-orbit",
+   "cat": "tech",
+   "title": "Data Centres in Orbit",
+   "headline": "Nvidia and SpaceX unveil Kyber Galaxy, a space-qualified AI computing system meant for orbital data centres",
+   "sub": "The design packs 72 Rubin GPUs and 36 Vera CPUs into one-third the size of its Earth-based counterpart",
+   "dek": "Computing power is looking up, quite literally",
+   "body": [
+    "Nvidia has announced a computing platform for orbital data centres built around Kyber Galaxy, a system co-designed with SpaceX. Unveiled at Nvidia's GTC Washington, D.C. event on Tuesday, it links 72 Rubin GPUs and 36 Vera CPUs over NVLink, matching the compute density of the Earth-based Vera Rubin NVL72 in a third of the size, with radiation tolerance built in.",
+    "The systems are designed to run on solar power and shed heat into space through radiators, and are to be integrated with SpaceX satellites in low Earth orbit. Elon Musk said fully reusable Starship rockets would make it feasible to deliver such satellites at scale. Nvidia gave no launch date and said features remain in various stages of development."
+   ],
+   "points": [
+    "72 Rubin GPUs and 36 Vera CPUs",
+    "Solar-powered and cooled by radiators",
+    "No launch date announced"
+   ],
+   "source": "NVIDIA Newsroom",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+  },
+  {
+   "id": "sci-europa-clipper-flyby",
+   "cat": "science",
+   "title": "One Last Look Home",
+   "headline": "NASA's Europa Clipper swings past Earth on Thursday for a gravity boost on its way to Jupiter",
+   "sub": "The flyby adds the speed the probe needs to reach Jupiter's icy moon Europa, with arrival due in 2030",
+   "dek": "Home planet as slingshot, one final time",
+   "body": [
+    "NASA's Europa Clipper makes its closest approach to Earth on Thursday, 3 December, in a gravity-assist flyby. Earth's gravity will bend the spacecraft's path and add the speed it needs to reach the Jupiter system, part of a journey of about 1.8 billion miles. Closest approach is set for 4:15 pm US Eastern time, early on Friday morning in India.",
+    "Launched on a Falcon Heavy rocket in October 2024, the spacecraft flew past Mars in March 2025. It is due to reach Jupiter in 2030 to study Europa, an icy moon thought to hold an ocean beneath its crust. NASA suggests following the flyby in real time through its Eyes on the Solar System tool."
+   ],
+   "points": [
+    "Closest approach on 3 December",
+    "Gravity assist toward Jupiter",
+    "Arrival at Jupiter due in 2030"
+   ],
+   "source": "NASA Science",
+   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
+  },
+  {
+   "id": "sci-pa30-knots",
+   "cat": "science",
+   "title": "Pearls from 1181",
+   "headline": "Streaks around supernova remnant Pa 30, tied to a star seen in 1181, turn out to be chains of gas knots",
+   "sub": "Gemini North observations reveal about ten times as many filaments as earlier images showed",
+   "dek": "Medieval sky-watchers saw the flash; now we read the debris",
+   "body": [
+    "Astronomers using the Gemini North telescope in Hawaii have found that the long streaks around Pa 30, the remnant of a stellar explosion recorded in 1181 in Japanese, Chinese and Arabic records, are chains of gas knots strung like pearls. Each knot is more than ten times wider than Neptune's orbit, the team reports in The Astrophysical Journal.",
+    "Observations of sulfur revealed roughly ten times as many filaments as earlier images. Pa 30, about 7,500 light-years away, is the only known Type Iax supernova remnant in the Milky Way. Its surviving 'zombie' star sits almost exactly at the centre, suggesting a highly symmetric explosion, possibly from two colliding white dwarfs."
+   ],
+   "points": [
+    "Explosion recorded in 1181",
+    "About 7,500 light-years away",
+    "Only known Type Iax remnant in our galaxy"
+   ],
+   "source": "ScienceDaily (ISTA)",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm"
+  },
+  {
+   "id": "health-cdc-measles-plan",
+   "cat": "health",
+   "title": "Winning Back a Status",
+   "headline": "CDC director says a plan to regain US measles elimination status is coming, but recovery may take years",
+   "sub": "Erica Schwartz says regaining the status in 2028 would be a stretch after the US lost it in November",
+   "dek": "Elimination is quick to lose and slow to earn back",
+   "body": [
+    "The US Centers for Disease Control and Prevention will soon publish a plan to regain the country's measles elimination status, director Erica Schwartz said on Wednesday at a Washington think tank. A Pan American Health Organization committee stripped the US of the status in November. The country has recorded more than 6,000 measles cases.",
+    "The plan, expected late this year or early next, rests on five pillars: earlier detection, community engagement, a stronger public health workforce, higher vaccination rates and global partnerships. Schwartz said the status was unlikely to return in 2027 and that 2028 would be a stretch. Canada, the UK and Spain have also lost their elimination status."
+   ],
+   "points": [
+    "US lost elimination status in November",
+    "More than 6,000 measles cases recorded",
+    "Plan rests on five pillars"
+   ],
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/02/cdc-director-measles-elimination-status-remarks/"
+  },
+  {
+   "id": "health-achilles-injections",
+   "cat": "health",
+   "title": "No Better Than Sham",
+   "headline": "Popular injections for Achilles tendon pain work no better than a placebo after a year, BMJ trial finds",
+   "sub": "A corticosteroid version helped a little at six weeks, but those patients fared worse by 26 weeks",
+   "dek": "Short-term relief and long-term repair are not the same",
+   "body": [
+    "A common injection treatment for Achilles tendon pain gave no clear benefit over a sham procedure after 12 months, according to a randomised trial published in The BMJ. The INJECT trial enrolled 192 adults with midportion Achilles tendinopathy through a radiology clinic in Melbourne, Australia, comparing high-volume injections, with and without corticosteroid, against a placebo injection.",
+    "The version without corticosteroid showed no advantage at any stage. Adding corticosteroid brought a modest improvement at six weeks, but by 26 weeks those patients did worse than the group given injections without it. No serious adverse events were recorded. An accompanying editorial said patients should not be told the injections will repair or cure the condition."
+   ],
+   "points": [
+    "192 adults in a randomised trial",
+    "No clear benefit over sham at 12 months",
+    "Steroid gains at 6 weeks faded by 26"
+   ],
+   "source": "ScienceDaily (The BMJ)",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128193131.htm"
+  },
+  {
+   "id": "sport-gukesh-game7",
+   "cat": "sports",
+   "title": "Halfway in Geneva",
+   "headline": "Gukesh holds Sindarov to a 48-move draw in Game 7 but still trails 4.5-2.5 in the World Championship",
+   "sub": "Playing Black, the Indian pressed in a sharp French Defence before Sindarov steered the game to a draw",
+   "dek": "A steadier day, though the gap is unchanged",
+   "body": [
+    "D Gukesh drew Game 7 of the World Chess Championship against Javokhir Sindarov on Wednesday, leaving the Uzbek grandmaster ahead 4.5-2.5 at the halfway mark. Playing Black in a French Defence Exchange Variation, Gukesh pressed in a complex middlegame in which both sides castled long, and he led on the clock from move 28 in a position that stayed level.",
+    "In the endgame Sindarov gave up a bishop to win a passed f-pawn, leaving him with two pawns for a piece, and he claimed the draw after 48 moves. Commentator Peter Svidler suggested Gukesh might have done better earlier with a well-placed dark-squared bishop. Gukesh has the white pieces in Game 8 on Thursday."
+   ],
+   "points": [
+    "Score: Sindarov 4.5, Gukesh 2.5",
+    "Drawn in 48 moves",
+    "Gukesh has White in Game 8"
+   ],
+   "source": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/d-gukesh/world-chess-championship-game-7-ends-in-chaotic-draw-sindarov-maintains-4-5-2-5-lead"
+  },
+  {
+   "id": "sport-epl-midweek",
+   "cat": "sports",
+   "title": "Four Points Clear",
+   "headline": "Arsenal held 1-1 at Brentford as Manchester City close the gap to four points; Manchester United lose again",
+   "sub": "Dango Ouattara's 88th-minute equaliser costs the leaders, and United's winless league run reaches 11",
+   "dek": "The top tightens while the bottom grows more anxious",
+   "body": [
+    "Premier League leaders Arsenal dropped points for a third straight game on Wednesday, drawing 1-1 at Brentford after Dango Ouattara equalised in the 88th minute to cancel out Eberechi Eze's first-half opener. Manchester City beat Leeds 2-0 with first-half goals from Enzo Fernandez and Erling Haaland to stay second, four points behind.",
+    "Manchester United lost 2-1 at Newcastle, where Harvey Barnes scored twice, extending their league run without a win to 11 games and keeping them in the relegation zone. Elsewhere, Liverpool beat Sunderland 2-1 with a stoppage-time winner from Bradley Barcola, and Chelsea scored twice in added time to beat Crystal Palace 2-1."
+   ],
+   "points": [
+    "Arsenal lead City by four points",
+    "Man United: 11 league games without a win",
+    "Liverpool move up to third"
+   ],
+   "source": "ABC News (AP)",
+   "url": "https://abcnews.com/Sports/wireStory/man-united-loses-premier-league-arsenal-drops-points-138614277"
+  },
+  {
+   "id": "sport-f1-finale",
+   "cat": "sports",
+   "title": "Last Lap in Abu Dhabi",
+   "headline": "F1 heads to its Abu Dhabi finale with both titles settled and a three-way fight for third place",
+   "sub": "Champion Kimi Antonelli can set a record for wins by a first-time title winner with an 11th victory",
+   "dek": "The crowns are decided; the margins still matter",
+   "body": [
+    "Formula One's season ends at the Abu Dhabi Grand Prix on Sunday with both championships already decided. Kimi Antonelli clinched the drivers' title in Mexico City with four races left, becoming the youngest champion at 20 years and 68 days, and Mercedes secured its ninth constructors' crown in São Paulo. Max Verstappen is assured of second place.",
+    "Third place is still open between George Russell on 282 points, Lewis Hamilton on 275 and Lando Norris on 274. Red Bull and McLaren are level on 456 points in the constructors' race, with each place worth roughly $8-9 million in prize money. An 11th win would give Antonelli the record for victories by a debut champion."
+   ],
+   "points": [
+    "Antonelli: youngest champion, at 20",
+    "Russell 282, Hamilton 275, Norris 274",
+    "Red Bull and McLaren level on 456"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/f1/story/_/id/50662024/lewis-hamilton-george-russell-lando-norris-formula-1-abu-dhabi-grand-prix"
+  },
+  {
+   "id": "culture-michael-caine",
+   "cat": "culture",
+   "title": "Farewell, Alfie",
+   "headline": "Michael Caine, two-time Oscar winner and star of Alfie and The Italian Job, dies at 93 in London",
+   "sub": "His family say he died peacefully at home with his wife Shakira, children and grandchildren beside him",
+   "dek": "Six decades on screen, from Zulu to Gotham",
+   "body": [
+    "Michael Caine, one of Britain's best-known film actors, has died at his home in London aged 93, his family said on Tuesday. Born Maurice Joseph Micklewhite in 1933, he became an international star in the 1960s with Zulu, The Ipcress File and Alfie, which brought his first Oscar nomination. He later won two Academy Awards for supporting roles.",
+    "Those awards came for Hannah and Her Sisters and The Cider House Rules. Younger audiences knew him as Alfred, Batman's butler, in Christopher Nolan's trilogy. He served in the Korean War, was knighted in 2000 and retired from acting in 2023 after The Great Escaper, having made more than 100 films across six decades."
+   ],
+   "points": [
+    "Died at home in London, aged 93",
+    "Two Oscars, both for supporting roles",
+    "Knighted in 2000; retired in 2023"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93"
+  },
+  {
+   "id": "culture-dafoe-berlinale",
+   "cat": "culture",
+   "title": "Dafoe Takes the Chair",
+   "headline": "Willem Dafoe named jury president for the 77th Berlin International Film Festival in February 2027",
+   "sub": "The four-time Oscar nominee first came to the Berlinale in 1986 and won its honorary Golden Bear in 2018",
+   "dek": "A long friendship with a festival gets a new chapter",
+   "body": [
+    "Willem Dafoe will lead the international jury at the 77th Berlinale, which runs from 10 to 21 February 2027, the festival has announced. The jury will award the Golden Bear and Silver Bears in the main competition. Dafoe, a four-time Academy Award nominee, follows recent jury presidents including Wim Wenders, Todd Haynes, Lupita Nyong'o and Kristen Stewart.",
+    "He first attended the festival in 1986 with To Live and Die in L.A., served on its jury in 2007 and received an Honorary Golden Bear for lifetime achievement in 2018. Festival director Tricia Tuttle praised his range and emotional depth, and Dafoe said he was honoured by the invitation and looked forward to returning to Berlin."
+   ],
+   "points": [
+    "Festival runs 10 to 21 February 2027",
+    "Served on the Berlinale jury in 2007",
+    "Honorary Golden Bear in 2018"
+   ],
+   "source": "Deadline (via Yahoo)",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/willem-dafoe-named-jury-president-111325561.html"
+  }
+ ],
+ "briefs": [
+  {
+   "cat": "world",
+   "text": "Gadi Eisenkot reached a coalition deal with Naftali Bennett and Yair Lapid's B'Yachad, but is still short of a Knesset majority.",
+   "url": "https://www.timesofisrael.com/liveblog_entry/yashar-and-byachad-reach-coalition-agreement-in-significant-step-toward-formation-of-a-government/"
+  },
+  {
+   "cat": "world",
+   "text": "Israeli forces raided six illegal settler outposts near Shiloh after arson and vandalism at three Christian sites in the West Bank.",
+   "url": "https://www.timesofisrael.com/liveblog-december-02-2026/"
+  },
+  {
+   "cat": "world",
+   "text": "The UAE withdrew from the four-country group set up to broker an end to Sudan's war, citing differing perspectives.",
+   "url": "https://www.justsecurity.org/166508/early-edition-december-2-2026/"
+  },
+  {
+   "cat": "world",
+   "text": "US Senate Democrats chose Chuck Schumer as majority leader for the new Congress, beating Chris Van Hollen 38-12 in a closed vote.",
+   "url": "https://www.justsecurity.org/166508/early-edition-december-2-2026/"
+  },
+  {
+   "cat": "tech",
+   "text": "Canada says about 125,000 documents were affected in a breach of its export permit system; around 4,600 people and groups were notified.",
+   "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/"
+  },
+  {
+   "cat": "science",
+   "text": "Potatoes grew about as well in simulated lunar soil mixed with 30% vermicompost as in Earth soil, an Oregon State study found.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+  },
+  {
+   "cat": "health",
+   "text": "Fewer than 1 in 14 young people treated for opioid overdose had a Medicaid-paid naloxone fill within 30 days, a Brown study found.",
+   "url": "https://www.brightsurf.com/news/L5923298/are-emergency-departments-missing-a-chance-to-equip-young-overdose-survivors-with-naloxone.html"
+  },
+  {
+   "cat": "sports",
+   "text": "Kuwait withdrew from the World Youth Goalball Championships in Kazakhstan to avoid facing Israel, citing its rejection of normalisation.",
+   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-2-2026/4144775"
+  }
+ ]
+}
