@@ -6,6 +6,19 @@
  },
  "posts": [
   {
+   "id": "daily-2026-12-06",
+   "title": "Clocks, Counts and Code",
+   "sub": "A coalition deadline in Israel, a deadly raid in Balochistan, a jittery Wall Street and India's states take their turn",
+   "quote": "Some mornings the news keeps time; today several clocks are ticking at once.",
+   "tag": "Daily Note",
+   "color": "#d9d2ec",
+   "style": "bars",
+   "auto": true,
+   "body": "Good morning, and welcome to Sunday's shelf.\n\n## Clocks running out\nGadi Eisenkot's mandate to form Israel's next government expires at the end of today. On Saturday all six lawmakers of Naftali Bennett's B'Yachad moved to his Yashar party, lifting it to 27 seats, level with Likud, while United Torah Judaism's rabbis met on his draft bill without announcing a decision. In Gambia, voters chose among seven presidential candidates, including the incumbent Adama Barrow, and official results are expected today.\n\n## Danger at the edges\nIn Balochistan, eight hostages were killed in an attack on the Reko Diq mining camp before commandos retook it. The province's chief minister accused India and Afghanistan of backing the attackers; India denies the charge. Near the Strait of Hormuz, a US F-16 went down and its pilot was rescued; the US is investigating, while Iran says another US jet fired the missile. In Ukraine, overnight strikes killed at least four people and damaged a dam at Kaniv.\n\n## India: the states take their turn\nThe delimitation amendment now needs the approval of 14 of the 28 state legislatures, and at least 13 are set to ratify it. Mamata Banerjee has warned that the TMC could leave the INDIA bloc if partners take back MPs who cross-voted. In Tirupati, Prime Minister Modi is attending the police chiefs' conference, with a policing roadmap towards 2047 on the agenda. And in Odisha's Balasore district, eleven people have died after drinking suspected spurious liquor.\n\n## Money and machines\nWall Street had a rough Friday: the Nasdaq fell 2.4% as AI shares slid, and US payrolls dropped by 6,000 in November. At the Doha Forum, MI6 chief Blaise Metreweli urged leaders to *act now* on AI risks, while Canada says AI-assisted intrusions exposed 125,000 export-control documents.\n\n**Worth your attention**\n\n- More than **11,000** captive-bred giant wētā have helped the insect recover at 10 New Zealand sites\n- WHO counts **12,550** confirmed Ebola cases in Congo, with a Bundibugyo-specific vaccine candidate now in trials\n- US measles cases are nearing **7,000** this year, the most since 1991\n- Chelsea beat 10-man Liverpool 3-0, and PNB won the Lal Bahadur Shastri hockey title\n\nEvery story has its own sleeve on the shelf: pull one out and give it a spin.",
+   "created": 1796516385949,
+   "updated": 1796516385949
+  },
+  {
    "id": "daily-2026-12-05",
    "title": "Rates, Records and Rolls",
    "sub": "A bigger RBI hike, a record El Niño, and a busy day for Indian sport and civic life",

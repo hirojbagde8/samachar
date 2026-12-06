@@ -1,448 +1,416 @@
 {
- "date": "2026-12-05",
- "edition": 5,
- "updated": "2026-12-05T06:03:00+05:30",
- "stories": [
-  {
-   "id": "india-rbi-hike-50bps",
-   "cat": "india",
-   "title": "Half-Point Squeeze",
-   "headline": "RBI raises repo rate by 50 basis points to 6% as retail inflation crosses its 6% tolerance ceiling",
-   "sub": "The MPC voted 5-1 for the larger hike and kept its stance of calibrated tightening",
-   "dek": "The central bank takes a bigger step to cool prices",
-   "body": [
-    "The Reserve Bank of India's Monetary Policy Committee on Friday raised the repo rate by 50 basis points to 6.00% at the end of its December 2-4 meeting. The standing deposit facility rate moves to 5.75% and the marginal standing facility rate to 6.25%. Five members backed the half-point move, while Nagesh Kumar preferred 25 basis points.",
-    "Headline retail inflation reached 6.1% in October, above the 6% upper tolerance level, and core inflation rose to 4.5%. The RBI now projects 2026-27 inflation at 5.3% and growth at 7.5%, citing risks from an extended El Niño and strong credit growth. It also simplified rules for foreign portfolio investment in corporate debt."
-   ],
-   "points": [
-    "Repo 6.00%; SDF 5.75%; MSF and Bank Rate 6.25%",
-    "Vote 5-1; one member wanted a 25 bp hike",
-    "FY27 forecasts: GDP 7.5%, CPI 5.3%"
-   ],
-   "source": "TaxGuru",
-   "url": "https://taxguru.in/rbi/rbi-raises-repo-rate-50-basis-points-6-percent-announces-regulatory-measures.html"
-  },
-  {
-   "id": "world-israel-coalition-deadline",
-   "cat": "world",
-   "title": "Sunday Deadline",
-   "headline": "Eisenkot's party rejects Netanyahu's concessions as the deadline to form an Israeli government nears",
-   "sub": "Netanyahu offered an October 7 state inquiry and a judicial reform freeze; Yashar says he must go",
-   "dek": "Offers on the table, and a clock running down",
-   "body": [
-    "Caretaker Prime Minister Benjamin Netanyahu said on Friday that all his proposals to opposition parties remained open. They include a state commission of inquiry into the October 7, 2023 attacks led by an agreed judge, a freeze on his judicial reforms and a conscription law, drafted with his Haredi allies, designed to survive High Court review.",
-    "Gadi Eisenkot's Yashar party replied that Israel needed new leadership and accused Netanyahu of pressuring Knesset members. Eisenkot, who met President Isaac Herzog on Friday, said he would seek the broadest possible government next week. His mandate runs out on Sunday, though he can ask for a 14-day extension. Six MPs who split from Naftali Bennett have held talks with him."
-   ],
-   "points": [
-    "Mandate deadline is Sunday; 14-day extension possible",
-    "Netanyahu offers an October 7 state inquiry",
-    "Eisenkot met President Herzog on Friday"
-   ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions"
-  },
-  {
-   "id": "world-us-house-260",
-   "cat": "world",
-   "title": "The 260 Mark",
-   "headline": "Democrats reach 260 US House seats after a Minnesota recount, their highest total since 1990",
-   "sub": "Two Louisiana seats remain undecided ahead of runoffs on December 12",
-   "dek": "A recount in farm country settles most of the House tally",
-   "body": [
-    "Democrat Jake Johnson, a 43-year-old maths teacher who has never held elected office, has narrowly won Minnesota's southern district after a recount, defeating Republican Representative Brad Finstad by about 320 votes out of more than 320,000 cast. The result gives Democrats 260 seats in the next House, the party's highest total since 1990.",
-    "Forty-eight Democrats flipped Republican-held seats in November. Two races, in Louisiana's 5th and 6th districts, will be settled in runoffs on December 12. Democrats also hold a 56-44 Senate majority. President Donald Trump said divided government could be very powerful and signalled openness to some cooperation, while warning he would reject legislation he opposed."
-   ],
-   "points": [
-    "Minnesota race decided by about 320 votes",
-    "48 Democratic flips in November",
-    "Louisiana runoffs on December 12"
-   ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/4/democrats-secure-260-seats-in-us-house-the-most-in-more-than-30-years"
-  },
-  {
-   "id": "world-tunisia-boat-sinking",
-   "cat": "world",
-   "title": "Off Mahdia's Coast",
-   "headline": "At least 23 migrants, including four children, die after their boat sinks off Tunisia's eastern coast",
-   "sub": "Tunisian authorities rescued at least 14 people as the search continued into the night",
-   "dek": "Another crossing ends in loss on the central Mediterranean",
-   "body": [
-    "At least 23 people died, four of them children, when a migrant boat sank off Tunisia's eastern coast on Friday, according to Tunisian officials. Rescuers pulled at least 14 people from the water and the search went on after dark. A spokesperson for the Mahdia prosecutor's office said everyone aboard came from sub-Saharan Africa. Local radio said the boat had left from Maloulch near Mahdia.",
-    "The International Organization for Migration says at least 1,133 people have died or gone missing on the central Mediterranean route this year, and warns the real figure may be higher. Tunisia lies about 145 km from the Italian island of Lampedusa. In 2023 it signed a 255 million euro agreement with the EU, almost half of it aimed at irregular migration."
-   ],
-   "points": [
-    "23 dead, four of them children; 14 rescued",
-    "Boat left from near Mahdia",
-    "IOM: 1,133 dead or missing on the route this year"
-   ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia"
-  },
-  {
-   "id": "world-sarov-nuclear-centre",
-   "cat": "world",
-   "title": "Sarov Incident",
-   "headline": "Five staff killed in an incident at a Russian nuclear research centre in Sarov; radiation reported normal",
-   "sub": "The VNIIEF institute gave no cause and said the site posed no threat to people or the environment",
-   "dek": "A closed research city reports deaths but few details",
-   "body": [
-    "Five people were killed in an incident at the All-Russian Scientific Research Institute of Experimental Physics, known as VNIIEF, in the western Russian city of Sarov. The institute did not say what happened, but said the event was unlikely to recur and posed no danger to people or the environment. It said the affected site carries out non-nuclear production.",
-    "VNIIEF said facilities holding fissile materials were not at risk. Emergency services reported radiation levels within the normal range, and local authorities said the centre was operating as usual. The report, compiled with Reuters, was published as a developing story, and no further details about the victims or the cause had been released."
-   ],
-   "points": [
-    "Five killed at VNIIEF in Sarov",
-    "Radiation within the normal range",
-    "Institute says no threat to the public"
-   ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre"
-  },
-  {
-   "id": "world-nizhny-novgorod-drones",
-   "cat": "world",
-   "title": "Smoke Over Dzerzhinsk",
-   "headline": "Drones reportedly hit near an explosives plant and an army arsenal in Russia's Nizhny Novgorod region",
-   "sub": "Residents reported fires and blasts overnight; the damage and any casualties were unclear",
-   "dek": "The long-range drone war reaches deep into Russia again",
-   "body": [
-    "Residents of Russia's Nizhny Novgorod region reported fires and explosions overnight into Friday near two military-industrial sites, the Sverdlov explosives plant in Dzerzhinsk and a Defence Ministry arsenal in Yuganets, during what appeared to be a drone attack. Blasts and air defence fire were also reported in Kstovo, and monitoring channels shared footage of a large smoke plume over Dzerzhinsk.",
-    "The Kyiv Independent said it could not verify the reports, and the extent of damage or casualties was unclear. Temporary flight restrictions were imposed at Nizhny Novgorod's Chkalov Airport. No official Russian account of the damage was reported as the story developed on Friday morning."
-   ],
-   "points": [
-    "Sverdlov plant in Dzerzhinsk reportedly targeted",
-    "Arsenal in Yuganets also reported hit",
-    "Flight curbs at Chkalov Airport"
-   ],
-   "source": "The Kyiv Independent",
-   "url": "https://kyivindependent.com/fires-explosions-reported-in-russias-nizhny-novgorod-oblast-amid-drone-attack/"
-  },
-  {
-   "id": "india-quad-counter-terror",
-   "cat": "india",
-   "title": "Canberra Compact",
-   "headline": "Quad officials agree to deepen counterterrorism cooperation and study threats from drones and AI",
-   "sub": "Senior officials of India, the US, Japan and Australia met in Canberra and issued a joint statement",
-   "dek": "Four partners widen their watch on new tools of terror",
-   "body": [
-    "Senior officials from India, the United States, Japan and Australia met in Canberra on Thursday for Quad talks on counterterrorism. In a joint statement released on Friday night, the four countries condemned terrorism in all its forms, including cross-border terrorism, called for perpetrators to be brought to justice and urged all UN member states to cooperate.",
-    "The group pledged to deepen what it called action-oriented cooperation in support of a free and open Indo-Pacific. Officials discussed how terrorist groups use uncrewed aerial systems and artificial intelligence and shared ideas on countering them. They also agreed to keep exchanging information on terrorists and their proxies and to work together in multilateral forums."
-   ],
-   "points": [
-    "Talks held in Canberra on Thursday",
-    "Statement condemns cross-border terrorism",
-    "Focus on drone and AI threats"
-   ],
-   "source": "ThePrint (PTI)",
-   "url": "https://theprint.in/india/quad-nations-resolve-to-expand-counter-terror-cooperation/3118195/"
-  },
-  {
-   "id": "india-parliament-winter-session",
-   "cat": "india",
-   "title": "Recess Before Winter",
-   "headline": "Both Houses of Parliament prorogued; winter session expected to run from about December 21 to 30",
-   "sub": "Official dates are yet to be notified, though opposition MPs and media reports point to late December",
-   "dek": "A short pause after a marathon special sitting",
-   "body": [
-    "Both Houses of Parliament were prorogued on December 4 under Article 85(2), ending a 113-day stretch without prorogation. The step followed a special sitting from November 30 to December 3 that handled three linked bills to implement the women's reservation law. Media reports suggest the winter session will open on December 18 or 21 and close around December 30, with a Christmas break.",
-    "TMC MP Derek O'Brien posted dates of December 21 to 30 and joked that the House would sit on Christmas Day. The session is expected to take up the first batch of supplementary demands for grants. Opposition parties plan to raise the special intensive revision of electoral rolls and their allegations against Chief Election Commissioner Gyanesh Kumar."
-   ],
-   "points": [
-    "Prorogued under Article 85(2) on December 4",
-    "Winter session likely around December 21-30",
-    "Supplementary demands for grants expected"
-   ],
-   "source": "The Week",
-   "url": "https://www.theweek.in/news/india/2026/12/04/winter-session-of-parliament-likely-to-begin-from-december-21-reports.html"
-  },
-  {
-   "id": "india-ec-voter-hearings",
-   "cat": "india",
-   "title": "Rolls Under the Lens",
-   "headline": "Election Commission makes field checks and hearings mandatory for pre-poll voter enrolment and transfers",
-   "sub": "The rules apply from 150 days before a House's term ends and bar bulk filing, including by party agents",
-   "dek": "Tighter checks on who joins the rolls before a vote",
-   "body": [
-    "The Election Commission has told chief electoral officers in all states and Union Territories that applications to join the voter list or shift registration must go through field verification and a personal hearing. The rule applies from 150 days before the term of the Lok Sabha or a state assembly ends. Hearings may be in person or online, with a photo or screenshot uploaded to ECINET.",
-    "Bulk applications will not be accepted from anyone, including booth-level agents of political parties, though one person may file up to six forms for family members at the same address. First-time voters aged 18 to 21 applying through Form 6 are exempt. The circular said surges in applications before polls warranted careful examination."
-   ],
-   "points": [
-    "Starts 150 days before a House's term ends",
-    "Bulk filing banned; family limit of six forms",
-    "Extra scrutiny if applications top 4% of a booth's roll"
-   ],
-   "source": "ThePrint (PTI)",
-   "url": "https://theprint.in/india/ec-makes-personal-hearings-mandatory-for-voter-enrolment-address-transfers-ahead-of-polls-bans-bulk-filing/3116542/"
-  },
-  {
-   "id": "biz-sensex-rbi-rally",
-   "cat": "business",
-   "title": "Banks Lead the Bounce",
-   "headline": "Sensex rises 430 points to end a three-day slide as bank stocks rally after the RBI's half-point hike",
-   "sub": "The Nifty closed at 25,698.90 as investors read the larger move as an early strike on inflation",
-   "dek": "Markets cheer a bigger hike, hoping for fewer to come",
-   "body": [
-    "The BSE Sensex closed up 429.57 points, or 0.52%, at 83,796.94 on Friday, and the Nifty rose 50.40 points, or 0.20%, to 25,698.90. Banking shares led the gains, with the Nifty Bank, PSU Bank and Private Bank indices outperforming. HCLTech, Axis Bank and Kotak Mahindra Bank were among the top Nifty gainers, and IT and FMCG stocks also drew buying.",
-    "Analysts said the RBI's 50 basis point increase, larger than the 25 points many expected, was read as an earlier push against inflation that could mean fewer hikes later. The Nifty Midcap 100 was flat and the Smallcap 100 slipped 0.20%, while consumer durables and cement lagged. Analysts placed resistance at 25,800 and support at 25,500."
-   ],
-   "points": [
-    "Sensex 83,796.94, up 429.57",
-    "Nifty 25,698.90, up 50.40",
-    "Banks lead; cement and durables lag"
-   ],
-   "source": "Free Press Journal",
-   "url": "https://www.freepressjournal.in/business/sensex-rebounds-430-points-after-rbi-rate-hike-nifty-closes-near-25700"
-  },
-  {
-   "id": "biz-anthropic-nasdaq-100",
-   "cat": "business",
-   "title": "Fast Entry",
-   "headline": "Anthropic to join the Nasdaq-100 on December 21 under fast-entry rules for newly listed companies",
-   "sub": "The AI company, listed as ANT, will be added at the index's annual December reconstitution",
-   "dek": "A newcomer gets a quick ticket into a benchmark",
-   "body": [
-    "Nasdaq said on Thursday that Anthropic, PBC, which trades under the ticker ANT, will join the Nasdaq-100 Index before the market opens on Monday, December 21. The addition coincides with the index's regular annual December reconstitution and uses the methodology's Fast Entry provisions, an accelerated route for newly listed companies that meet its eligibility requirements.",
-    "Nasdaq said full reconstitution results, including any other additions and removals, will be announced after the market closes on Friday, December 11. The release did not say which existing member, if any, would make way for the new entrant, and it did not list the eligibility tests applied."
-   ],
-   "points": [
-    "Effective before market open, December 21",
-    "Added under Fast Entry provisions",
-    "Full index changes due December 11"
-   ],
-   "source": "Nasdaq",
-   "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
-  },
-  {
-   "id": "tech-linux-ipv6-flaw",
-   "cat": "tech",
-   "title": "A 21-Year-Old Hole",
-   "headline": "Critical 21-year-old Linux kernel flaw lets attackers bypass IPv6 firewall rules; patches released",
-   "sub": "The netfilter bug, rated 9.1 by Red Hat, dates back to kernel 2.6.15 from 2006",
-   "dek": "An old bug in a core network layer finally gets fixed",
-   "body": [
-    "A critical vulnerability in the Linux kernel's netfilter connection tracking subsystem, tracked as CVE-2026-139281, can let unauthenticated remote attackers slip past IPv6 firewall rules that rely on connection tracking and reach services meant to be restricted. The flaw was introduced in kernel 2.6.15, released in January 2006, and Red Hat rates it 9.1 on the CVSS scale.",
-    "Fixes have landed upstream in several maintained kernel lines, including 6.1.193, 6.6.163, 6.12.119 and 7.3.6, while Linux distributions were still assessing the issue or preparing updates. As a stopgap, Red Hat suggests disabling IPv6 on systems that do not need it. Technical details had been posted in an August kernel patch submission."
-   ],
-   "points": [
-    "CVE-2026-139281, CVSS 9.1",
-    "Present since kernel 2.6.15 in 2006",
-    "Interim fix: disable unneeded IPv6"
-   ],
-   "source": "Slashdot (via BleepingComputer)",
-   "url": "https://it.slashdot.org/story/26/12/03/2213233/critical-21-year-old-linux-flaw-lets-hackers-bypass-ipv6-firewall-rules"
-  },
-  {
-   "id": "tech-quantum-midpoint-amplifier",
-   "cat": "tech",
-   "title": "Midway Amplifier",
-   "headline": "Griffith researchers beat the direct transmission limit for quantum links without a quantum repeater",
-   "sub": "Placing a quantum amplifier at a channel's midpoint made entanglement distillation succeed far more often",
-   "dek": "A small move in the middle of the line, with big reach",
-   "body": [
-    "Physicists at Griffith University, working with theorists at the University of Queensland, report in Science Advances that they have distilled entanglement at rates above the direct transmission bound, a ceiling set by the loss of photons in channels such as optical fibre. Until now, beating that bound was thought to require a quantum repeater.",
-    "The key change was placing a quantum amplifier at the midpoint of the channel instead of at the receiving end. The quality of amplification stayed the same, but it succeeded much more often. Unlike twin-field quantum key distribution, the team says the method is not limited to sharing secure keys."
-   ],
-   "points": [
-    "Published December 4 in Science Advances",
-    "Amplifier placed mid-channel, not at the end",
-    "No quantum repeater needed"
-   ],
-   "source": "BrightSurf / Griffith University",
-   "url": "https://www.brightsurf.com/news/L7VEZ748/researchers-overcome-key-barrier-to-long-distance-quantum-communication.html"
-  },
-  {
-   "id": "sci-record-el-nino",
-   "cat": "science",
-   "title": "Pacific Heat Record",
-   "headline": "WMO says the strongest El Niño on record will likely persist until at least March 2027",
-   "sub": "Pacific surface waters are forecast to run a record 3.6C above normal from December to February",
-   "dek": "A warm Pacific sets the tone for the months ahead",
-   "body": [
-    "The World Meteorological Organization said on Thursday that the current El Niño is the strongest since modern records began in 1950. Sea surface temperatures in the central and eastern equatorial Pacific are forecast to average 3.6C above normal from December to February, with monthly anomalies near 3.7C, 3.8C and 3.4C, and subsurface waters more than 8C above average in places.",
-    "The agency puts the chance of El Niño conditions through March 2027 at nearly 100%, easing to 90% for February to April and 80% for March to May. It expects a peak around December and January, above-normal temperatures over most land areas, and rainfall deficits in Southeast Asia and the Pacific. UN Secretary-General António Guterres called it the strongest El Niño on record."
-   ],
-   "points": [
-    "Strongest El Niño since records began in 1950",
-    "Near-100% odds of lasting through March",
-    "Peak expected in December-January"
-   ],
-   "source": "World Meteorological Organization",
-   "url": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027"
-  },
-  {
-   "id": "sci-droughts-in-sync",
-   "cat": "science",
-   "title": "Droughts in Step",
-   "headline": "Severe droughts are increasingly hitting linked regions at the same time, a study in Earth's Future finds",
-   "sub": "Half of all droughts from 1981 to 2023 overlapped with dry spells in teleconnected regions",
-   "dek": "When distant breadbaskets go dry together",
-   "body": [
-    "Researchers from Kongju National University in South Korea and India's National Institute of Technology in Srinagar analysed weather data and simulations across 44 climate regions from 1981 to 2023. They found that 51% of droughts were global, meaning linked regions were dry at once, and these events touched 72% of the regions over the period. The work appears in the AGU journal Earth's Future.",
-    "Teleconnected severe drought days rose by 5.6 days a year, faster than local droughts, and 2023 saw more than 50 weeks of severe global drought. The team sorted regions into four clusters, one of them including India, Russia and Ukraine, and argued that shared risk pools and coordinated food trade could soften supply shocks."
-   ],
-   "points": [
-    "44 climate regions studied, 1981-2023",
-    "51% of droughts overlapped across linked regions",
-    "2000 appears to be a turning point"
-   ],
-   "source": "BrightSurf / American Geophysical Union",
-   "url": "https://www.brightsurf.com/news/1WRDXR9L/the-worlds-worst-droughts-are-syncing-up.html"
-  },
-  {
-   "id": "health-ai-kidney-cancer",
-   "cat": "health",
-   "title": "Scans That Look Twice",
-   "headline": "AI tool flags all 13 confirmed kidney cancers in a UK screening trial that used routine lung CT scans",
-   "sub": "Cambridge researchers say AI triage could cut screening costs by about 44% but needs more validation",
-   "dek": "Lung scans may carry a second message about kidneys",
-   "body": [
-    "Researchers at the University of Cambridge's Early Cancer Institute tested an AI tool on non-contrast CT scans from almost 4,000 people in the Yorkshire Kidney Screening Trial, which added kidney checks to lung cancer screening. The tool found all 13 confirmed kidney cancers and five benign tumours, and flagged a 2.3 cm mass the original trial had missed. The results appear in Nature Health.",
-    "It picked up four of eight lesions that needed follow-up; the four it missed were 18 mm or smaller. Simulations suggest using AI as a triage step could lower screening costs by about 44% and radiation from follow-up scans by about 29%. The authors say more validation is needed before routine use."
-   ],
-   "points": [
-    "13 of 13 confirmed cancers detected",
-    "Almost 4,000 participants",
-    "Triage could cut costs by about 44%"
-   ],
-   "source": "BrightSurf / University of Cambridge",
-   "url": "https://www.brightsurf.com/news/86ZMPZR8/ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-cancer-screening-trial.html"
-  },
-  {
-   "id": "health-conflict-superbugs",
-   "cat": "health",
-   "title": "War and Superbugs",
-   "headline": "Armed conflicts speed the spread of drug-resistant infections, a Lancet Infectious Diseases review warns",
-   "sub": "Radboud researchers call for infection prevention, simple diagnostics and clearer antibiotic guidance",
-   "dek": "Battle zones become breeding grounds for resistant germs",
-   "body": [
-    "A review in The Lancet Infectious Diseases, co-authored by Radboud University Medical Center microbiologist Heiman Wertheim, finds that armed conflict speeds the emergence and spread of multidrug-resistant pathogens. Large numbers of wounded patients, broad-spectrum antibiotics given without identifying the germ, poor hygiene, broken water supplies and shortages of staff, tests, medicines and vaccines all play a part.",
-    "Displaced people packed into shelters with poor sanitation face extra risk. The authors urge priority for infection prevention in hospitals and surgery, simple diagnostic tools, clear guidelines in local languages suited to available resources, better antibiotic choices with defined treatment lengths, and improved hand hygiene."
-   ],
-   "points": [
-    "Review published in The Lancet Infectious Diseases",
-    "Crowded shelters raise infection risk",
-    "Calls for simple diagnostics and local-language guidance"
-   ],
-   "source": "BrightSurf / Radboud University Medical Center",
-   "url": "https://www.brightsurf.com/news/LMJY69RL/conflicts-accelerate-the-rise-of-multidrug-resistant-pathogens.html"
-  },
-  {
-   "id": "sport-gukesh-game9",
-   "cat": "sports",
-   "title": "Five Games Left",
-   "headline": "Gukesh holds Sindarov to a wild 41-move draw in Game 9 and trails 5.5-3.5 in the World Championship",
-   "sub": "The Indian has White in Game 10 on Sunday after a rest day in Geneva",
-   "dek": "A time scramble ends level, and the gap holds at two",
-   "body": [
-    "D Gukesh drew Game 9 of the World Chess Championship with Black against Javokhir Sindarov in Geneva on Friday, choosing a Modern Defence with 1...g6. Both players spent heavily on the clock after move 10. Gukesh's 20...Kd7 handed Sindarov an edge, but the Indian later went after the Uzbek's king and at one stage held the better chances.",
-    "Sindarov's 24.Nf1 and 32.e5 let Gukesh equalise, and the game was drawn in 41 moves. Sindarov leads 5.5-3.5 in the 14-game match, which goes to the first player to reach 7.5 points. After Saturday's rest day, Gukesh has White in Game 10 on Sunday."
-   ],
-   "points": [
-    "Score: Sindarov 5.5, Gukesh 3.5",
-    "First to 7.5 points wins",
-    "Game 10 on Sunday, Gukesh with White"
-   ],
-   "source": "The Tribune",
-   "url": "https://www.tribuneindia.com/news/fide/world-chess-championship-seesaw-battle-in-game-9-ends-in-draw-amid-time-scramble"
-  },
-  {
-   "id": "sport-suruchi-issf-bronze",
-   "cat": "sports",
-   "title": "Bronze in Rome",
-   "headline": "Suruchi Inder Singh wins women's 10m air pistol bronze at the ISSF World Cup Final in Rome",
-   "sub": "Hungary's Veronika Major took gold, while three other Indian shooters finished fourth",
-   "dek": "One medal and several near misses for India's shooters",
-   "body": [
-    "Suruchi Inder Singh won bronze in the women's 10m air pistol at the ISSF World Cup Final in Rome on Friday, scoring 222.3 before bowing out after the eighth series. Hungary's Veronika Major won gold with 243.5 and China's Yao Qianxun took silver with 241.9. Fellow Indian Esha Singh finished fourth with 200.9, and Sainyam was seventh.",
-    "It was a frustrating day for several other Indians. Sonam Maskar placed fourth in the women's 10m air rifle on 210.3 after losing a shoot-off. In the men's 10m air pistol, Jaypal Malviya also came fourth with 198.8, while Udhayveer Sidhu was seventh with 137.1."
-   ],
-   "points": [
-    "Suruchi: bronze with 222.3",
-    "Gold to Veronika Major with 243.5",
-    "Three Indians finish fourth"
-   ],
-   "source": "ThePrint",
-   "url": "https://theprint.in/sport/issf-word-cup-final-suruchi-wins-bronze-medal/3118151/"
-  },
-  {
-   "id": "sport-narang-ioa-president",
-   "cat": "sports",
-   "title": "Medallist in Charge",
-   "headline": "Olympic bronze medallist Gagan Narang elected unopposed as president of the Indian Olympic Association",
-   "sub": "He succeeds PT Usha and becomes the first Olympic medallist to lead the body",
-   "dek": "A shooter takes aim at running Indian sport",
-   "body": [
-    "Gagan Narang has been elected unopposed as president of the Indian Olympic Association after his two rivals, Rajeev Mehta and Virendra Sachdeva, withdrew. The 43-year-old, who won bronze in the 10m air rifle at the 2012 London Olympics, was serving as the IOA's vice-president and succeeds outgoing president PT Usha.",
-    "Narang is the first Olympic medallist to head the IOA and only the second former athlete to do so, after Usha. He joined the IOA's electoral roll last month as a Sportsperson of Merit. The election had been scheduled for Saturday, December 5."
-   ],
-   "points": [
-    "Rivals Rajeev Mehta and Virendra Sachdeva withdrew",
-    "Succeeds PT Usha",
-    "Won 10m air rifle bronze at London 2012"
-   ],
-   "source": "Deccan Herald",
-   "url": "https://www.deccanherald.com/sports/other-sports/gagan-narang-elected-unopposed-as-ioa-president-4240416"
-  },
-  {
-   "id": "culture-henna-unesco",
-   "cat": "culture",
-   "title": "Mehendi on the List",
-   "headline": "Henna traditions added to UNESCO's intangible heritage list, giving India its 17th element",
-   "sub": "India joined an extension of a multinational listing led by the UAE that spans much of the Arab world",
-   "dek": "A familiar wedding ritual gains global recognition",
-   "body": [
-    "UNESCO has inscribed Henna: Rituals, Aesthetic and Social Practices on its Representative List of the Intangible Cultural Heritage of Humanity, with India taking part through an extension of a multinational listing led by the United Arab Emirates. Saudi Arabia, Egypt, Morocco, Oman and Palestine are among the other participants. The element is India's 17th on UNESCO's intangible heritage lists.",
-    "UNESCO describes henna as a deciduous tree of hot regions whose leaves are harvested twice a year and made into a paste used to dye hair and fingertips and to decorate hands and feet. The plant also has uses in crafts and traditional medicine, and applying it is often accompanied by songs, proverbs and social customs."
-   ],
-   "points": [
-    "India's 17th intangible heritage element",
-    "Extension of a UAE-led multinational listing",
-    "Covers ritual, aesthetic and social practices"
-   ],
-   "source": "ThePrint",
-   "url": "https://theprint.in/feature/mehendi-makes-the-cut-indias-henna-tradition-joins-unesco-heritage-list/3117471/"
-  }
- ],
- "briefs": [
-  {
-   "cat": "health",
-   "text": "Nearly 30 million Americans are without health insurance in 2026, according to new CDC figures.",
-   "url": "https://www.aljazeera.com/news/2026/12/4/nearly-30-million-americans-are-without-health-insurance-in-2026-cdc"
-  },
-  {
-   "cat": "business",
-   "text": "Bank unions held a nationwide strike on December 3 against the planned sale of a stake in IDBI Bank to Fairfax.",
-   "url": "https://www.business-standard.com/amp/industry/banking/bank-strike-december-3-2026-idbi-privatisation-bob-union-bank-disruption-126120300233_1.html"
-  },
-  {
-   "cat": "science",
-   "text": "The European Centre for Medium-Range Weather Forecasts has released its first AI-based sub-seasonal forecast charts.",
-   "url": "https://www.brightsurf.com/news/L7VEZVZ8/ecmwf-releases-first-ai-sub-seasonal-forecast-charts.html"
-  },
-  {
-   "cat": "science",
-   "text": "Cambridge researchers used AI to point them to novel coronaviruses in frozen bat specimens held by a museum.",
-   "url": "https://www.brightsurf.com/news/12DQODX1/ai-points-researchers-to-novel-coronaviruses-in-museums-frozen-bats.html"
-  },
-  {
-   "cat": "world",
-   "text": "Experts voiced renewed concern over delays to the IPCC report timeline while welcoming a breakthrough on its 2027 budget.",
-   "url": "https://theprint.in/india/experts-reiterate-concern-over-delay-in-ipcc-report-timeline-welcome-2027-budget-breakthrough/3118006/"
-  },
-  {
-   "cat": "sports",
-   "text": "Manchester United, now under Mauricio Pochettino, sit second from bottom in the Premier League and host Coventry on Saturday.",
-   "url": "https://www.aljazeera.com/sports/2026/12/4/david-beckham-backs-mauricio-pochettino-to-revive-manchester-united"
-  },
-  {
-   "cat": "sports",
-   "text": "The Dutch football federation condemned three players over racist remarks found in old social media posts.",
-   "url": "https://www.aljazeera.com/sports/2026/12/4/dutch-fa-condemns-three-players-for-racist-comments-on-old-social-media-pos"
-  },
-  {
-   "cat": "sports",
-   "text": "The Portland Trail Blazers came back from 18 points down to beat the Utah Jazz in the NBA; the Heat and Cavaliers also won.",
-   "url": "https://www.aljazeera.com/sports/2026/12/4/blazers-rally-from-18-down-to-beat-jazz-in-nba-heat-and-cavaliers-also-win"
-  }
- ]
+  "date": "2026-12-06",
+  "edition": 6,
+  "updated": "2026-12-06T05:50:00+05:30",
+  "stories": [
+    {
+      "id": "world-israel-mandate-deadline",
+      "cat": "world",
+      "title": "Midnight in Jerusalem",
+      "headline": "Eisenkot's mandate to form an Israeli government runs out tonight as coalition talks go to the wire",
+      "sub": "Bennett's six lawmakers defect to Eisenkot's Yashar, lifting it level with Likud on 27 seats",
+      "dek": "One day, one deadline and a coalition still short of a majority",
+      "body": [
+        "Gadi Eisenkot's mandate to put together Israel's next government expires at the end of Sunday, and he spent Saturday in coalition talks at a Herzliya hotel, meeting Yair Lapid among others. He was strengthened when all six lawmakers of Naftali Bennett's B'Yachad crossed over to his Yashar party, taking it to 27 seats, level with Likud. Bennett, who refused to back a minority government reliant on the Joint List, stays as a lone MK.",
+        "The ultra-Orthodox United Torah Judaism is weighing Eisenkot's draft-regulation bill; senior Degel HaTorah rabbis met but announced no decision. Hebrew media report that if UTJ declines or stays silent, Eisenkot plans to declare he can form a government with 47 seats. Caretaker prime minister Benjamin Netanyahu urged respect for the rabbis after a clash outside one rabbi's home."
+      ],
+      "points": [
+        "Eisenkot's mandate expires at the end of Sunday, December 6",
+        "Yashar now holds 27 seats, the same as Likud",
+        "UTJ rabbis met on the draft bill but announced no decision"
+      ],
+      "source": "The Times of Israel",
+      "url": "https://www.timesofisrael.com/liveblog-december-05-2026/"
+    },
+    {
+      "id": "world-pakistan-reko-diq-attack",
+      "cat": "world",
+      "title": "Siege at Reko Diq",
+      "headline": "Eight hostages killed in an attack on Barrick's Reko Diq mining camp in Pakistan's Balochistan province",
+      "sub": "An Australian, two South Africans and five Pakistanis died; all seven attackers were killed in the rescue",
+      "dek": "A mine meant to transform Balochistan becomes a battleground",
+      "body": [
+        "Gunmen stormed the camp of the Reko Diq copper-gold project in Chagai district, Balochistan, and eight hostages were killed: one Australian, two South Africans and five Pakistani civilians. Pakistani officials said about two dozen people were seized. All seven attackers and one Pakistani soldier died as army commandos retook the camp and evacuated more than 1,000 employees without further casualties.",
+        "The Balochistan Liberation Front claimed the attack. The province's chief minister, Sarfraz Bugti, linked the gunmen to the Baloch Liberation Army, which the US lists as a terrorist group, and accused India and Afghanistan of backing them; India denies the charge. Barrick Mining, which owns half the project, issued a statement on the attack."
+      ],
+      "points": [
+        "Eight hostages killed, three of them foreign nationals",
+        "All seven attackers and one soldier died in the rescue operation",
+        "Pakistan blamed India and Afghanistan; India denies involvement"
+      ],
+      "source": "Arab News (AP)",
+      "url": "https://www.arabnews.pk/world/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack-that-killed-8-hostages-3009117"
+    },
+    {
+      "id": "world-f16-down-hormuz",
+      "cat": "world",
+      "title": "Down Over Hormuz",
+      "headline": "US investigates an F-16 crash near the Strait of Hormuz as Iran says another US jet fired the missile",
+      "sub": "The pilot ejected near Oman and was pulled from the water by a drone boat in under an hour",
+      "dek": "A lost jet, a rescued pilot and two very different stories",
+      "body": [
+        "A US F-16 went down near the Strait of Hormuz on Friday. US Central Command said the pilot made an emergency ejection near the coast of Oman, was rescued by a Saronic Corsair drone boat after less than an hour in the water and is in good condition. CENTCOM says the cause is under investigation, while CBS, citing a US official, reported a surface-to-air missile.",
+        "Donald Trump said the jet could have been hit or could have had a mechanical problem. On Saturday, Iran's joint military command said air defence data showed it was shot down by another US F-16. Mehr news agency retracted an earlier report crediting an Iranian air defence system, and the Revolutionary Guards' navy said it seized an unmanned US vessel."
+      ],
+      "points": [
+        "Pilot rescued near Oman and reported in good condition",
+        "CENTCOM says the cause of the crash is under investigation",
+        "Iran claims the jet was hit by another US F-16"
+      ],
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how"
+    },
+    {
+      "id": "world-kyiv-kaniv-strikes",
+      "cat": "world",
+      "title": "Ballistic Night",
+      "headline": "Russian missiles and drones kill at least four in Kyiv and Kaniv and damage a dam across the Dnipro",
+      "sub": "Zelenskyy says all 25 cruise missiles were downed but ballistic missiles got through, and asks for Patriots",
+      "dek": "Air defences hold against most, but not the fastest",
+      "body": [
+        "Russia's overnight barrage from Friday into Saturday killed at least four people, President Volodymyr Zelenskyy said. Ballistic missiles struck Kyiv and Kaniv in Cherkasy region, where a dam across the Dnipro was structurally damaged and shut to traffic. Zelenskyy said all 25 cruise missiles were shot down and most of 123 long-range drones were neutralised, and he renewed his call for Patriot interceptors.",
+        "Russia's Defence Ministry said it targeted military-industrial and transport sites in Kyiv and Cherkasy and energy facilities in four other regions, and that it downed 92 Ukrainian drones. US-led peace efforts remain deadlocked, and Secretary of State Marco Rubio warned the war could spread, citing missiles and drones landing in Poland."
+      ],
+      "points": [
+        "At least four killed, according to Zelenskyy",
+        "A Dnipro dam at Kaniv was damaged and closed to traffic",
+        "All 25 cruise missiles downed; 123 drones launched"
+      ],
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
+    },
+    {
+      "id": "world-gambia-election",
+      "cat": "world",
+      "title": "Gambia Counts Votes",
+      "headline": "Gambia awaits presidential results as Adama Barrow seeks a third term against six challengers",
+      "sub": "More than 1.14 million voters were eligible, and the electoral commission expects results on Sunday",
+      "dek": "A small country, a seven-way race and a long night of counting",
+      "body": [
+        "Gambians voted on Saturday in a presidential election in which incumbent Adama Barrow of the National People's Party is seeking a third term. He faces six challengers, among them Ousainou Darboe of the UDP, runner-up in 2021, independent Isatou Touray, a former vice president, and Talib Ahmed Bensouda of UNITE. More than 1,146,000 people were eligible to vote at 1,773 polling stations.",
+        "Joseph Colley, president of the Independent Electoral Commission, said official results are expected to be announced on Sunday. Observers from the African Union, the Economic Community of West African States and the Commonwealth are monitoring the election, which again pits Barrow against Darboe."
+      ],
+      "points": [
+        "Seven candidates, including incumbent Adama Barrow",
+        "1,773 polling stations for over 1.14 million eligible voters",
+        "Official results expected on Sunday"
+      ],
+      "source": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/world/gambia-awaits-results-after-presidential-polls-as-barrow-seeks-3rd-term/4148854"
+    },
+    {
+      "id": "india-delimitation-states-ratify",
+      "cat": "india",
+      "title": "Over to the States",
+      "headline": "Delimitation amendment heads to the states for ratification as Mamata warns the INDIA bloc over cross-voters",
+      "sub": "At least 13 states are set to ratify; the TMC chief says she could quit the alliance over defectors",
+      "dek": "Parliament has voted; now the states and the alliances weigh in",
+      "body": [
+        "At least 13 states, among them Uttar Pradesh, Andhra Pradesh, Bihar and Rajasthan, are set to ratify the Constitution (132nd Amendment) Bill, 2026, which enlarges the Lok Sabha and state assemblies to put 33% reservation for women into effect. The amendment needs the approval of 14 of the 28 state legislatures, and with the NDA governing 20 states, ratification is expected to go smoothly.",
+        "In the opposition, TMC chief Mamata Banerjee warned on Friday that her party could leave the INDIA bloc if partners take back MPs who cross-voted for the bill. She reaffirmed her support for the alliance and apologised to West Bengal voters for TMC MPs who backed it. In the RJD, Rohini Acharya called show-cause notices to cross-voters an eyewash."
+      ],
+      "points": [
+        "Ratification needs 14 of 28 state legislatures",
+        "At least 13 states, including UP and Bihar, are set to ratify",
+        "Mamata Banerjee warns the TMC could quit the INDIA bloc"
+      ],
+      "source": "Outlook India",
+      "url": "https://www.outlookindia.com/national/breaking-news-india-live-updates-delimitation-pm-modi-mamata-banerjee-tmc-mp-india-bloc-bjp-cross-voting-weather-today-dec-5"
+    },
+    {
+      "id": "india-dgp-igp-conference",
+      "cat": "india",
+      "title": "Police Chiefs Convene",
+      "headline": "PM Modi attends the 61st DGP-IGP conference in Tirupati focused on terror, cyber threats and narcotics",
+      "sub": "The three-day meeting at IISER Tirupati ends today with a roadmap for policing towards 2047",
+      "dek": "India's top police officers plan for the next two decades",
+      "body": [
+        "Prime Minister Narendra Modi is taking part in the 61st All India Conference of Directors General and Inspectors General of Police, a three-day meeting at IISER Tirupati that runs from December 4 to 6. Sessions cover counter-terrorism, the post-Left Wing Extremism landscape, cyber threats, narcotics control, coastal security and the external security environment, with time set aside for AI and space technology.",
+        "The agenda highlights a Vision Document on Narcotics Control for 2026-29, a policing roadmap towards 2047 and plans to turn police stations into citizen-centric hubs. About 700 officers are joining virtually. Modi is to confer President's Medals for Distinguished Service and visit the Subramaniya Swami Temple at Thiruparankundram, Madurai, on Sunday evening."
+      ],
+      "points": [
+        "Conference runs December 4 to 6 at IISER Tirupati",
+        "About 700 officers join virtually from states and UTs",
+        "Focus on a narcotics vision document for 2026-29"
+      ],
+      "source": "Press Information Bureau",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2345358"
+    },
+    {
+      "id": "india-odisha-hooch-deaths",
+      "cat": "india",
+      "title": "Bitter Brew, Balasore",
+      "headline": "Eleven dead after drinking suspected spurious liquor in Odisha's Balasore district; inquiries ordered",
+      "sub": "Police detain at least eight people, including the prime suspect, as opposition parties seek a judicial probe",
+      "dek": "A village tragedy that has turned into a state-wide question",
+      "body": [
+        "Eleven people, ten men and a woman, have died after drinking suspected spurious liquor in the Ada and Ishwarpur areas under Simulia police station in Balasore district, the local sub-collector said. Chief Minister Mohan Charan Majhi ordered an inquiry by the revenue divisional commissioner, and the Odisha Human Rights Commission took suo motu cognisance of the deaths.",
+        "Police have detained at least eight people, including the prime suspect. The state's excise minister said the cause was still unclear and could be food poisoning or spurious liquor. Opposition leader Naveen Patnaik called for a judicial inquiry, Congress sought Rs 50 lakh for each victim's family, and angry villagers ransacked liquor shops."
+      ],
+      "points": [
+        "Eleven dead in villages under Simulia police station",
+        "At least eight people detained, including the prime suspect",
+        "State Human Rights Commission takes suo motu cognisance"
+      ],
+      "source": "ThePrint (PTI)",
+      "url": "https://theprint.in/india/eleven-die-after-consuming-spurious-liquor-in-odishas-balasore-cm-orders-probe/3117134/"
+    },
+    {
+      "id": "india-winter-session-row",
+      "cat": "india",
+      "title": "Seven-Day Winter",
+      "headline": "Congress objects to a seven-day winter session of Parliament from December 21 to 30",
+      "sub": "KC Venugopal says a Christmas Eve sitting is hard on Christian MPs and seeks wider talks on the FCRA Bill",
+      "dek": "A short session, and an early argument about its length",
+      "body": [
+        "The winter session of Parliament will run from December 21 to 30, and Congress general secretary KC Venugopal has criticised its length, saying it is the first winter session limited to seven days and accusing the government of making a mockery of Parliament. He also said Christian MPs would find it very hard to attend a sitting on December 24, Christmas Eve.",
+        "Venugopal said his party had raised the FCRA Bill with the Speaker and wanted wider consultation before it is taken up. The session follows the special sitting at which both Houses passed the delimitation package, which is now before the state legislatures."
+      ],
+      "points": [
+        "Winter session scheduled for December 21 to 30",
+        "Congress says seven days is too short",
+        "Party seeks wider consultation on the FCRA Bill"
+      ],
+      "source": "Outlook India",
+      "url": "https://www.outlookindia.com/national/breaking-news-india-live-updates-delimitation-pm-modi-mamata-banerjee-tmc-mp-india-bloc-bjp-cross-voting-weather-today-dec-5"
+    },
+    {
+      "id": "biz-wall-street-ai-slide",
+      "cat": "business",
+      "title": "AI Trade Wobbles",
+      "headline": "Wall Street slides as AI stocks tumble, with the Nasdaq down 2.4% and the S&P 500 down 1.5% on Friday",
+      "sub": "Nvidia leads the losses as investors question whether AI spending will pay off",
+      "dek": "The week's gains vanish in a single afternoon",
+      "body": [
+        "Sharp falls in AI-related shares wiped out the week's gains on Friday. The S&P 500 lost 108.91 points, or 1.5%, to 7,297.07; the Dow Jones Industrial Average slipped 396.08 points to 50,760.79; and the Nasdaq Composite dropped 586.24 points, or 2.4%, to 24,186.78. Nvidia was the biggest drag on the market.",
+        "The sell-off reflected doubts over whether AI can deliver enough profit and productivity to justify heavy spending on chips and data centres. A surprisingly weak US jobs report pulled bond yields lower and oil prices fell. Even so, more stocks in the S&P 500 rose than fell."
+      ],
+      "points": [
+        "S&P 500 closed at 7,297.07, down 1.5%",
+        "Nasdaq fell 2.4% to 24,186.78",
+        "Nvidia was the heaviest weight on the market"
+      ],
+      "source": "AP via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html"
+    },
+    {
+      "id": "biz-us-jobs-november",
+      "cat": "business",
+      "title": "Payrolls Slip",
+      "headline": "US payrolls fall by 6,000 in November as unemployment edges down to 4.0% and wage growth slows",
+      "sub": "Earlier months are revised down by 78,000 and pay rises at the slowest pace since the pandemic",
+      "dek": "Fewer jobs, a lower jobless rate and a smaller workforce",
+      "body": [
+        "US employers cut 6,000 jobs in November, according to the Bureau of Labor Statistics, and figures for September and October were revised down by a combined 78,000. The unemployment rate edged down to 4.0% from 4.1%, but only because the labour force participation rate fell to 61.8% from 61.9%.",
+        "Average hourly earnings rose 3.0% from a year earlier, the slowest pace since the pandemic. Zillow's economists described employment growth as stalling while calling the details reassuring. The report came out on Friday, a day of losses on Wall Street."
+      ],
+      "points": [
+        "Nonfarm payrolls fell by 6,000 in November",
+        "Unemployment rate edged down to 4.0%",
+        "Hourly earnings up 3.0% from a year earlier"
+      ],
+      "source": "Zillow Research",
+      "url": "https://www.zillow.com/research/november-2026-jobs-report/"
+    },
+    {
+      "id": "tech-mi6-ai-warning",
+      "cat": "tech",
+      "title": "Spymaster on AI",
+      "headline": "MI6 chief Blaise Metreweli urges leaders to act now on AI risks she calls potentially catastrophic",
+      "sub": "Speaking at the Doha Forum, she warned of complex cyber disruption and said no nation can manage AI alone",
+      "dek": "Britain's foreign intelligence chief turns her attention to code",
+      "body": [
+        "Blaise Metreweli, head of Britain's Secret Intelligence Service, told the 24th Doha Forum in Qatar on Saturday that leaders must \"act now\" to contain the risks of artificial intelligence, which she described as potentially catastrophic. She told delegates to expect complex cyber disruption and said a model released anywhere can pose a risk everywhere, so no country can make the technology safe on its own.",
+        "She said MI6 is tracking possible uses of AI to help develop chemical or biological weapons, while acknowledging that AI also offers life-changing benefits. Her remarks follow days of debate in Washington over AI and encryption, and Al Jazeera notes the UK plans to prioritise AI safety during its G20 presidency next year."
+      ],
+      "points": [
+        "Warning delivered at the 24th Doha Forum on Saturday",
+        "MI6 tracking possible AI use in chemical or biological weapons",
+        "Says no nation can make AI safe alone"
+      ],
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai"
+    },
+    {
+      "id": "tech-canada-ai-cyber-breach",
+      "cat": "tech",
+      "title": "Breach in Ottawa",
+      "headline": "Canada finds no new breaches after AI-assisted intrusions exposed 125,000 export-control documents",
+      "sub": "The breach of a Global Affairs system affected about 4,600 people and organisations, officials said",
+      "dek": "Attackers are using AI to find old holes faster",
+      "body": [
+        "The Canadian Centre for Cyber Security said it had found no incidents beyond a serious breach of export-control data, after weeks of apparent attacks on federal networks. Officials say the breach of Global Affairs Canada's New Export Controls Online system affected about 4,600 people and organisations and 125,000 documents. The armed forces' recruitment portal was taken offline as a precaution, with no data lost.",
+        "The government says the intrusions appeared to use AI-assisted tools. AI minister Evan Solomon said attackers use AI to find existing vulnerabilities, speeding up attacks, and announced $2 million for the Canadian AI Safety Institute. Prime Minister Mark Carney said the threat landscape had changed dramatically in six months."
+      ],
+      "points": [
+        "About 4,600 people and organisations affected",
+        "125,000 export-control documents exposed",
+        "$2 million announced for the Canadian AI Safety Institute"
+      ],
+      "source": "BNN Bloomberg (Canadian Press)",
+      "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/03/cybersecurity-centre-reports-no-new-breaches-from-apparent-attack-on-federal-networks/"
+    },
+    {
+      "id": "sci-giant-weta-comeback",
+      "cat": "science",
+      "title": "Return of the Wētā",
+      "headline": "More than 11,000 captive-bred giant wētā help the threatened insect recover at 10 New Zealand sites",
+      "sub": "A 15-year programme lifts the wētāpunga from Nationally Endangered to Nationally Increasing",
+      "dek": "A conservation win measured in generations of giant insects",
+      "body": [
+        "More than 11,000 wētāpunga, New Zealand's giant wētā, have been bred in captivity and released in 45 relocation efforts, a paper in the New Zealand Journal of Zoology reports. The releases have established populations at 10 locations: eight predator-free islands in the Hauraki Gulf and Bay of Islands and two fenced sanctuaries on the mainland. Auckland Zoo alone raised and released 8,874 between 2014 and 2025.",
+        "The species' status improved from Nationally Endangered in 2004 to Nationally Increasing in 2022. Monitoring on Motuora and Tiritiri Matangi islands has confirmed at least four generations born in the wild. The programme began with founders from Little Barrier Island, with first releases in 2010 and 2011."
+      ],
+      "points": [
+        "Over 11,000 wētā released in 45 relocations",
+        "Populations established at 10 locations",
+        "At least four wild-born generations confirmed"
+      ],
+      "source": "ScienceDaily (NZ Department of Conservation)",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm"
+    },
+    {
+      "id": "sci-dual-atom-catalysts",
+      "cat": "science",
+      "title": "Two Peaks, One Rule",
+      "headline": "Study of more than 200 dual-atom catalysts finds a design principle that could make fuel cells cheaper",
+      "sub": "Tohoku University researchers find two activity peaks instead of the usual single optimum",
+      "dek": "A new map for chemists hunting cheaper catalysts",
+      "body": [
+        "Researchers at Tohoku University's Advanced Institute for Materials Research analysed more than 200 dual-atom catalysts using simulations, microkinetic modelling and machine learning, reporting in Angewandte Chemie. They found these catalysts mostly follow a dissociative reaction mechanism, unlike the associative route typical of single-atom catalysts, and show two performance peaks rather than one, which they call dual-Sabatier optima.",
+        "The slowest, rate-limiting step can switch between oxygen dissociation, oxygen protonation and hydroxyl protonation depending on the catalyst's properties. The team says the principle applies to catalysts built from transition metals, metal-like elements and non-metals, though the work does not yet put a figure on cost savings."
+      ],
+      "points": [
+        "More than 200 dual-atom catalysts examined",
+        "Two activity peaks, dubbed dual-Sabatier optima",
+        "Published in Angewandte Chemie International Edition"
+      ],
+      "source": "ScienceDaily (Tohoku University)",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm"
+    },
+    {
+      "id": "health-cdc-measles-alert",
+      "cat": "health",
+      "title": "Measles Alarm",
+      "headline": "CDC issues a long-awaited measles alert as US cases near 7,000 this year, the most since 1991",
+      "sub": "Adults now make up 42% of infections, and congenital measles deaths are reported in Indiana and Wisconsin",
+      "dek": "An alert that doctors say came late and said little that was new",
+      "body": [
+        "The CDC issued a health alert late on Friday on widening US measles outbreaks, consolidating existing advice with few specifics on caring for pregnant women and newborns. Nearly 7,000 cases have been reported this year, the most since 1991, and adults account for 42% of infections, up from 29% last year. Pennsylvania's outbreak exceeds 1,800 cases and nine deaths.",
+        "Indiana reported its first congenital measles death on Friday, days after Wisconsin recorded an infant death. A study by CDC scientists counted 112 pregnant women with measles between January 2025 and late September 2026, 13 newborns with congenital measles and one stillbirth. Some doctors criticised the alert's late-night timing; the CDC did not comment."
+      ],
+      "points": [
+        "Nearly 7,000 US measles cases in 2026, most since 1991",
+        "Adults make up 42% of infections",
+        "Pennsylvania outbreak tops 1,800 cases with nine deaths"
+      ],
+      "source": "The Washington Post via The Spokesman-Review",
+      "url": "https://www.spokesman.com/stories/2026/dec/05/cdc-issues-long-awaited-measles-alert-as-outbreaks/"
+    },
+    {
+      "id": "health-ebola-drc-update",
+      "cat": "health",
+      "title": "Ebola's Long Shadow",
+      "headline": "WHO says Congo's Bundibugyo Ebola outbreak has passed 12,500 confirmed cases and 6,200 deaths",
+      "sub": "With no approved vaccine, trials of a Bundibugyo-specific candidate began in Bunia on November 30",
+      "dek": "The case count keeps climbing while vaccines are still in trials",
+      "body": [
+        "The World Health Organization reports 12,550 confirmed Ebola cases in the Democratic Republic of the Congo as of December 2, including 6,209 confirmed deaths, a fatality rate of 49.5%, and 3,512 recoveries. That is 937 new cases and 531 deaths since its November 20 update. The outbreak spans eight provinces and 69 health zones, with Ituri worst hit at 8,341 cases.",
+        "No approved vaccine or specific treatment exists for the Bundibugyo strain. A Bundibugyo-specific candidate was added on November 30 to a vaccine trial running in Bunia, and Moderna's mRNA-1469 is expected to join shortly. A treatment trial has enrolled more than 1,100 confirmed patients. WHO rates the national risk as very high."
+      ],
+      "points": [
+        "12,550 confirmed cases and 6,209 confirmed deaths",
+        "937 new cases since November 20",
+        "Bundibugyo-specific vaccine candidate added to trial on November 30"
+      ],
+      "source": "World Health Organization",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+    },
+    {
+      "id": "sport-chelsea-liverpool",
+      "cat": "sports",
+      "title": "Blues Rout Ten Men",
+      "headline": "Chelsea beat 10-man Liverpool 3-0 at Stamford Bridge after Bradley Barcola is sent off",
+      "sub": "Caicedo scores early, then Emegha and Estevao finish the job late as Chelsea climb to sixth",
+      "dek": "One red card and the afternoon tilted firmly to the Blues",
+      "body": [
+        "Chelsea beat Liverpool 3-0 at Stamford Bridge in Saturday's early Premier League game. Moises Caicedo put the hosts ahead in the 17th minute, and the match turned on the hour when Liverpool's Bradley Barcola was sent off for a second booking, about seven minutes after he was cautioned for dissent.",
+        "Emmanuel Emegha doubled the lead in the 82nd minute and Estevao added a third with three minutes of normal time left. The win lifts Xabi Alonso's Chelsea to sixth, three places behind Liverpool, who stay third."
+      ],
+      "points": [
+        "Caicedo opened the scoring in the 17th minute",
+        "Barcola sent off on the hour for two bookings",
+        "Chelsea move up to sixth; Liverpool stay third"
+      ],
+      "source": "Premier League",
+      "url": "https://www.premierleague.com/en/news/4777976/match-report"
+    },
+    {
+      "id": "sport-pnb-shastri-hockey",
+      "cat": "sports",
+      "title": "PNB Lift the Shastri",
+      "headline": "Punjab National Bank beat BPCL 3-1 to win the 36th Lal Bahadur Shastri Hockey Tournament in Delhi",
+      "sub": "Sukhjeet Singh, Mandeep Mor and Parikshit Panchaal score in the final at Shivaji Stadium",
+      "dek": "Domestic hockey's December showpiece goes to the bankers",
+      "body": [
+        "Punjab National Bank won the 36th Lal Bahadur Shastri Hockey Tournament on Saturday, beating BPCL 3-1 in the final at Shivaji Stadium in New Delhi. Sukhjeet Singh, Mandeep Mor and Parikshit Panchaal scored for PNB, which had beaten the Air Force Sports Control Board in Friday's semifinal.",
+        "Abhishek Nain was named player of the tournament. PNB's three goals came from three different players, underlining the depth of a squad that also had to get past the Air Force side a day earlier. The final capped a busy Saturday for Indian sport that included ITF tennis action in Gwalior and Gurugram."
+      ],
+      "points": [
+        "PNB beat BPCL 3-1 in the final",
+        "Goals from Sukhjeet Singh, Mandeep Mor and Parikshit Panchaal",
+        "Abhishek Nain named player of the tournament"
+      ],
+      "source": "Sportstar",
+      "url": "https://kiosknews.app/article/155bc05fe5a2a7a3"
+    },
+    {
+      "id": "sport-gwalior-itf-final",
+      "cat": "sports",
+      "title": "All-Indian in Gwalior",
+      "headline": "Digvijay Pratap Singh and Madhwin Kamath set up an all-Indian final at the ITF M15 event in Gwalior",
+      "sub": "Aryan Lakshmanan and Rohan Mehra take the doubles title, while Indian women fall in Gurugram's semis",
+      "dek": "Indian tennis fills the late-season ITF draws at home",
+      "body": [
+        "Top seed Digvijay Pratap Singh beat seventh seed Arjun Rathi 6-4, 6-2, and eighth seed Madhwin Kamath came from a set down to edge fourth seed Pranav Karthik 3-6, 7-6(4), 6-4, setting up an all-Indian singles final at the ITF M15 tournament in Gwalior. Second seeds Aryan Lakshmanan and Rohan Mehra won the doubles title 6-2, 6-4.",
+        "At the ITF W15 event in Gurugram, Jensi Kanabar lost her semifinal to Thailand's Kamonwan Yodpetch 4-6, 6-1, 6-3, and Sonal Patil fell to top seed Priska Nugroho of Indonesia. Soha Sadiq and Madhurima Sawant were runners-up in the doubles."
+      ],
+      "points": [
+        "All-Indian M15 singles final in Gwalior",
+        "Lakshmanan and Mehra win the Gwalior doubles",
+        "Kanabar and Patil lose semifinals in Gurugram"
+      ],
+      "source": "Sportstar",
+      "url": "https://kiosknews.app/article/155bc05fe5a2a7a3"
+    },
+    {
+      "id": "culture-sharjah-triennial",
+      "cat": "culture",
+      "title": "Karachi in Sharjah",
+      "headline": "Pakistani artists at the third Sharjah Architecture Triennial treat buildings as memory, land and repair",
+      "sub": "Four Pakistani and Pakistani-origin participants explore coastlines, gymkhanas and a dam's displaced villages",
+      "dek": "Architecture as something people remember, not just build",
+      "body": [
+        "The third Sharjah Architecture Triennial, titled Architecture Otherwise: Building Civic Infrastructure for Collective Futures and curated by Vyjayanthi Rao, runs from November 14, 2026 to April 14, 2027. It treats architecture as social and political infrastructure, and four Pakistani or Pakistani-origin participants use it to look at memory, land struggles and coastlines.",
+        "Karachi LaJamia shows a two-channel video at Al Qasimiyah School; historian Kishwar Rizvi documents three Karachi gymkhanas built between 1893 and 1925; Yaminay Chaudhri and Karachi Beach Radio bring sound and oral histories of the city's shore; and Sa'dia Rehman's video recalls the Tarbela Dam, which displaced about 180 villages along the Indus."
+      ],
+      "points": [
+        "Triennial runs until April 14, 2027",
+        "Curated by Vyjayanthi Rao",
+        "Four Pakistani or Pakistani-origin participants"
+      ],
+      "source": "Dawn Images",
+      "url": "https://images.dawn.com/news/1196230/beyond-buildings-how-pakistani-artists-at-the-sharjah-architecture-triennial-are-rethinking-the-meaning-of-architecture"
+    }
+  ],
+  "briefs": [
+    {"cat": "world", "text": "Former Army major Nidal Hasan was executed by firing squad at Fort Hood, the first US military execution since 1961.", "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad"},
+    {"cat": "world", "text": "At least 30 people were killed in attacks on villages in Plateau State's Barkin Ladi area in central Nigeria, a local youth group said.", "url": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria"},
+    {"cat": "business", "text": "Nvidia fell 7.81% on Friday amid reports it could miss its quarterly 10-Q filing deadline; AMD and Broadcom also lost about 8%.", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"},
+    {"cat": "business", "text": "A legal expert told UNI that a Tata Sons IPO could face hurdles if the Bombay High Court voids resolutions passed by casting vote.", "url": "https://www.uniindia.com/business-economy/business-tata-sons-ipo/267909"},
+    {"cat": "india", "text": "Odisha's chief minister said a retired High Court judge will probe the Simulia hooch deaths, UNI reported on Saturday.", "url": "https://www.uniindia.com/national/news-digest-05di22/267798"},
+    {"cat": "india", "text": "Delhi's 24-hour average air quality index stood at 308, in the very poor category, on Friday.", "url": "https://www.outlookindia.com/national/breaking-news-india-live-updates-delimitation-pm-modi-mamata-banerjee-tmc-mp-india-bloc-bjp-cross-voting-weather-today-dec-5"},
+    {"cat": "tech", "text": "Eight tech firms, including Apple, Google and Microsoft, backed US guidance urging a faster move to post-quantum encryption.", "url": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption"},
+    {"cat": "health", "text": "CDC scientists found all but two of 112 pregnant women with measles were unvaccinated or of unknown vaccination status.", "url": "https://www.spokesman.com/stories/2026/dec/05/cdc-issues-long-awaited-measles-alert-as-outbreaks/"}
+  ]
 }
