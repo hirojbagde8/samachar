@@ -1,416 +1,291 @@
 {
-  "date": "2026-12-06",
-  "edition": 6,
-  "updated": "2026-12-06T05:50:00+05:30",
-  "stories": [
-    {
-      "id": "world-israel-mandate-deadline",
-      "cat": "world",
-      "title": "Midnight in Jerusalem",
-      "headline": "Eisenkot's mandate to form an Israeli government runs out tonight as coalition talks go to the wire",
-      "sub": "Bennett's six lawmakers defect to Eisenkot's Yashar, lifting it level with Likud on 27 seats",
-      "dek": "One day, one deadline and a coalition still short of a majority",
-      "body": [
-        "Gadi Eisenkot's mandate to put together Israel's next government expires at the end of Sunday, and he spent Saturday in coalition talks at a Herzliya hotel, meeting Yair Lapid among others. He was strengthened when all six lawmakers of Naftali Bennett's B'Yachad crossed over to his Yashar party, taking it to 27 seats, level with Likud. Bennett, who refused to back a minority government reliant on the Joint List, stays as a lone MK.",
-        "The ultra-Orthodox United Torah Judaism is weighing Eisenkot's draft-regulation bill; senior Degel HaTorah rabbis met but announced no decision. Hebrew media report that if UTJ declines or stays silent, Eisenkot plans to declare he can form a government with 47 seats. Caretaker prime minister Benjamin Netanyahu urged respect for the rabbis after a clash outside one rabbi's home."
-      ],
-      "points": [
-        "Eisenkot's mandate expires at the end of Sunday, December 6",
-        "Yashar now holds 27 seats, the same as Likud",
-        "UTJ rabbis met on the draft bill but announced no decision"
-      ],
-      "source": "The Times of Israel",
-      "url": "https://www.timesofisrael.com/liveblog-december-05-2026/"
-    },
-    {
-      "id": "world-pakistan-reko-diq-attack",
-      "cat": "world",
-      "title": "Siege at Reko Diq",
-      "headline": "Eight hostages killed in an attack on Barrick's Reko Diq mining camp in Pakistan's Balochistan province",
-      "sub": "An Australian, two South Africans and five Pakistanis died; all seven attackers were killed in the rescue",
-      "dek": "A mine meant to transform Balochistan becomes a battleground",
-      "body": [
-        "Gunmen stormed the camp of the Reko Diq copper-gold project in Chagai district, Balochistan, and eight hostages were killed: one Australian, two South Africans and five Pakistani civilians. Pakistani officials said about two dozen people were seized. All seven attackers and one Pakistani soldier died as army commandos retook the camp and evacuated more than 1,000 employees without further casualties.",
-        "The Balochistan Liberation Front claimed the attack. The province's chief minister, Sarfraz Bugti, linked the gunmen to the Baloch Liberation Army, which the US lists as a terrorist group, and accused India and Afghanistan of backing them; India denies the charge. Barrick Mining, which owns half the project, issued a statement on the attack."
-      ],
-      "points": [
-        "Eight hostages killed, three of them foreign nationals",
-        "All seven attackers and one soldier died in the rescue operation",
-        "Pakistan blamed India and Afghanistan; India denies involvement"
-      ],
-      "source": "Arab News (AP)",
-      "url": "https://www.arabnews.pk/world/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack-that-killed-8-hostages-3009117"
-    },
-    {
-      "id": "world-f16-down-hormuz",
-      "cat": "world",
-      "title": "Down Over Hormuz",
-      "headline": "US investigates an F-16 crash near the Strait of Hormuz as Iran says another US jet fired the missile",
-      "sub": "The pilot ejected near Oman and was pulled from the water by a drone boat in under an hour",
-      "dek": "A lost jet, a rescued pilot and two very different stories",
-      "body": [
-        "A US F-16 went down near the Strait of Hormuz on Friday. US Central Command said the pilot made an emergency ejection near the coast of Oman, was rescued by a Saronic Corsair drone boat after less than an hour in the water and is in good condition. CENTCOM says the cause is under investigation, while CBS, citing a US official, reported a surface-to-air missile.",
-        "Donald Trump said the jet could have been hit or could have had a mechanical problem. On Saturday, Iran's joint military command said air defence data showed it was shot down by another US F-16. Mehr news agency retracted an earlier report crediting an Iranian air defence system, and the Revolutionary Guards' navy said it seized an unmanned US vessel."
-      ],
-      "points": [
-        "Pilot rescued near Oman and reported in good condition",
-        "CENTCOM says the cause of the crash is under investigation",
-        "Iran claims the jet was hit by another US F-16"
-      ],
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how"
-    },
-    {
-      "id": "world-kyiv-kaniv-strikes",
-      "cat": "world",
-      "title": "Ballistic Night",
-      "headline": "Russian missiles and drones kill at least four in Kyiv and Kaniv and damage a dam across the Dnipro",
-      "sub": "Zelenskyy says all 25 cruise missiles were downed but ballistic missiles got through, and asks for Patriots",
-      "dek": "Air defences hold against most, but not the fastest",
-      "body": [
-        "Russia's overnight barrage from Friday into Saturday killed at least four people, President Volodymyr Zelenskyy said. Ballistic missiles struck Kyiv and Kaniv in Cherkasy region, where a dam across the Dnipro was structurally damaged and shut to traffic. Zelenskyy said all 25 cruise missiles were shot down and most of 123 long-range drones were neutralised, and he renewed his call for Patriot interceptors.",
-        "Russia's Defence Ministry said it targeted military-industrial and transport sites in Kyiv and Cherkasy and energy facilities in four other regions, and that it downed 92 Ukrainian drones. US-led peace efforts remain deadlocked, and Secretary of State Marco Rubio warned the war could spread, citing missiles and drones landing in Poland."
-      ],
-      "points": [
-        "At least four killed, according to Zelenskyy",
-        "A Dnipro dam at Kaniv was damaged and closed to traffic",
-        "All 25 cruise missiles downed; 123 drones launched"
-      ],
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
-    },
-    {
-      "id": "world-gambia-election",
-      "cat": "world",
-      "title": "Gambia Counts Votes",
-      "headline": "Gambia awaits presidential results as Adama Barrow seeks a third term against six challengers",
-      "sub": "More than 1.14 million voters were eligible, and the electoral commission expects results on Sunday",
-      "dek": "A small country, a seven-way race and a long night of counting",
-      "body": [
-        "Gambians voted on Saturday in a presidential election in which incumbent Adama Barrow of the National People's Party is seeking a third term. He faces six challengers, among them Ousainou Darboe of the UDP, runner-up in 2021, independent Isatou Touray, a former vice president, and Talib Ahmed Bensouda of UNITE. More than 1,146,000 people were eligible to vote at 1,773 polling stations.",
-        "Joseph Colley, president of the Independent Electoral Commission, said official results are expected to be announced on Sunday. Observers from the African Union, the Economic Community of West African States and the Commonwealth are monitoring the election, which again pits Barrow against Darboe."
-      ],
-      "points": [
-        "Seven candidates, including incumbent Adama Barrow",
-        "1,773 polling stations for over 1.14 million eligible voters",
-        "Official results expected on Sunday"
-      ],
-      "source": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/world/gambia-awaits-results-after-presidential-polls-as-barrow-seeks-3rd-term/4148854"
-    },
-    {
-      "id": "india-delimitation-states-ratify",
-      "cat": "india",
-      "title": "Over to the States",
-      "headline": "Delimitation amendment heads to the states for ratification as Mamata warns the INDIA bloc over cross-voters",
-      "sub": "At least 13 states are set to ratify; the TMC chief says she could quit the alliance over defectors",
-      "dek": "Parliament has voted; now the states and the alliances weigh in",
-      "body": [
-        "At least 13 states, among them Uttar Pradesh, Andhra Pradesh, Bihar and Rajasthan, are set to ratify the Constitution (132nd Amendment) Bill, 2026, which enlarges the Lok Sabha and state assemblies to put 33% reservation for women into effect. The amendment needs the approval of 14 of the 28 state legislatures, and with the NDA governing 20 states, ratification is expected to go smoothly.",
-        "In the opposition, TMC chief Mamata Banerjee warned on Friday that her party could leave the INDIA bloc if partners take back MPs who cross-voted for the bill. She reaffirmed her support for the alliance and apologised to West Bengal voters for TMC MPs who backed it. In the RJD, Rohini Acharya called show-cause notices to cross-voters an eyewash."
-      ],
-      "points": [
-        "Ratification needs 14 of 28 state legislatures",
-        "At least 13 states, including UP and Bihar, are set to ratify",
-        "Mamata Banerjee warns the TMC could quit the INDIA bloc"
-      ],
-      "source": "Outlook India",
-      "url": "https://www.outlookindia.com/national/breaking-news-india-live-updates-delimitation-pm-modi-mamata-banerjee-tmc-mp-india-bloc-bjp-cross-voting-weather-today-dec-5"
-    },
-    {
-      "id": "india-dgp-igp-conference",
-      "cat": "india",
-      "title": "Police Chiefs Convene",
-      "headline": "PM Modi attends the 61st DGP-IGP conference in Tirupati focused on terror, cyber threats and narcotics",
-      "sub": "The three-day meeting at IISER Tirupati ends today with a roadmap for policing towards 2047",
-      "dek": "India's top police officers plan for the next two decades",
-      "body": [
-        "Prime Minister Narendra Modi is taking part in the 61st All India Conference of Directors General and Inspectors General of Police, a three-day meeting at IISER Tirupati that runs from December 4 to 6. Sessions cover counter-terrorism, the post-Left Wing Extremism landscape, cyber threats, narcotics control, coastal security and the external security environment, with time set aside for AI and space technology.",
-        "The agenda highlights a Vision Document on Narcotics Control for 2026-29, a policing roadmap towards 2047 and plans to turn police stations into citizen-centric hubs. About 700 officers are joining virtually. Modi is to confer President's Medals for Distinguished Service and visit the Subramaniya Swami Temple at Thiruparankundram, Madurai, on Sunday evening."
-      ],
-      "points": [
-        "Conference runs December 4 to 6 at IISER Tirupati",
-        "About 700 officers join virtually from states and UTs",
-        "Focus on a narcotics vision document for 2026-29"
-      ],
-      "source": "Press Information Bureau",
-      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2345358"
-    },
-    {
-      "id": "india-odisha-hooch-deaths",
-      "cat": "india",
-      "title": "Bitter Brew, Balasore",
-      "headline": "Eleven dead after drinking suspected spurious liquor in Odisha's Balasore district; inquiries ordered",
-      "sub": "Police detain at least eight people, including the prime suspect, as opposition parties seek a judicial probe",
-      "dek": "A village tragedy that has turned into a state-wide question",
-      "body": [
-        "Eleven people, ten men and a woman, have died after drinking suspected spurious liquor in the Ada and Ishwarpur areas under Simulia police station in Balasore district, the local sub-collector said. Chief Minister Mohan Charan Majhi ordered an inquiry by the revenue divisional commissioner, and the Odisha Human Rights Commission took suo motu cognisance of the deaths.",
-        "Police have detained at least eight people, including the prime suspect. The state's excise minister said the cause was still unclear and could be food poisoning or spurious liquor. Opposition leader Naveen Patnaik called for a judicial inquiry, Congress sought Rs 50 lakh for each victim's family, and angry villagers ransacked liquor shops."
-      ],
-      "points": [
-        "Eleven dead in villages under Simulia police station",
-        "At least eight people detained, including the prime suspect",
-        "State Human Rights Commission takes suo motu cognisance"
-      ],
-      "source": "ThePrint (PTI)",
-      "url": "https://theprint.in/india/eleven-die-after-consuming-spurious-liquor-in-odishas-balasore-cm-orders-probe/3117134/"
-    },
-    {
-      "id": "india-winter-session-row",
-      "cat": "india",
-      "title": "Seven-Day Winter",
-      "headline": "Congress objects to a seven-day winter session of Parliament from December 21 to 30",
-      "sub": "KC Venugopal says a Christmas Eve sitting is hard on Christian MPs and seeks wider talks on the FCRA Bill",
-      "dek": "A short session, and an early argument about its length",
-      "body": [
-        "The winter session of Parliament will run from December 21 to 30, and Congress general secretary KC Venugopal has criticised its length, saying it is the first winter session limited to seven days and accusing the government of making a mockery of Parliament. He also said Christian MPs would find it very hard to attend a sitting on December 24, Christmas Eve.",
-        "Venugopal said his party had raised the FCRA Bill with the Speaker and wanted wider consultation before it is taken up. The session follows the special sitting at which both Houses passed the delimitation package, which is now before the state legislatures."
-      ],
-      "points": [
-        "Winter session scheduled for December 21 to 30",
-        "Congress says seven days is too short",
-        "Party seeks wider consultation on the FCRA Bill"
-      ],
-      "source": "Outlook India",
-      "url": "https://www.outlookindia.com/national/breaking-news-india-live-updates-delimitation-pm-modi-mamata-banerjee-tmc-mp-india-bloc-bjp-cross-voting-weather-today-dec-5"
-    },
-    {
-      "id": "biz-wall-street-ai-slide",
-      "cat": "business",
-      "title": "AI Trade Wobbles",
-      "headline": "Wall Street slides as AI stocks tumble, with the Nasdaq down 2.4% and the S&P 500 down 1.5% on Friday",
-      "sub": "Nvidia leads the losses as investors question whether AI spending will pay off",
-      "dek": "The week's gains vanish in a single afternoon",
-      "body": [
-        "Sharp falls in AI-related shares wiped out the week's gains on Friday. The S&P 500 lost 108.91 points, or 1.5%, to 7,297.07; the Dow Jones Industrial Average slipped 396.08 points to 50,760.79; and the Nasdaq Composite dropped 586.24 points, or 2.4%, to 24,186.78. Nvidia was the biggest drag on the market.",
-        "The sell-off reflected doubts over whether AI can deliver enough profit and productivity to justify heavy spending on chips and data centres. A surprisingly weak US jobs report pulled bond yields lower and oil prices fell. Even so, more stocks in the S&P 500 rose than fell."
-      ],
-      "points": [
-        "S&P 500 closed at 7,297.07, down 1.5%",
-        "Nasdaq fell 2.4% to 24,186.78",
-        "Nvidia was the heaviest weight on the market"
-      ],
-      "source": "AP via Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html"
-    },
-    {
-      "id": "biz-us-jobs-november",
-      "cat": "business",
-      "title": "Payrolls Slip",
-      "headline": "US payrolls fall by 6,000 in November as unemployment edges down to 4.0% and wage growth slows",
-      "sub": "Earlier months are revised down by 78,000 and pay rises at the slowest pace since the pandemic",
-      "dek": "Fewer jobs, a lower jobless rate and a smaller workforce",
-      "body": [
-        "US employers cut 6,000 jobs in November, according to the Bureau of Labor Statistics, and figures for September and October were revised down by a combined 78,000. The unemployment rate edged down to 4.0% from 4.1%, but only because the labour force participation rate fell to 61.8% from 61.9%.",
-        "Average hourly earnings rose 3.0% from a year earlier, the slowest pace since the pandemic. Zillow's economists described employment growth as stalling while calling the details reassuring. The report came out on Friday, a day of losses on Wall Street."
-      ],
-      "points": [
-        "Nonfarm payrolls fell by 6,000 in November",
-        "Unemployment rate edged down to 4.0%",
-        "Hourly earnings up 3.0% from a year earlier"
-      ],
-      "source": "Zillow Research",
-      "url": "https://www.zillow.com/research/november-2026-jobs-report/"
-    },
-    {
-      "id": "tech-mi6-ai-warning",
-      "cat": "tech",
-      "title": "Spymaster on AI",
-      "headline": "MI6 chief Blaise Metreweli urges leaders to act now on AI risks she calls potentially catastrophic",
-      "sub": "Speaking at the Doha Forum, she warned of complex cyber disruption and said no nation can manage AI alone",
-      "dek": "Britain's foreign intelligence chief turns her attention to code",
-      "body": [
-        "Blaise Metreweli, head of Britain's Secret Intelligence Service, told the 24th Doha Forum in Qatar on Saturday that leaders must \"act now\" to contain the risks of artificial intelligence, which she described as potentially catastrophic. She told delegates to expect complex cyber disruption and said a model released anywhere can pose a risk everywhere, so no country can make the technology safe on its own.",
-        "She said MI6 is tracking possible uses of AI to help develop chemical or biological weapons, while acknowledging that AI also offers life-changing benefits. Her remarks follow days of debate in Washington over AI and encryption, and Al Jazeera notes the UK plans to prioritise AI safety during its G20 presidency next year."
-      ],
-      "points": [
-        "Warning delivered at the 24th Doha Forum on Saturday",
-        "MI6 tracking possible AI use in chemical or biological weapons",
-        "Says no nation can make AI safe alone"
-      ],
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai"
-    },
-    {
-      "id": "tech-canada-ai-cyber-breach",
-      "cat": "tech",
-      "title": "Breach in Ottawa",
-      "headline": "Canada finds no new breaches after AI-assisted intrusions exposed 125,000 export-control documents",
-      "sub": "The breach of a Global Affairs system affected about 4,600 people and organisations, officials said",
-      "dek": "Attackers are using AI to find old holes faster",
-      "body": [
-        "The Canadian Centre for Cyber Security said it had found no incidents beyond a serious breach of export-control data, after weeks of apparent attacks on federal networks. Officials say the breach of Global Affairs Canada's New Export Controls Online system affected about 4,600 people and organisations and 125,000 documents. The armed forces' recruitment portal was taken offline as a precaution, with no data lost.",
-        "The government says the intrusions appeared to use AI-assisted tools. AI minister Evan Solomon said attackers use AI to find existing vulnerabilities, speeding up attacks, and announced $2 million for the Canadian AI Safety Institute. Prime Minister Mark Carney said the threat landscape had changed dramatically in six months."
-      ],
-      "points": [
-        "About 4,600 people and organisations affected",
-        "125,000 export-control documents exposed",
-        "$2 million announced for the Canadian AI Safety Institute"
-      ],
-      "source": "BNN Bloomberg (Canadian Press)",
-      "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/03/cybersecurity-centre-reports-no-new-breaches-from-apparent-attack-on-federal-networks/"
-    },
-    {
-      "id": "sci-giant-weta-comeback",
-      "cat": "science",
-      "title": "Return of the Wētā",
-      "headline": "More than 11,000 captive-bred giant wētā help the threatened insect recover at 10 New Zealand sites",
-      "sub": "A 15-year programme lifts the wētāpunga from Nationally Endangered to Nationally Increasing",
-      "dek": "A conservation win measured in generations of giant insects",
-      "body": [
-        "More than 11,000 wētāpunga, New Zealand's giant wētā, have been bred in captivity and released in 45 relocation efforts, a paper in the New Zealand Journal of Zoology reports. The releases have established populations at 10 locations: eight predator-free islands in the Hauraki Gulf and Bay of Islands and two fenced sanctuaries on the mainland. Auckland Zoo alone raised and released 8,874 between 2014 and 2025.",
-        "The species' status improved from Nationally Endangered in 2004 to Nationally Increasing in 2022. Monitoring on Motuora and Tiritiri Matangi islands has confirmed at least four generations born in the wild. The programme began with founders from Little Barrier Island, with first releases in 2010 and 2011."
-      ],
-      "points": [
-        "Over 11,000 wētā released in 45 relocations",
-        "Populations established at 10 locations",
-        "At least four wild-born generations confirmed"
-      ],
-      "source": "ScienceDaily (NZ Department of Conservation)",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm"
-    },
-    {
-      "id": "sci-dual-atom-catalysts",
-      "cat": "science",
-      "title": "Two Peaks, One Rule",
-      "headline": "Study of more than 200 dual-atom catalysts finds a design principle that could make fuel cells cheaper",
-      "sub": "Tohoku University researchers find two activity peaks instead of the usual single optimum",
-      "dek": "A new map for chemists hunting cheaper catalysts",
-      "body": [
-        "Researchers at Tohoku University's Advanced Institute for Materials Research analysed more than 200 dual-atom catalysts using simulations, microkinetic modelling and machine learning, reporting in Angewandte Chemie. They found these catalysts mostly follow a dissociative reaction mechanism, unlike the associative route typical of single-atom catalysts, and show two performance peaks rather than one, which they call dual-Sabatier optima.",
-        "The slowest, rate-limiting step can switch between oxygen dissociation, oxygen protonation and hydroxyl protonation depending on the catalyst's properties. The team says the principle applies to catalysts built from transition metals, metal-like elements and non-metals, though the work does not yet put a figure on cost savings."
-      ],
-      "points": [
-        "More than 200 dual-atom catalysts examined",
-        "Two activity peaks, dubbed dual-Sabatier optima",
-        "Published in Angewandte Chemie International Edition"
-      ],
-      "source": "ScienceDaily (Tohoku University)",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm"
-    },
-    {
-      "id": "health-cdc-measles-alert",
-      "cat": "health",
-      "title": "Measles Alarm",
-      "headline": "CDC issues a long-awaited measles alert as US cases near 7,000 this year, the most since 1991",
-      "sub": "Adults now make up 42% of infections, and congenital measles deaths are reported in Indiana and Wisconsin",
-      "dek": "An alert that doctors say came late and said little that was new",
-      "body": [
-        "The CDC issued a health alert late on Friday on widening US measles outbreaks, consolidating existing advice with few specifics on caring for pregnant women and newborns. Nearly 7,000 cases have been reported this year, the most since 1991, and adults account for 42% of infections, up from 29% last year. Pennsylvania's outbreak exceeds 1,800 cases and nine deaths.",
-        "Indiana reported its first congenital measles death on Friday, days after Wisconsin recorded an infant death. A study by CDC scientists counted 112 pregnant women with measles between January 2025 and late September 2026, 13 newborns with congenital measles and one stillbirth. Some doctors criticised the alert's late-night timing; the CDC did not comment."
-      ],
-      "points": [
-        "Nearly 7,000 US measles cases in 2026, most since 1991",
-        "Adults make up 42% of infections",
-        "Pennsylvania outbreak tops 1,800 cases with nine deaths"
-      ],
-      "source": "The Washington Post via The Spokesman-Review",
-      "url": "https://www.spokesman.com/stories/2026/dec/05/cdc-issues-long-awaited-measles-alert-as-outbreaks/"
-    },
-    {
-      "id": "health-ebola-drc-update",
-      "cat": "health",
-      "title": "Ebola's Long Shadow",
-      "headline": "WHO says Congo's Bundibugyo Ebola outbreak has passed 12,500 confirmed cases and 6,200 deaths",
-      "sub": "With no approved vaccine, trials of a Bundibugyo-specific candidate began in Bunia on November 30",
-      "dek": "The case count keeps climbing while vaccines are still in trials",
-      "body": [
-        "The World Health Organization reports 12,550 confirmed Ebola cases in the Democratic Republic of the Congo as of December 2, including 6,209 confirmed deaths, a fatality rate of 49.5%, and 3,512 recoveries. That is 937 new cases and 531 deaths since its November 20 update. The outbreak spans eight provinces and 69 health zones, with Ituri worst hit at 8,341 cases.",
-        "No approved vaccine or specific treatment exists for the Bundibugyo strain. A Bundibugyo-specific candidate was added on November 30 to a vaccine trial running in Bunia, and Moderna's mRNA-1469 is expected to join shortly. A treatment trial has enrolled more than 1,100 confirmed patients. WHO rates the national risk as very high."
-      ],
-      "points": [
-        "12,550 confirmed cases and 6,209 confirmed deaths",
-        "937 new cases since November 20",
-        "Bundibugyo-specific vaccine candidate added to trial on November 30"
-      ],
-      "source": "World Health Organization",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
-    },
-    {
-      "id": "sport-chelsea-liverpool",
-      "cat": "sports",
-      "title": "Blues Rout Ten Men",
-      "headline": "Chelsea beat 10-man Liverpool 3-0 at Stamford Bridge after Bradley Barcola is sent off",
-      "sub": "Caicedo scores early, then Emegha and Estevao finish the job late as Chelsea climb to sixth",
-      "dek": "One red card and the afternoon tilted firmly to the Blues",
-      "body": [
-        "Chelsea beat Liverpool 3-0 at Stamford Bridge in Saturday's early Premier League game. Moises Caicedo put the hosts ahead in the 17th minute, and the match turned on the hour when Liverpool's Bradley Barcola was sent off for a second booking, about seven minutes after he was cautioned for dissent.",
-        "Emmanuel Emegha doubled the lead in the 82nd minute and Estevao added a third with three minutes of normal time left. The win lifts Xabi Alonso's Chelsea to sixth, three places behind Liverpool, who stay third."
-      ],
-      "points": [
-        "Caicedo opened the scoring in the 17th minute",
-        "Barcola sent off on the hour for two bookings",
-        "Chelsea move up to sixth; Liverpool stay third"
-      ],
-      "source": "Premier League",
-      "url": "https://www.premierleague.com/en/news/4777976/match-report"
-    },
-    {
-      "id": "sport-pnb-shastri-hockey",
-      "cat": "sports",
-      "title": "PNB Lift the Shastri",
-      "headline": "Punjab National Bank beat BPCL 3-1 to win the 36th Lal Bahadur Shastri Hockey Tournament in Delhi",
-      "sub": "Sukhjeet Singh, Mandeep Mor and Parikshit Panchaal score in the final at Shivaji Stadium",
-      "dek": "Domestic hockey's December showpiece goes to the bankers",
-      "body": [
-        "Punjab National Bank won the 36th Lal Bahadur Shastri Hockey Tournament on Saturday, beating BPCL 3-1 in the final at Shivaji Stadium in New Delhi. Sukhjeet Singh, Mandeep Mor and Parikshit Panchaal scored for PNB, which had beaten the Air Force Sports Control Board in Friday's semifinal.",
-        "Abhishek Nain was named player of the tournament. PNB's three goals came from three different players, underlining the depth of a squad that also had to get past the Air Force side a day earlier. The final capped a busy Saturday for Indian sport that included ITF tennis action in Gwalior and Gurugram."
-      ],
-      "points": [
-        "PNB beat BPCL 3-1 in the final",
-        "Goals from Sukhjeet Singh, Mandeep Mor and Parikshit Panchaal",
-        "Abhishek Nain named player of the tournament"
-      ],
-      "source": "Sportstar",
-      "url": "https://kiosknews.app/article/155bc05fe5a2a7a3"
-    },
-    {
-      "id": "sport-gwalior-itf-final",
-      "cat": "sports",
-      "title": "All-Indian in Gwalior",
-      "headline": "Digvijay Pratap Singh and Madhwin Kamath set up an all-Indian final at the ITF M15 event in Gwalior",
-      "sub": "Aryan Lakshmanan and Rohan Mehra take the doubles title, while Indian women fall in Gurugram's semis",
-      "dek": "Indian tennis fills the late-season ITF draws at home",
-      "body": [
-        "Top seed Digvijay Pratap Singh beat seventh seed Arjun Rathi 6-4, 6-2, and eighth seed Madhwin Kamath came from a set down to edge fourth seed Pranav Karthik 3-6, 7-6(4), 6-4, setting up an all-Indian singles final at the ITF M15 tournament in Gwalior. Second seeds Aryan Lakshmanan and Rohan Mehra won the doubles title 6-2, 6-4.",
-        "At the ITF W15 event in Gurugram, Jensi Kanabar lost her semifinal to Thailand's Kamonwan Yodpetch 4-6, 6-1, 6-3, and Sonal Patil fell to top seed Priska Nugroho of Indonesia. Soha Sadiq and Madhurima Sawant were runners-up in the doubles."
-      ],
-      "points": [
-        "All-Indian M15 singles final in Gwalior",
-        "Lakshmanan and Mehra win the Gwalior doubles",
-        "Kanabar and Patil lose semifinals in Gurugram"
-      ],
-      "source": "Sportstar",
-      "url": "https://kiosknews.app/article/155bc05fe5a2a7a3"
-    },
-    {
-      "id": "culture-sharjah-triennial",
-      "cat": "culture",
-      "title": "Karachi in Sharjah",
-      "headline": "Pakistani artists at the third Sharjah Architecture Triennial treat buildings as memory, land and repair",
-      "sub": "Four Pakistani and Pakistani-origin participants explore coastlines, gymkhanas and a dam's displaced villages",
-      "dek": "Architecture as something people remember, not just build",
-      "body": [
-        "The third Sharjah Architecture Triennial, titled Architecture Otherwise: Building Civic Infrastructure for Collective Futures and curated by Vyjayanthi Rao, runs from November 14, 2026 to April 14, 2027. It treats architecture as social and political infrastructure, and four Pakistani or Pakistani-origin participants use it to look at memory, land struggles and coastlines.",
-        "Karachi LaJamia shows a two-channel video at Al Qasimiyah School; historian Kishwar Rizvi documents three Karachi gymkhanas built between 1893 and 1925; Yaminay Chaudhri and Karachi Beach Radio bring sound and oral histories of the city's shore; and Sa'dia Rehman's video recalls the Tarbela Dam, which displaced about 180 villages along the Indus."
-      ],
-      "points": [
-        "Triennial runs until April 14, 2027",
-        "Curated by Vyjayanthi Rao",
-        "Four Pakistani or Pakistani-origin participants"
-      ],
-      "source": "Dawn Images",
-      "url": "https://images.dawn.com/news/1196230/beyond-buildings-how-pakistani-artists-at-the-sharjah-architecture-triennial-are-rethinking-the-meaning-of-architecture"
-    }
-  ],
-  "briefs": [
-    {"cat": "world", "text": "Former Army major Nidal Hasan was executed by firing squad at Fort Hood, the first US military execution since 1961.", "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad"},
-    {"cat": "world", "text": "At least 30 people were killed in attacks on villages in Plateau State's Barkin Ladi area in central Nigeria, a local youth group said.", "url": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria"},
-    {"cat": "business", "text": "Nvidia fell 7.81% on Friday amid reports it could miss its quarterly 10-Q filing deadline; AMD and Broadcom also lost about 8%.", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"},
-    {"cat": "business", "text": "A legal expert told UNI that a Tata Sons IPO could face hurdles if the Bombay High Court voids resolutions passed by casting vote.", "url": "https://www.uniindia.com/business-economy/business-tata-sons-ipo/267909"},
-    {"cat": "india", "text": "Odisha's chief minister said a retired High Court judge will probe the Simulia hooch deaths, UNI reported on Saturday.", "url": "https://www.uniindia.com/national/news-digest-05di22/267798"},
-    {"cat": "india", "text": "Delhi's 24-hour average air quality index stood at 308, in the very poor category, on Friday.", "url": "https://www.outlookindia.com/national/breaking-news-india-live-updates-delimitation-pm-modi-mamata-banerjee-tmc-mp-india-bloc-bjp-cross-voting-weather-today-dec-5"},
-    {"cat": "tech", "text": "Eight tech firms, including Apple, Google and Microsoft, backed US guidance urging a faster move to post-quantum encryption.", "url": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption"},
-    {"cat": "health", "text": "CDC scientists found all but two of 112 pregnant women with measles were unvaccinated or of unknown vaccination status.", "url": "https://www.spokesman.com/stories/2026/dec/05/cdc-issues-long-awaited-measles-alert-as-outbreaks/"}
-  ]
+ "date": "2026-12-07",
+ "edition": 7,
+ "updated": "2026-12-07T05:49:00+05:30",
+ "stories": [
+  {
+   "id": "world-israel-eisenkot-government",
+   "cat": "world",
+   "title": "Three Hours to Spare",
+   "headline": "Gadi Eisenkot tells President Herzog he has formed a minority government, setting up a Knesset confidence vote",
+   "sub": "The Yashar leader has 47 of 120 seats and is counting on outside backing from Arab parties to take office",
+   "dek": "A deadline met, but the arithmetic is still unfinished",
+   "body": [
+    "Gadi Eisenkot, who leads the centre-right Yashar party, informed President Isaac Herzog on Sunday that he had put together a new government, doing so with less than three hours left on his mandate. The coalition spans parties across the political spectrum but holds only 47 seats in the 120-member Knesset, 14 short of the 61 needed for an outright majority.",
+    "Eisenkot expects support from outside the coalition from Ra'am and, if needed, the Joint List, which together hold 19 seats. Talks with United Torah Judaism broke down over terms for ultra-Orthodox military service. The Speaker must now notify lawmakers, opening a seven-day window for a confidence vote, after the October 27 election left neither bloc with a majority."
+   ],
+   "points": [
+    "Coalition holds 47 of 120 Knesset seats",
+    "Ra'am and the Joint List hold 19 seats between them",
+    "A confidence vote must follow within seven days of notice"
+   ],
+   "source": "TIME",
+   "url": "https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu/"
+  },
+  {
+   "id": "world-gambia-barrow-third-term",
+   "cat": "world",
+   "title": "Third Term at 39%",
+   "headline": "Gambia's Adama Barrow wins a third presidential term with about 39% of the vote, ahead of Ousainou Darboe",
+   "sub": "The electoral commission put the UDP's Darboe second on about 34% in a seven-candidate race",
+   "dek": "A split field and a familiar winner in Banjul",
+   "body": [
+    "Incumbent Adama Barrow has won a third term as president of The Gambia, taking roughly 39% of the vote according to results from the Independent Electoral Commission announced on Sunday. Ousainou Darboe of the United Democratic Party came second with about 34%. Polls closed on Saturday, with around 1.15 million people registered to vote.",
+    "Analysts had seen Barrow as the favourite, crediting his road and infrastructure programme. He has faced criticism for running again after once pledging to serve two terms; attempts to add term limits failed in parliament in 2020 and 2025, which he blames on the opposition. Voters cited food prices, power cuts and youth unemployment as concerns."
+   ],
+   "points": [
+    "Barrow about 39%, Darboe about 34%",
+    "Around 1.15 million registered voters",
+    "Term-limit reforms failed in 2020 and 2025"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
+  },
+  {
+   "id": "world-nigeria-plateau-attacks",
+   "cat": "world",
+   "title": "Three Days in Plateau",
+   "headline": "Amnesty International says at least 72 people were killed in three days of attacks in Nigeria's Plateau state",
+   "sub": "The killings ran from Thursday to Saturday in the north-central state, and no group has claimed them",
+   "dek": "A rising toll from a region that has seen this before",
+   "body": [
+    "Amnesty International's Nigeria office said at least 72 civilians were killed in a series of attacks in Plateau state, in north-central Nigeria, between Thursday and Saturday. Earlier local reports had put the number of dead at around 30. No group has claimed responsibility, and those behind the attacks have not been identified.",
+    "Plateau state has a long history of deadly raids on rural villages. The latest attacks add to pressure on authorities to protect communities and to identify those responsible, as rights groups continue to document the scale of the killings."
+   ],
+   "points": [
+    "At least 72 killed, according to Amnesty International Nigeria",
+    "Attacks took place from Thursday to Saturday",
+    "No group has claimed responsibility"
+   ],
+   "source": "Morning Star",
+   "url": "https://morningstaronline.co.uk/article/world-brief-74"
+  },
+  {
+   "id": "world-lebanon-hezbollah-protests",
+   "cat": "world",
+   "title": "Streets of Beirut",
+   "headline": "Hezbollah chief Naim Qassem vows indefinite protests in a row with Lebanon's government over explosives case",
+   "sub": "The cabinet sent a case accusing 13 people of smuggling explosives for Hezbollah to a national security court",
+   "dek": "A court referral has become a test of the state's authority",
+   "body": [
+    "Hezbollah leader Naim Qassem said in a televised speech on Saturday that the group would keep protesting indefinitely by peaceful means and did not intend to clash with the army. Protests began after Lebanon's cabinet referred the Dahr al-Baidar explosives case, which accuses 13 people of smuggling explosives for Hezbollah, to the Judicial Council, the court for national security cases.",
+    "On Friday, supporters blocked roads in Beirut, including the airport road, and clashed with army units near the Grand Serail. The army said it arrested 13 people and five soldiers were wounded. Prime Minister Nawaf Salam said peaceful protest is a right but roadblocks and damage will not be tolerated; Hezbollah accuses the government of serving foreign interests."
+   ],
+   "points": [
+    "Explosives case referred to the Judicial Council",
+    "Army reported 13 arrests and five soldiers wounded",
+    "Qassem pledged peaceful, indefinite protests"
+   ],
+   "source": "Asharq Al-Awsat",
+   "url": "https://english.aawsat.com/node/5349066"
+  },
+  {
+   "id": "india-ladakh-council-results",
+   "cat": "india",
+   "title": "Leh Changes Hands",
+   "headline": "Congress wins 19 of 22 seats in the Leh hill council, ending the BJP's two-term hold in Ladakh results",
+   "sub": "Across eight hill councils Congress won 51 seats, the BJP 20 and independents 22, on a 71.85% turnout",
+   "dek": "Local votes, with statehood demands in the background",
+   "body": [
+    "Results declared on Sunday for eight hill development councils in Ladakh gave Congress 51 seats, the BJP 20 and independents 22, according to Outlook. In the 22-seat Leh council, Congress won 19, independents two and the BJP one, ending a run in which the BJP had governed since 2015. Polling on December 4 recorded a turnout of 71.85%.",
+    "In Kargil, independents won nine seats, Congress six, the BJP two and the National Conference one. The BJP took seven of nine seats in Zanskar. Former BJP MP Jamyang Tsering Namgyal lost his Leh seat. Groups campaigning for statehood and Sixth Schedule safeguards were active before the vote, though those decisions rest with the Centre and Parliament."
+   ],
+   "points": [
+    "Leh: Congress 19, independents 2, BJP 1",
+    "All councils: Congress 51, BJP 20, independents 22",
+    "Turnout was 71.85%"
+   ],
+   "source": "Outlook",
+   "url": "https://www.outlookindia.com/elections/ladakh-election-results-explained-congress-leh-bjp-statehood-sixth-schedule"
+  },
+  {
+   "id": "india-modi-thirupparankundram",
+   "cat": "india",
+   "title": "Prayers on the Hill",
+   "headline": "PM Modi prays at the Thirupparankundram Murugan temple in Madurai days after the Karthigai Deepam lamp row",
+   "sub": "The visit followed the lighting of the lamp on the hill's Deepathoon after a Supreme Court order",
+   "dek": "A temple visit that drew attention well beyond Madurai",
+   "body": [
+    "Prime Minister Narendra Modi offered prayers at the Arulmigu Subramania Swamy temple at Thirupparankundram near Madurai on Sunday. The visit came a few days after the Karthigai Deepam lamp was lit on the Deepathoon at the shrine, following an order of the Supreme Court in a long-running dispute over the ritual.",
+    "Police sources said the Prime Minister would pray only inside the temple and would not climb to the top of the hillock where the lamp is lit. The stop formed part of his visit to southern India, which also included a police leadership conference in Tirupati."
+   ],
+   "points": [
+    "Visit took place on Sunday, December 6",
+    "Lamp was lit after a Supreme Court order",
+    "PM prayed inside the temple only, police sources said"
+   ],
+   "source": "The Hindu (via The Reader)",
+   "url": "https://thereader.ai/news/politics/top-news-of-the-day-december-6-2026-6b156369611801967483d817"
+  },
+  {
+   "id": "tech-ai-crypto-weaknesses",
+   "cat": "tech",
+   "title": "Cracks in the Math",
+   "headline": "OpenAI and Anthropic confirm their unreleased AI models found weaknesses in the cryptography the internet uses",
+   "sub": "Both labs say there is no immediate public threat and are moving to post-quantum encryption in early 2027",
+   "dek": "The race to new encryption just picked up speed",
+   "body": [
+    "OpenAI and Anthropic said in a joint statement that researchers at each company separately found weaknesses in widely used internet cryptography while testing unreleased AI models. The flaws lie in the underlying mathematics and have always existed. The firms say NIST's post-quantum standards are unaffected, there is no immediate threat, and they will move their own systems to post-quantum cryptography in the first half of 2027.",
+    "The companies are withholding their methods and restricting access to the findings. US agencies including the NSA and CISA said the advances do not pose an immediate, widespread threat. Google Chrome will stop trusting certain ECDSA P-256 certificate keys on March 15, 2027, and Cloudflare brought its full post-quantum target forward from 2029 to 2027."
+   ],
+   "points": [
+    "Weaknesses found during tests of unreleased models",
+    "Both firms shifting to post-quantum crypto in H1 2027",
+    "Affected algorithms have not been disclosed"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+  },
+  {
+   "id": "sci-westlothiana-not-reptile",
+   "cat": "science",
+   "title": "Lizzie, Reconsidered",
+   "headline": "X-ray scans show 'Lizzie', long called the oldest reptile, was an aquatic animal from before reptiles evolved",
+   "sub": "The 345-million-year-old Westlothiana fossil had internal gills and a fish-like mouth, a Nature study finds",
+   "dek": "A famous fossil gets demoted, and the family tree shifts",
+   "body": [
+    "A fossil long held up as the world's oldest reptile has been reclassified. Researchers from the American Museum of Natural History and the University of Oxford used synchrotron X-ray imaging in France to study Westlothiana lizziae, about 345 million years old. They found it was an aquatic stem tetrapod that lived before amphibians and reptiles split apart.",
+    "The skeleton had been crushed flat between two slabs of rock, so scientists since 1990 had relied on surface features. The scans revealed a primitive skull, bony internal gills and a mouth lined with thousands of tiny teeth. The findings, published in Nature, may change how other ancient tracks are interpreted."
+   ],
+   "points": [
+    "Fossil is about 345 million years old",
+    "Scans revealed internal gills and a fish-like mouth",
+    "Published in Nature"
+   ],
+   "source": "VICE",
+   "url": "https://www.vice.com/en/article/how-scientists-just-realized-the-worlds-oldest-reptile-wasnt-actually-a-reptile/"
+  },
+  {
+   "id": "health-ebola-supply-workers-killed",
+   "cat": "health",
+   "title": "Convoy Under Fire",
+   "headline": "Two men carrying Ebola response supplies are killed in an armed attack in Congo, WHO chief Tedros says",
+   "sub": "Tedros warned that fighting in eastern Congo is derailing efforts against an outbreak with over 6,000 deaths",
+   "dek": "Violence is now the outbreak's most dangerous ally",
+   "body": [
+    "Two men transporting supplies for the Ebola response in the Democratic Republic of Congo were killed in an armed attack, WHO Director-General Tedros Adhanom Ghebreyesus said on Sunday. They worked for a company the WHO uses to move supplies. Tedros said persistent fighting in Ituri, Haut Uele and North Kivu was undermining the response.",
+    "North Kivu accounts for more than 95% of new cases. The outbreak, caused by the rare Bundibugyo virus for which there is no approved vaccine or treatment, has infected over 12,000 people and killed over 6,000. Teams also face unpaid-worker strikes, rebel threats, false claims about the disease and shortages of protective gear."
+   ],
+   "points": [
+    "Two supply transporters killed",
+    "Over 12,000 infected and over 6,000 dead",
+    "No approved vaccine or treatment for Bundibugyo"
+   ],
+   "source": "STAT (AP)",
+   "url": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/"
+  },
+  {
+   "id": "health-glucosamine-alzheimers",
+   "cat": "health",
+   "title": "Supplement Questions",
+   "headline": "Study links the joint supplement glucosamine to faster progression from mild cognitive impairment to dementia",
+   "sub": "University of Florida researchers report an association in health records, backed by mouse experiments",
+   "dek": "An early signal that needs clinical trials to settle",
+   "body": [
+    "Researchers at the University of Florida analysed anonymised health records from 2012 to 2024 and found that people with mild cognitive impairment who used glucosamine were 25% more likely to progress to dementia, after adjusting for age, sex and demographics. Among people already diagnosed with dementia, glucosamine use was linked to a 25% higher risk of death.",
+    "In mice, glucosamine increased sugar-tagging of proteins and worsened memory. The study, in Nature Metabolism, shows an association rather than proof of cause, uses data from a single health system, and the authors say human clinical trials are needed before drawing firm conclusions."
+   ],
+   "points": [
+    "25% higher risk of progression in MCI patients using glucosamine",
+    "Records span 2012 to 2024 at one health system",
+    "Observational: association, not causation"
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
+  },
+  {
+   "id": "sport-abu-dhabi-verstappen",
+   "cat": "sports",
+   "title": "Last-Lap Desert Win",
+   "headline": "Max Verstappen wins the Abu Dhabi season finale ahead of Oscar Piastri and champion Kimi Antonelli",
+   "sub": "Verstappen passed Norris and then Piastri in the closing laps, taking the win by 1.672 seconds",
+   "dek": "The champion was settled; the last race still had a twist",
+   "body": [
+    "Max Verstappen won the season-ending Abu Dhabi Grand Prix for Red Bull on Sunday, finishing 1.672 seconds ahead of McLaren's Oscar Piastri, with Mercedes driver Kimi Antonelli, already the 2026 world champion, in third. Verstappen was fourth with ten laps left, overtook Lando Norris with five to go and then passed Piastri with fewer than two laps remaining.",
+    "Norris received a five-second penalty for cutting Turn 6 while defending from George Russell. Pole-sitter Isack Hadjar was damaged early and finished eighth. The penalty left Red Bull third in the constructors' standings, one point ahead of McLaren."
+   ],
+   "points": [
+    "Verstappen won by 1.672 seconds",
+    "Antonelli finished third as 2026 champion",
+    "Red Bull edged McLaren by one point in constructors"
+   ],
+   "source": "Sky Sports",
+   "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli"
+  },
+  {
+   "id": "sport-premier-league-derbies",
+   "cat": "sports",
+   "title": "Derby Day Honours",
+   "headline": "Spurs and Arsenal draw 1-1 in the north London derby as Sunderland win 1-0 at Newcastle",
+   "sub": "Arsenal stay top on 31 points after 14 games, four clear of Manchester City, who drew at Brentford",
+   "dek": "Two derbies, one point apiece in London, joy on Wearside",
+   "body": [
+    "Tottenham and Arsenal shared the points in a 1-1 north London derby. Mohammed Kudus put Spurs ahead in the 37th minute, and Gabriel Magalhães equalised in the 74th from a Declan Rice free-kick. In the Tyne-Wear derby, Sunderland won 1-0 at Newcastle through a first-half Trai Hume penalty, with Newcastle's Amar Dedić sent off.",
+    "Arsenal lead the table on 31 points from 14 matches. Manchester City, second on 27, were held 1-1 at Brentford after Igor Thiago cancelled out an Erling Haaland penalty in the 88th minute. Aston Villa came back from 3-0 down at half-time to draw 3-3 with Crystal Palace."
+   ],
+   "points": [
+    "Tottenham 1-1 Arsenal",
+    "Newcastle 0-1 Sunderland",
+    "Arsenal top on 31 points after 14 games"
+   ],
+   "source": "World in Sport",
+   "url": "https://worldinsport.com/premier-league-weekend-round-up-5-6-december-2026/"
+  },
+  {
+   "id": "sport-chess-game-10-draw",
+   "cat": "sports",
+   "title": "Geneva Escape",
+   "headline": "Gukesh misses a winning chance as Game 10 of the World Chess Championship ends in a draw; Sindarov leads 6-4",
+   "sub": "Playing White, Gukesh let his edge slip on move 25 and then had to hold on in a time scramble",
+   "dek": "A missed move keeps the challenger's lead intact",
+   "body": [
+    "Game 10 of the World Chess Championship in Geneva ended in a draw, leaving Javokhir Sindarov ahead of D Gukesh by 6-4. Gukesh had the White pieces and built an advantage, but on move 25 he played f4 instead of a4, the move reports say was needed to keep his edge.",
+    "Sindarov then took over the pressure, and Gukesh had to defend carefully in a time scramble to secure the half point. The result leaves the Indian player needing to win games to close the gap."
+   ],
+   "points": [
+    "Game 10 drawn in Geneva",
+    "Sindarov leads 6-4",
+    "Gukesh missed 25.a4 with White"
+   ],
+   "source": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/d-gukesh/world-chess-championship-gukesh-misses-winning-chance-game-10-ends-in-draw"
+  }
+ ],
+ "briefs": [
+  {
+   "cat": "india",
+   "text": "The toll in Odisha's Balasore spurious liquor tragedy rose to 41, The Hindu reported on Sunday.",
+   "url": "https://thereader.ai/news/politics/top-news-of-the-day-december-6-2026-6b156369611801967483d817"
+  },
+  {
+   "cat": "india",
+   "text": "The Delhi High Court ordered the removal of an unauthorised temple built on land set aside for education, The Hindu reported.",
+   "url": "https://thereader.ai/news/politics/top-news-of-the-day-december-6-2026-6b156369611801967483d817"
+  },
+  {
+   "cat": "sports",
+   "text": "Dr RP Singh was elected Hockey India president for 2026-2030, defeating Hitesh Sindwani by 48 votes to 2.",
+   "url": "https://www.mykhel.com/news/sports-bulletin-dec-6-kapil-dev-slams-gambhir-gagan-narang-ioa-president-man-united-winless-run-460961.html"
+  },
+  {
+   "cat": "sports",
+   "text": "ISL leaders Mohun Bagan were held 2-2 by bottom side Inter Kashi after a stoppage-time volley by Jitendra Singh.",
+   "url": "https://www.mykhel.com/news/sports-bulletin-dec-6-kapil-dev-slams-gambhir-gagan-narang-ioa-president-man-united-winless-run-460961.html"
+  },
+  {
+   "cat": "sports",
+   "text": "Manchester United beat Coventry 3-1, Mauricio Pochettino's first league win in charge, after protests delayed kick-off.",
+   "url": "https://worldinsport.com/premier-league-weekend-round-up-5-6-december-2026/"
+  },
+  {
+   "cat": "tech",
+   "text": "Let's Encrypt plans to start issuing quantum-resistant certificates in early February 2027.",
+   "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+  },
+  {
+   "cat": "world",
+   "text": "Eisenkot says he will keep talking to United Torah Judaism after taking office and seek an election if he cannot widen his coalition.",
+   "url": "https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu/"
+  }
+ ]
 }
