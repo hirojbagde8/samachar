@@ -1,0 +1,467 @@
+{
+ "date": "2026-12-10",
+ "edition": 8,
+ "updated": "2026-12-10T05:49:00+05:30",
+ "stories": [
+  {
+   "id": "world-israel-confidence-vote",
+   "cat": "world",
+   "title": "One Vote Away",
+   "headline": "Israel's Knesset sets a Thursday confidence vote on Gadi Eisenkot's new government",
+   "sub": "The outcome could hinge on a single lawmaker after a Yashar MP resigned and Netanyahu called a rally",
+   "dek": "A new government's fate rests on a handful of seats",
+   "body": [
+    "Israel's parliament will vote on Thursday afternoon on whether to back the emergency government formed by Gadi Eisenkot, Speaker Matan Kahana has announced, four days ahead of a Monday deadline. Eisenkot's Change bloc, made up of his Yashar party, Yesh Atid, Yisrael Beiteinu and the Democrats, holds 47 of the Knesset's 120 seats, well short of the 61 needed for a majority.",
+    "Arab-led parties are expected to back him, and United Torah Judaism may as well after talks on military service. Yashar MP Hili Tropper resigned on Tuesday. Caretaker prime minister Benjamin Netanyahu urged supporters to rally outside the Knesset, while Defence Minister Israel Katz claimed the government was being rushed to head off another strike on Iran, which Eisenkot's camp denied."
+   ],
+   "points": [
+    "Vote set for 2pm local time on Thursday",
+    "Change bloc holds 47 of 120 seats; 61 are needed",
+    "Yashar MP Hili Tropper resigned on Tuesday"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+  },
+  {
+   "id": "world-saudi-kingdom-tower-strike",
+   "cat": "world",
+   "title": "Strike on the Skyline",
+   "headline": "Houthi strike hits Riyadh's Kingdom Tower, wounding 13 people including an Indian national",
+   "sub": "It was the second attack on a landmark Riyadh tower in days, after the Houthis told people to leave",
+   "dek": "A war that resumed in July reaches the Saudi capital's skyline",
+   "body": [
+    "A projectile launched by Yemen's Houthi movement struck the 99-storey Kingdom Tower in Riyadh's Olaya district at about 1:20 a.m. on Wednesday, wounding 13 people, Saudi Civil Defense said. Seven of the injured were Saudi citizens and six were foreign nationals from Syria, Egypt, India, Yemen, Tunisia and the Palestinian territories. Shop windows nearby were shattered.",
+    "Houthi military spokesman Yahya Saree had urged people inside to leave, calling the building a legitimate target. Two days earlier the group targeted Al Faisaliah Tower. The Saudi-led coalition said its air defences destroyed two cruise missiles and at least two ballistic missiles. The two sides have exchanged near-daily fire since a truce broke down in July."
+   ],
+   "points": [
+    "13 wounded, six of them foreign nationals",
+    "Strike came at about 1:20 a.m. local time",
+    "Al Faisaliah Tower was targeted two days earlier"
+   ],
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/"
+  },
+  {
+   "id": "world-afghanistan-pakistan-strikes",
+   "cat": "world",
+   "title": "Border Fire, Again",
+   "headline": "Afghanistan says it struck an intelligence-linked site in Pakistan's Balochistan after Pakistani airstrikes",
+   "sub": "Kabul claims 24 Pakistani personnel were killed or wounded; Pakistan's military had not yet responded",
+   "dek": "Retaliation follows retaliation along a troubled frontier",
+   "body": [
+    "Afghanistan's Defence Ministry said its forces carried out airstrikes on a facility in the Nushki area of Balochistan, which it linked to Pakistan's Inter-Services Intelligence, in response to earlier Pakistani strikes on Afghan territory. Citing preliminary reports, the ministry said 24 Pakistani military and intelligence personnel were killed or wounded, and warned of a stronger response to any new violation.",
+    "Pakistan said its own strikes killed more than three dozen militants tied to Saturday's attack on the Reko Diq copper-gold mine, which killed eight people and was claimed by the Baloch Liberation Front. Pakistan's information minister alleged a link to Indian intelligence; India rejected the allegation and condemned the airstrikes. Neither side's claims have been independently verified."
+   ],
+   "points": [
+    "Kabul claims 24 Pakistani personnel killed or wounded",
+    "Reko Diq mine attack killed eight people on Saturday",
+    "India rejected Pakistan's allegations"
+   ],
+   "source": "The Week",
+   "url": "https://www.theweek.in/news/world/2026/12/09/afghanistan-launches-retaliatory-airstrikes-on-isi-facility-in-balochistan-claims-24-killed-video.html"
+  },
+  {
+   "id": "world-germany-afd-saxony-anhalt",
+   "cat": "world",
+   "title": "Firewall Breached",
+   "headline": "AfD's Ulrich Siegmund becomes premier of Saxony-Anhalt, the far right's first German state since WWII",
+   "sub": "He won 44 votes in a second secret ballot, five more than his party holds in the 83-seat state parliament",
+   "dek": "A regional vote with national echoes in Berlin",
+   "body": [
+    "Ulrich Siegmund of the Alternative for Germany was elected and sworn in as premier of Saxony-Anhalt on Tuesday, making it the first German state led by a far-right party since the Second World War. After falling short with 41 of 83 votes in the first round, he won 44 in the second, more than the AfD's own seats.",
+    "Chancellor Friedrich Merz called the result a profound turning point, while President Frank-Walter Steinmeier wrote to remind Siegmund that the constitution applies in every state. The state's intelligence agency classifies the local AfD branch as right-wing extremist, which the party disputes. Hundreds protested in Magdeburg. Siegmund has pledged to deport failed asylum seekers."
+   ],
+   "points": [
+    "44 of 83 votes in the second round",
+    "CDU candidate Tamara Zieschang received 25 votes",
+    "AfD won the September 6 state election"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"
+  },
+  {
+   "id": "world-ukraine-strikes-prisoner-swap",
+   "cat": "world",
+   "title": "Strikes Before Swaps",
+   "headline": "Russia strikes industrial sites in two Ukrainian regions as US envoys push for a prisoner swap by Christmas",
+   "sub": "Moscow says it hit military-linked plants, while Jared Kushner hopes for a large exchange before Christmas",
+   "dek": "Talk of an exchange, but no date for talks",
+   "body": [
+    "Russia's Defence Ministry said it carried out a massive overnight attack on two Ukrainian regions, targeting what it called military-related sites, including the Zaporizhstal steelworks in Zaporizhzhia and plants in the Kyiv region. Russian missiles damaged several industrial facilities in Brovary, near Kyiv, where the mayor said nobody was hurt. A local official said ballistic missiles were used.",
+    "US mediator Jared Kushner said he hoped for a large-scale prisoner exchange by Christmas, building on an agreement reached in Abu Dhabi last month. Russian Deputy Foreign Minister Sergei Ryabkov said there was no understanding on when talks might resume. Military officials from the US, Europe, Ukraine and NATO are meeting in Brussels this week."
+   ],
+   "points": [
+    "Zaporizhstal steelworks among sites Russia says it hit",
+    "No injuries reported in Brovary",
+    "Prisoner exchange was agreed in Abu Dhabi last month"
+   ],
+   "source": "Associated Press",
+   "url": "https://www.clickorlando.com/news/world/2026/12/09/russia-hammers-2-ukrainian-regions-as-us-mediators-seek-a-prisoner-swap-by-christmas/"
+  },
+  {
+   "id": "india-modi-canada-visit",
+   "cat": "india",
+   "title": "Toronto, Then Ottawa",
+   "headline": "PM Modi visits Canada on December 11-12, the first bilateral trip by an Indian prime minister since 2015",
+   "sub": "Both sides aim to finalise a trade pact meant to lift two-way trade to $70 billion by 2030",
+   "dek": "A relationship rebuilt, now looking for a signature",
+   "body": [
+    "Prime Minister Narendra Modi will visit Toronto on December 11 and Ottawa on December 12, Canadian Prime Minister Mark Carney's office announced, in the first bilateral trip to Canada by an Indian prime minister since 2015. The two leaders aim to finalise a Comprehensive Economic Partnership Agreement and discuss cooperation in AI, defence, energy, culture and education.",
+    "The CEPA aims to raise two-way trade to $70 billion by 2030, from about $30 billion in goods and services in 2025. Ties fell sharply after Justin Trudeau's 2023 allegations over the killing of Hardeep Singh Nijjar, but have since recovered. Carney's visit to India in March produced energy agreements worth more than $5.5 billion."
+   ],
+   "points": [
+    "Toronto on December 11, Ottawa on December 12",
+    "CEPA targets $70 billion in trade by 2030",
+    "Two-way trade was about $30 billion in 2025"
+   ],
+   "source": "Deccan Herald",
+   "url": "https://www.deccanherald.com/india/pm-modi-to-visit-canada-on-december-11-12-first-bilateral-visit-since-2015-4242574"
+  },
+  {
+   "id": "india-ganges-treaty-expiry",
+   "cat": "india",
+   "title": "Waters of Farakka",
+   "headline": "Bangladesh proposes a new Ganges water-sharing pact as its 30-year treaty with India nears expiry",
+   "sub": "Dhaka wants a guarantee clause to protect its share before the current treaty lapses on December 12",
+   "dek": "Two days left on a pact that shares a river",
+   "body": [
+    "Bangladesh has proposed a new agreement with India on sharing the waters of the Ganges, and wants it to include a guarantee clause that would protect its share from what it calls deprivation, The Hindu reported. The current 30-year treaty, which governs how lean-season flows at the Farakka Barrage are divided, expires on December 12.",
+    "Bangladesh's Minister of State for Foreign Affairs Humayun Kobir said on Tuesday that a recent letter from India made no specific offer to open negotiations. With only days left before the deadline, the future of the arrangement that has divided the river's dry-season flow since 1996 remains unsettled."
+   ],
+   "points": [
+    "Treaty expires on December 12",
+    "Dhaka seeks a guarantee clause in any new deal",
+    "Bangladesh says India's letter made no specific offer"
+   ],
+   "source": "The Hindu via TheReader",
+   "url": "https://thereader.ai/news/nation/top-news-of-the-day-december-9-2026-6b1952129720683f8caf9ac2"
+  },
+  {
+   "id": "india-delimitation-ratification",
+   "cat": "india",
+   "title": "The States Say Aye",
+   "headline": "States begin ratifying the delimitation amendment, with Gujarat and Odisha set to vote on December 10",
+   "sub": "Bihar, Assam, Andhra Pradesh, Madhya Pradesh and Manipur ratified first, and more assemblies meet this week",
+   "dek": "From Parliament to the state houses, one vote at a time",
+   "body": [
+    "State legislatures have begun ratifying the Constitution (132nd Amendment) Bill and the linked delimitation bills passed by Parliament in a special session. Bihar and Assam went first on Monday, December 7, in special sittings, followed the same day by Andhra Pradesh, Madhya Pradesh and Manipur, where the Manipur and Madhya Pradesh resolutions passed by voice vote.",
+    "Rajasthan and Meghalaya scheduled votes for December 9, and Gujarat and Odisha hold special sessions on Thursday. Goa, Sikkim, Tripura, Nagaland and Uttar Pradesh are due to take up the proposal on December 11. The amendment, which ties redrawn constituencies to reserving seats for women, needs approval from at least half the state legislatures."
+   ],
+   "points": [
+    "Five states ratified on December 7",
+    "Gujarat and Odisha vote on December 10",
+    "Half the state legislatures must approve"
+   ],
+   "source": "WION",
+   "url": "https://www.wionews.com/india-news/bihar-assam-andhra-pradesh-madhya-pradesh-and-manipur-ratify-delimitation-bills-1796639027645"
+  },
+  {
+   "id": "india-sc-child-victim-compensation",
+   "cat": "india",
+   "title": "A Victim, Too",
+   "headline": "Supreme Court rules a child born of rape is also a victim and independently entitled to compensation",
+   "sub": "The bench asked Kerala's legal services authority to determine and pay compensation to a mother and child",
+   "dek": "A ruling that widens who the law counts as harmed",
+   "body": [
+    "The Supreme Court has held that a child born as a result of rape is a victim in their own right and is independently entitled to compensation, separate from the mother. In an order dated December 3, a bench of Justices J.B. Pardiwala and K. Vinod Chandran gave the direction in a case involving a woman from Kerala.",
+    "The court asked the Kerala State Legal Services Authority to work out and disburse compensation to both the woman and her child, who is now a teenager. Legal services authorities administer victim compensation across India, and the order makes clear that such a child can be compensated on their own account."
+   ],
+   "points": [
+    "Order dated December 3",
+    "Bench of Justices Pardiwala and Vinod Chandran",
+    "Kerala legal services authority to pay compensation"
+   ],
+   "source": "The Hindu via TheReader",
+   "url": "https://thereader.ai/news/nation/top-news-of-the-day-december-9-2026-6b1952129720683f8caf9ac2"
+  },
+  {
+   "id": "business-fed-rate-hike",
+   "cat": "business",
+   "title": "Another Quarter Point",
+   "headline": "US Federal Reserve raises rates by a quarter point to 4%-4.25%, its second hike in three months",
+   "sub": "The unanimous decision came even as US payrolls fell in November and inflation stayed well above target",
+   "dek": "Tightening into a cooling jobs market",
+   "body": [
+    "The US Federal Reserve raised its benchmark federal funds rate by 25 basis points to a range of 4% to 4.25% on Wednesday, its second increase in three months after a hike on September 16. The decision under Chair Kevin Warsh was unanimous at 12-0, and the statement said the move would support a timely return of inflation to 2%.",
+    "The increase comes as US payrolls fell by 6,000 in November while PCE inflation ran at 3.8% in the year to October. Officials' projections now put the median rate at 4.6% at the end of 2027, up from 4.1% in September, with 17 of 18 participants expecting rates above today's midpoint."
+   ],
+   "points": [
+    "New range: 4% to 4.25%",
+    "Vote was 12-0, with no dissents",
+    "Median end-2027 projection: 4.6%"
+   ],
+   "source": "StockTitan",
+   "url": "https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026"
+  },
+  {
+   "id": "business-sensex-choppy-close",
+   "cat": "business",
+   "title": "Green by a Whisker",
+   "headline": "Sensex and Nifty end a choppy session marginally higher as IT and PSU bank shares gain",
+   "sub": "The Sensex closed at 84,507.89 and the Nifty at 25,963.35 while FMCG stocks weighed on the market",
+   "dek": "A day of small moves before bigger decisions",
+   "body": [
+    "Indian benchmark indices swung between gains and losses on Wednesday before closing slightly higher. The BSE Sensex ended at 84,507.89, up about 0.12%, while the Nifty 50 rose 28 points, or 0.11%, to 25,963.35. The Nifty IT index climbed 1.41% and PSU bank stocks gained 1.36%, while FMCG shares fell 0.83%.",
+    "Eternal, HCL Technologies, Power Grid and Infosys were among the top Nifty gainers, while Adani Enterprises, ONGC and NTPC led the losers. Crude oil recovered after a brief dip, with investors still wary of shipping disruption in the Strait of Hormuz; Brent February futures were near $90.67 a barrel. Smallcaps rose 0.78%."
+   ],
+   "points": [
+    "Sensex 84,507.89 (+0.12%)",
+    "Nifty 25,963.35 (+28 points)",
+    "Nifty IT up 1.41%"
+   ],
+   "source": "Kotak Neo",
+   "url": "https://www.kotakneo.com/news/market-news/closing-bell-9-december-2026-markets-witness-choppy-session-bse-sensex-and-nifty-50-end-in-green/"
+  },
+  {
+   "id": "business-mecka-funding",
+   "cat": "business",
+   "title": "Data for Robot Hands",
+   "headline": "Robotics data startup Mecka raises $126 million at a $1.4 billion valuation, two months after its last round",
+   "sub": "Lightspeed led the Series C for the firm that sells video of people doing physical tasks to AI labs",
+   "dek": "The race to build robots runs on human footage",
+   "body": [
+    "Mecka, a startup that supplies training data for AI models that control robots, has raised $126 million in a Series C round led by Lightspeed Ventures at a $1.4 billion valuation. The round comes about two months after a $60 million Series B led by Sequoia. The company records first-person video of people doing physical tasks and sells it to major AI labs.",
+    "Founded in April 2025, Mecka recently passed $100 million in annualised run-rate revenue, according to TechCrunch, and says it is on track to reach $300 million by the end of the year. Chief executive Josh Gao says the aim is to help bring about broadly capable, general-purpose robots."
+   ],
+   "points": [
+    "$126 million Series C led by Lightspeed",
+    "Valued at $1.4 billion",
+    "$60 million Series B two months earlier"
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+  },
+  {
+   "id": "tech-quickbooks-in-claude",
+   "cat": "tech",
+   "title": "Ledgers in the Chat",
+   "headline": "Intuit lets US businesses and accountants use QuickBooks from inside Anthropic's Claude assistant",
+   "sub": "New plugins handle tasks such as categorising transactions and reconciling accounts, with results reviewed",
+   "dek": "Bookkeeping moves into the chat window",
+   "body": [
+    "Intuit has released QuickBooks and Intuit Accountant Suite plugins that let US users of Anthropic's Claude carry out accounting work inside a conversation. Business owners can ask Claude to categorise transactions, reconcile accounts, manage bills and get paid, while accountants can manage all their clients in one place. Users can act themselves or let Claude act, then review and approve the results.",
+    "Intuit says it is the first time it has let customers work directly in their general ledger through an AI partner. The launch, announced on Tuesday, builds on a partnership unveiled in February to connect Intuit products such as TurboTax, Credit Karma and Mailchimp through the Model Context Protocol."
+   ],
+   "points": [
+    "Plugins available to all US Claude users",
+    "Covers QuickBooks and Intuit Accountant Suite",
+    "Builds on a February partnership"
+   ],
+   "source": "PYMNTS",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/intuit-and-anthropic-enable-businesses-to-use-quickbooks-within-claude/"
+  },
+  {
+   "id": "tech-data-centre-pollution-orbit",
+   "cat": "tech",
+   "title": "Seen From Orbit",
+   "headline": "MIT team uses satellite data to measure nitrogen oxide pollution from an AI data centre in Memphis",
+   "sub": "Colossus 2 emitted about 870 kg of nitrogen oxides an hour on average, researchers report in PNAS",
+   "dek": "The cost of computing, measured from space",
+   "body": [
+    "Researchers at MIT used hourly observations from NASA's TEMPO satellite to estimate nitrogen oxide emissions from the Colossus 2 AI data centre in Memphis, Tennessee, which runs mainly on temporary gas turbines. Averaging two-week periods and adjusting for wind, they found emissions of about 870 kg an hour, peaking at 1,250 kg an hour in August 2026.",
+    "The team says that is 19 times what the site would emit with standard controls; as of July, 14 of its 69 turbines had selective catalytic reduction installed. Calibrated against in-stack data from seven US power plants, the PNAS study is described as the first to quantify a data centre's emissions from orbit."
+   ],
+   "points": [
+    "Average of about 870 kg of NOx per hour",
+    "Peak of 1,250 kg per hour in August 2026",
+    "14 of 69 turbines had emission controls"
+   ],
+   "source": "BrightSurf (MIT)",
+   "url": "https://www.brightsurf.com/news/LRDYJQO8/data-centers-can-produce-pollution-that-is-detectable-from-space-mit-study-finds.html"
+  },
+  {
+   "id": "science-oldest-elephant-butchery",
+   "cat": "science",
+   "title": "Feast at Ali Toyta",
+   "headline": "Ethiopian site reveals the oldest known elephant butchery by early humans, about 2.6 million years ago",
+   "sub": "Hundreds of stone tools found around a single carcass in Afar show tools were made on the spot",
+   "dek": "A very old meal rewrites the menu of early humans",
+   "body": [
+    "Researchers working at Ali Toyta 2 in Ethiopia's Afar region have found the earliest known evidence of hominins butchering an elephant, dating to about 2.6 million years ago at the start of the Oldowan tool tradition. Around a single adult elephant relative, probably weighing about 10 tonnes, they found 513 flaked stone tools and two hammerstones.",
+    "The study, published in Nature and led by David R. Braun with teams from George Washington University, Addis Ababa University and the Max Planck Institute for Evolutionary Anthropology, suggests tools were made on site to reach high-value tissue, while early humans competed with hyenas and crocodiles for the carcass."
+   ],
+   "points": [
+    "About 2.6 million years old",
+    "513 stone tools and two hammerstones",
+    "Published in Nature on December 9"
+   ],
+   "source": "BrightSurf (Nature study)",
+   "url": "https://www.brightsurf.com/news/8X5RXWY1/the-oldest-known-elephant-butchery-event.html"
+  },
+  {
+   "id": "science-dwarf-planet-candidate",
+   "cat": "science",
+   "title": "A World Past Neptune",
+   "headline": "AI-assisted search of public telescope archives turns up a bright new dwarf planet candidate beyond Neptune",
+   "sub": "The object, estimated at 700-900 km wide, was also found independently by an MIT team using TESS images",
+   "dek": "Old data, new eyes, and a distant world",
+   "body": [
+    "University of Toronto astrophysics PhD student Nolan Koblischke directed Anthropic's Claude to search public telescope data, and it identified a new dwarf planet candidate in just under five hours. The object is estimated at 700 to 900 km across, about a third of Pluto's diameter, and at its farthest from the Sun lies nearly twice as far out as Pluto.",
+    "An MIT team led by Te Han found the same object independently in TESS images, calling it TESS TNO-2. Koblischke has submitted measurements to the Minor Planet Center, and the object remains an unconfirmed candidate. It is not the hypothesised Planet Nine, and ranks around 20th by size among known dwarf planets and candidates."
+   ],
+   "points": [
+    "Estimated 700-900 km across",
+    "Found in under five hours of searching",
+    "Still an unconfirmed candidate"
+   ],
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+  },
+  {
+   "id": "health-world-malaria-report",
+   "cat": "health",
+   "title": "Progress Under Strain",
+   "headline": "WHO's World Malaria Report finds progress slowing, with 287 million cases and 634,000 deaths in 2025",
+   "sub": "Drug and insecticide resistance, conflict and climate shocks are making control harder, the agency says",
+   "dek": "Hard-won gains, now at risk of slipping",
+   "body": [
+    "The World Health Organization's latest World Malaria Report estimates 287 million malaria cases and 634,000 deaths worldwide in 2025, with children under five accounting for about 464,000 of those deaths. The 2025 milestones for cutting incidence and mortality were missed, with incidence at 64.2 cases per 1,000 people at risk, more than four times the required level.",
+    "Partial resistance to artemisinin treatments is confirmed or suspected in 10 African countries, up from eight, and insecticide resistance has been found in 49 countries. Funding of $3.55 billion in 2025 covered 38% of needs. Since 2000, control efforts have averted an estimated 2.5 billion cases and 15 million deaths, the report says."
+   ],
+   "points": [
+    "287 million cases and 634,000 deaths in 2025",
+    "Children under five: 73% of deaths",
+    "Funding met 38% of needs"
+   ],
+   "source": "World Health Organization",
+   "url": "https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows"
+  },
+  {
+   "id": "health-telangana-nipah",
+   "cat": "health",
+   "title": "Alert in Jagtial",
+   "headline": "Telangana reports five Nipah deaths as nearly 700 people are placed under surveillance",
+   "sub": "Six of 64 people tested were positive in Jagtial and Karimnagar districts, and five of them have died",
+   "dek": "A familiar virus in an unfamiliar place",
+   "body": [
+    "Telangana's health bulletin of December 9 reported five confirmed deaths from Nipah virus, all in Jagtial and Karimnagar districts, while a sixth person who tested positive is being treated. Of 64 people tested, six were positive and 58 negative. Two further deaths in Jagtial are suspected but not confirmed as Nipah. In all, 692 people are being monitored.",
+    "Of those, 398 are in home quarantine and 294 in hospital isolation. Contaminated palm toddy in two Jagtial villages is being examined as a possible source, though that link has not been established, and the district has banned toddy collection and sale for a week. Residents have been advised to avoid food that bats may have touched."
+   ],
+   "points": [
+    "Five confirmed Nipah deaths",
+    "692 people under surveillance",
+    "Week-long toddy ban in Jagtial"
+   ],
+   "source": "Down To Earth",
+   "url": "https://www.downtoearth.org.in/health/telangana-reports-five-nipah-deaths-nearly-700-people-under-surveillance"
+  },
+  {
+   "id": "sport-ucl-real-madrid-arsenal",
+   "cat": "sports",
+   "title": "Perfect Six for Madrid",
+   "headline": "Real Madrid beat Arsenal 4-2 to become the first club into the Champions League last 16",
+   "sub": "Kylian Mbappe scored twice as Madrid made it six wins from six; Arsenal are ninth and winless in six",
+   "dek": "A fast start in London settles a big night",
+   "body": [
+    "Real Madrid became the first team to reach the Champions League round of 16 with a 4-2 win at Arsenal on Wednesday, their sixth victory in six league-phase games. Kylian Mbappe scored twice inside the first 19 minutes, and Yan Diomande and Jude Bellingham, in first-half stoppage time, also struck. Martin Odegaard and Viktor Gyokeres replied for Arsenal.",
+    "Madrid top the table on 18 points, three clear of Barcelona, with Paris Saint-Germain third on 14. Arsenal slipped to ninth, seven points behind Madrid, and have not won in six matches in all competitions. Mbappe now leads the competition's scoring charts with eight goals and has 22 in all competitions this season."
+   ],
+   "points": [
+    "Real Madrid: 18 points from six games",
+    "Mbappe: eight Champions League goals",
+    "Arsenal ninth, winless in six"
+   ],
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050270/real-madrid-down-arsenal-to-reach-champions-league-last-16-liverpool-beaten"
+  },
+  {
+   "id": "sport-ucl-liverpool-porto",
+   "cat": "sports",
+   "title": "Late Blow at Anfield",
+   "headline": "Porto stun Liverpool 2-1 at Anfield as Dortmund snatch a 95th-minute winner against Inter Milan",
+   "sub": "Liverpool lose their chance of a direct last-16 place, and no English club won in Europe this week",
+   "dek": "Late goals reshape the table before winter",
+   "body": [
+    "Liverpool lost 2-1 at home to Porto on Wednesday, with Borja Sainz scoring the winner in the 89th minute after Pepe cancelled out Florian Wirtz's opener on the hour. It was Porto's first win in 11 European meetings with Liverpool, who can no longer qualify directly for the last 16 and now sit in the play-off places.",
+    "In Germany, Maximilian Beier struck in the 95th minute to give Borussia Dortmund a 2-1 win over Inter Milan after Serhou Guirassy's penalty cancelled out Federico Dimarco's opener. Lens thrashed Bodo/Glimt 4-0, and none of the Premier League's five clubs won a Champions League match this week."
+   ],
+   "points": [
+    "Porto's first win in 11 European games against Liverpool",
+    "Beier's winner came in the 95th minute",
+    "Lens beat Bodo/Glimt 4-0"
+   ],
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050270/real-madrid-down-arsenal-to-reach-champions-league-last-16-liverpool-beaten"
+  },
+  {
+   "id": "sport-chess-game-12-sindarov",
+   "cat": "sports",
+   "title": "Birthday Queen Sac",
+   "headline": "Sindarov sacrifices his queen to beat Gukesh in Game 12 and now needs only a draw to become world champion",
+   "sub": "The Uzbek grandmaster, who turned 21 on the day, leads 7-5 with Games 13 and 14 still to play",
+   "dek": "Two games left, and the title is half a point away",
+   "body": [
+    "Javokhir Sindarov beat world champion D. Gukesh with the black pieces in Game 12 of the World Chess Championship in Geneva on Tuesday, finishing with a queen sacrifice on e2 that left Gukesh facing mate or the loss of all his material. Sindarov, who turned 21 that day, now leads the match 7-5.",
+    "He needs half a point from the last two games to become the 19th world champion. After a rest day on Wednesday, Game 13 is played on Thursday at 7:30 pm IST, with Game 14 on Friday. If the score finishes 7-7, rapid and blitz tiebreaks are scheduled for December 12."
+   ],
+   "points": [
+    "Sindarov leads 7-5",
+    "Needs half a point from two games",
+    "Game 13 at 7:30 pm IST on December 10"
+   ],
+   "source": "ChessBase India",
+   "url": "https://chessbase.in/news/world-championship-2026-game-12-report"
+  },
+  {
+   "id": "culture-obama-books-2026",
+   "cat": "culture",
+   "title": "Fourteen for the Shelf",
+   "headline": "Barack Obama's favourite books of 2026 include two titles about the Middle East",
+   "sub": "His 14-title year-end list spans fiction, history, politics and investigative reporting",
+   "dek": "A year-end reading list worth a browse",
+   "body": [
+    "Former US president Barack Obama has published his annual list of favourite books, naming 14 titles across fiction, history, politics and investigative journalism. Two focus on the Middle East: Paradiso 17, the third novel by Palestinian-American writer Hannah Lillith Assadi, and Days of Love and Rage by journalist Anand Gopal.",
+    "Assadi's novel follows a Palestinian man forced from his homeland in 1948 and won the National Book Award for fiction in November. Gopal's book retells the Syrian revolution through six people in Manbij and was shortlisted for the Baillie Gifford Prize. Writers including Colson Whitehead, Ann Patchett, Tayari Jones, Lauren Groff and Min Jin Lee also feature."
+   ],
+   "points": [
+    "14 books on the 2026 list",
+    "Paradiso 17 won the National Book Award for fiction",
+    "Days of Love and Rage was Baillie Gifford-shortlisted"
+   ],
+   "source": "The National",
+   "url": "https://www.thenationalnews.com/arts-culture/books/2026/12/09/barack-obamas-favourite-books-of-2026-include-two-on-the-middle-east/"
+  }
+ ],
+ "briefs": [
+  {
+   "cat": "health",
+   "text": "Reported dengue cases rose 34-fold between 1990 and 2024, to 14.7 million a year, an LSHTM-led study in Nature finds.",
+   "url": "https://www.brightsurf.com/news/L7VERD08/dengue-growing-faster-and-more-intensely-than-previously-thought.html"
+  },
+  {
+   "cat": "india",
+   "text": "India is seeking Canadian investment commitments that could top $100 billion in return for wider farm-market access, its envoy told Reuters.",
+   "url": "https://thereader.ai/news/nation/top-news-of-the-day-december-9-2026-6b1952129720683f8caf9ac2"
+  },
+  {
+   "cat": "india",
+   "text": "The Arunachal Pradesh Assembly has ratified the Delimitation Bill, The Hindu reported on Wednesday.",
+   "url": "https://thereader.ai/news/nation/top-news-of-the-day-december-9-2026-6b1952129720683f8caf9ac2"
+  },
+  {
+   "cat": "india",
+   "text": "About 100 construction workers protested in Delhi, seeking compensation for work lost during GRAP construction bans.",
+   "url": "https://thereader.ai/news/nation/top-news-of-the-day-december-9-2026-6b1952129720683f8caf9ac2"
+  },
+  {
+   "cat": "science",
+   "text": "Neanderthals in northern Germany processed animal hides with red ochre at least 51,000 years ago, a Science Advances study reports.",
+   "url": "https://www.brightsurf.com/news/LQ4Y6MX8/caught-red-handed-neanderthals-processed-animal-hides-with-red-ochre-at-least-51000-years-ago.html"
+  },
+  {
+   "cat": "science",
+   "text": "Most of Europe will keep warming even as the Atlantic's AMOC current weakens; only Ireland and Britain risk cooling, a Nature study says.",
+   "url": "https://www.brightsurf.com/news/LPE4MXO8/most-of-europe-continues-to-warm-despite-a-weaker-atlantic-current.html"
+  },
+  {
+   "cat": "science",
+   "text": "Worms with doubled genomes survived severe cold shock at rates of 80-90%, against about 5% for normal worms, Trinity College Dublin finds.",
+   "url": "https://www.brightsurf.com/news/LQ4Y6KK8/new-study-shows-doubling-the-genome-can-help-animals-survive-extreme-environmental-stress.html"
+  },
+  {
+   "cat": "sports",
+   "text": "Sneh Rana took two early wickets after South Africa chose to bat in the one-off women's Test against India in Gqeberha.",
+   "url": "https://www.outlookindia.com/sports/cricket/south-africa-women-vs-india-women-only-test-day-1-live-score-sa-w-vs-ind-w-scorecard-commentary-latest"
+  }
+ ]
+}
