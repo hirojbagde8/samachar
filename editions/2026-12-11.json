@@ -1,0 +1,372 @@
+{
+ "date": "2026-12-11",
+ "edition": 9,
+ "updated": "2026-12-11T05:50:00+05:30",
+ "stories": [
+  {
+   "id": "world-israel-eisenkot-sworn-in",
+   "cat": "world",
+   "title": "The Fifteenth Premier",
+   "headline": "Knesset approves Gadi Eisenkot's minority government 58-50, ending Benjamin Netanyahu's term in office",
+   "sub": "The former army chief is sworn in as Israel's 15th prime minister, with 12 MKs abstaining or absent",
+   "dek": "A coalition stitched from left, right, religious and outside support",
+   "body": [
+    "Israel's parliament voted 58-50 on Thursday to approve a new government led by Gadi Eisenkot, the former military chief of staff who heads the Yashar party, removing Benjamin Netanyahu from office. Twelve lawmakers abstained or were absent. Eisenkot and his ministers took their oaths soon after the vote, making him the country's 15th prime minister.",
+    "His coalition of Yashar, Yesh Atid, The Democrats, Yisrael Beytenu and United Torah Judaism lacks a Knesset majority on its own and leans on backing from the Arab-led Ra'am faction, while Joint List members abstained. A few lawmakers voted against over concessions on ultra-Orthodox enlistment. Netanyahu, whose latest term began in 2022, vowed to form the next government."
+   ],
+   "points": [
+    "Vote: 58 for, 50 against; 12 abstained or were absent",
+    "Coalition relies on outside support from the eight-member Ra'am",
+    "Six defectors from Naftali Bennett's party joined Yashar"
+   ],
+   "source": "The Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/gadi-eisenkot-voted-in-as-israels-15th-prime-minister-ousting-benjamin-netanyahu/"
+  },
+  {
+   "id": "world-putin-year-end-presser",
+   "cat": "world",
+   "title": "Year-End Ledger",
+   "headline": "Putin claims faster gains in Ukraine at his year-end news conference; analysts and Kyiv dispute the figures",
+   "sub": "He calls the full capture of Donetsk by spring Moscow's main goal; Ukraine says advances were repelled",
+   "dek": "Claims from Moscow, counter-claims from Kyiv, maps in between",
+   "body": [
+    "At his annual year-end news conference on Thursday, Vladimir Putin said Russia held the strategic initiative in Ukraine and that its offensive was gathering pace. He claimed about 8,100 sq km of gains this year and said completing the capture of the Donetsk region by spring was Moscow's main objective, with decisions on next steps to follow.",
+    "The Institute for the Study of War puts proven Russian gains at just under 600 sq km. Ukraine's commander-in-chief, Mykhailo Drapatyi, said his forces had largely repelled Russian advances in recent months. Putin also pledged to strengthen Russia's military presence in Kaliningrad, while saying Moscow had never planned an attack on Europe."
+   ],
+   "points": [
+    "Putin claims about 8,100 sq km; ISW verifies under 600 sq km",
+    "He says Ukraine now holds only about 8% of Donetsk region",
+    "US envoys Kushner and Witkoff are shuttling between Moscow and Kyiv"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways"
+  },
+  {
+   "id": "world-von-der-leyen-no-third-term",
+   "cat": "world",
+   "title": "Time to Move On",
+   "headline": "Ursula von der Leyen says she will not seek a third term as European Commission president",
+   "sub": "The 68-year-old, whose mandate runs to 2029, says she wants more time with her family",
+   "dek": "Brussels begins to picture the decade after her",
+   "body": [
+    "European Commission President Ursula von der Leyen said on Thursday that she will not run for a third term, telling a Politico event in Brussels that 2029 would be the moment to move on to something else. Her current mandate expires that year, by which point she will have led the EU's executive arm for a full decade.",
+    "Von der Leyen, 68, was first nominated in 2019 and won a second five-year term in 2024. She cited a wish to spend more time with her family, describing herself as a mother of seven and grandmother of six. The Commission is the top executive body of the 27-nation European Union."
+   ],
+   "points": [
+    "Announced at a Politico event in Brussels",
+    "Current term ends in 2029, after ten years in office",
+    "First nominated in 2019; re-appointed in 2024"
+   ],
+   "source": "Free Malaysia Today (AFP)",
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/11/eu-chief-von-der-leyen-rules-out-seeking-third-term-in-office"
+  },
+  {
+   "id": "india-modi-canada-visit-begins",
+   "cat": "india",
+   "title": "Northbound Reset",
+   "headline": "Modi reaches Canada today on a four-nation tour as envoy says trade pact talks could close during the visit",
+   "sub": "A Toronto address on December 11, then talks with Prime Minister Mark Carney in Ottawa on December 12",
+   "dek": "A relationship once frozen now has a trade deal in sight",
+   "body": [
+    "Prime Minister Narendra Modi is due in Toronto on December 11 for an address at the Rogers Centre, followed by official engagements and a meeting with Prime Minister Mark Carney in Ottawa on December 12. Canada is the second stop on a tour running to December 17 that also covers the Czech Republic, the United States and Belgium, plus a G20 summit in Miami.",
+    "India's High Commissioner Dinesh Kumar Patnaik said negotiations on an economic partnership agreement could be concluded during the visit, with signing to follow legal scrubbing. Ties soured after Canada alleged in 2023 a possible Indian link to the killing of Hardeep Singh Nijjar, which New Delhi rejected; relations were reset after Carney took office in 2025."
+   ],
+   "points": [
+    "First bilateral visit by an Indian PM to Canada since April 2015",
+    "Both sides target US$50 billion in two-way trade by 2030, per Reuters",
+    "Energy, critical minerals, farm goods and defence are on the agenda"
+   ],
+   "source": "The Statesman",
+   "url": "https://www.thestatesman.com/india/pm-modis-canada-visit-2026-india-canada-cepa-deal-trade-and-security-talks-1503672797.html"
+  },
+  {
+   "id": "india-amendment-14-states",
+   "cat": "india",
+   "title": "Fourteen of 28",
+   "headline": "Women's quota and delimitation amendment clears the 14-state ratification mark, heads for President's assent",
+   "sub": "Odisha, Gujarat, Chhattisgarh, Uttarakhand and West Bengal ratified on Thursday; Kerala rejected it",
+   "dek": "Half the states say yes, and the Constitution moves a step",
+   "body": [
+    "Five state assemblies ratified the Constitution (132nd Amendment) Bill on Thursday, taking the tally to 14 of India's 28 states, the one-half threshold required under Article 368 for such amendments. The bill, linked to delimitation, provides for 33% reservation for women in the Lok Sabha and state assemblies, and now goes to President Droupadi Murmu for assent.",
+    "Kerala's Assembly is so far the only one to reject it, with both the ruling UDF and the opposition LDF backing the rejection. In Gujarat, AAP opposed the motion and Congress MLAs walked out; in Odisha, Congress walked out and the BJD protested near the Assembly gate before the motion passed by voice vote."
+   ],
+   "points": [
+    "Ratified Thursday: Odisha, Gujarat, Chhattisgarh, Uttarakhand, West Bengal",
+    "Sources expect up to 21 states to ratify by December 12",
+    "Kerala is the only state so far to reject the bill"
+   ],
+   "source": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/india/delimitation-bill-clears-14-state-ratification-test/"
+  },
+  {
+   "id": "india-drug-networks-busted",
+   "cat": "india",
+   "title": "Monsoon Thunder",
+   "headline": "Five international drug networks dismantled in a joint India-US operation with 16 arrests, says Amit Shah",
+   "sub": "More than 41 lakh tablets and Rs 1.84 crore in cash seized across five states",
+   "dek": "Online pharmacies and call centres, traced across two continents",
+   "body": [
+    "Union Home Minister Amit Shah said anti-narcotics agencies had dismantled five international drug trafficking networks operating across Delhi, Karnataka, Chhattisgarh, Maharashtra and Uttarakhand, with 16 people arrested. Shah shared the details in a post on X. The campaign, called Operation Monsoon Thunder, was run jointly with the US Drug Enforcement Administration.",
+    "The networks allegedly used online pharmacies, call centres and overseas warehouses to supply narcotics to the United States. Seizures included more than 41 lakh tablets, Rs 1.84 crore in cash and a substantial amount of cryptocurrency. Shah said the action deepened Indian-US cooperation and restated the government's aim of a drug-free India by the end of 2029."
+   ],
+   "points": [
+    "16 arrests across five states",
+    "Over 41 lakh tablets and Rs 1.84 crore in cash seized",
+    "Joint operation with the US Drug Enforcement Administration"
+   ],
+   "source": "The Pioneer",
+   "url": "https://dailypioneer.com/india/amit-shah-announces-crackdown-on-five-international-drug-networks-16-arrested"
+  },
+  {
+   "id": "india-sagarmala-2-approved",
+   "cat": "india",
+   "title": "Ports for a Decade",
+   "headline": "Cabinet clears Rs 8,872.85-crore Sagarmala 2.0 scheme to add 160 million tonnes of yearly port capacity",
+   "sub": "The ten-year plan to 2036 includes 18 island projects, fishing harbours and five port-linked clusters",
+   "dek": "A long bet on India's coastline",
+   "body": [
+    "The Union Cabinet chaired by Prime Minister Narendra Modi on Wednesday approved Sagarmala 2.0, a Rs 8,872.85-crore scheme running for ten years to 2036. It aims to add 160 million tonnes per annum of port capacity through port modernisation, road and rail links within major port limits, and coastal shipping facilities including five RoRo and RoPax terminals.",
+    "The plan includes 18 projects in the Andaman and Nicobar and Lakshadweep islands that can be fully funded, five port-linked industrial clusters, and fishing harbours expected to benefit 35,000 to 50,000 fisherfolk. Standard support covers up to half of a project's cost, with projects chosen in challenge mode and funding tied to reforms agreed with states."
+   ],
+   "points": [
+    "Outlay of Rs 8,872.85 crore over ten years",
+    "Target: 160 MTPA of additional port capacity",
+    "A maritime research institute is planned at Lothal"
+   ],
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/industry/news/cabinet-approves-sagarmala-2-0-with-8-872-crore-outlay-for-10-years-126120901069_1.html"
+  },
+  {
+   "id": "business-wall-street-slide",
+   "cat": "business",
+   "title": "Red Thursday",
+   "headline": "Wall Street's main indexes fall about 3% as hot inflation data and AI spending doubts weigh on stocks",
+   "sub": "Dow drops 3.13%, S&P 500 2.91% and Nasdaq 3.03%, a day after the Fed's quarter-point rate rise",
+   "dek": "Inflation, rates and AI jitters land on the same day",
+   "body": [
+    "US stocks slid sharply on Thursday. The S&P 500 lost 2.91% to about 7,047, the Dow Jones Industrial Average fell 3.13% to about 49,149 and the Nasdaq Composite dropped 3.03% to about 23,334. Annual consumer inflation for November came in at 3.7%, strengthening expectations of more rate increases in 2027 after the Fed's hike on December 9.",
+    "Bank shares including Goldman Sachs neared bear-market territory. Confidence in AI spending was dented after Nscale paused a West Virginia data centre site being built for Anthropic while it sought funding, weighing on Nvidia and Caterpillar. Bitcoin fell below $50,000, pulling down crypto-linked shares such as Coinbase."
+   ],
+   "points": [
+    "S&P 500 -2.91%, Dow -3.13%, Nasdaq -3.03%",
+    "November consumer inflation at 3.7% a year",
+    "Bitcoin slipped below $50,000"
+   ],
+   "source": "The Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
+  },
+  {
+   "id": "business-sensex-nifty-fall",
+   "cat": "business",
+   "title": "Streak Snapped",
+   "headline": "Sensex sheds 673 points and Nifty ends a four-day winning run as IT and metal shares slide after Fed hike",
+   "sub": "Nifty closes at 25,719.45 and Sensex at 83,839.78; none of the 12 sector indices ends higher",
+   "dek": "A rate move in Washington echoes on Dalal Street",
+   "body": [
+    "Indian shares fell on Thursday. The Nifty 50 lost 243.90 points, or 0.94%, to close at 25,719.45, ending a four-session winning streak, while the Sensex dropped 672.67 points, or 0.80%, to 83,839.78. Midcap and smallcap indices each slipped 0.88%, and all 12 tracked sector indices finished in the red.",
+    "Media and IT shares fell the most, with the IT index down 1.85% as traders booked profits after a strong rally. JSW Steel, HCL Technologies and Infosys were among the biggest losers. The mood followed the US Federal Reserve's quarter-point rate rise and projections of further increases, while the rupee weakened to about 92.77 per dollar."
+   ],
+   "points": [
+    "Nifty 50: 25,719.45 (-0.94%)",
+    "Sensex: 83,839.78 (-0.80%)",
+    "Nifty Media -2.09%; Nifty IT -1.85%"
+   ],
+   "source": "DSIJ",
+   "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-falls-over-60-points-nifty-50-snap-4-day-streak-as-us-fed-rate-outlook-hits-market-sentiment-60921"
+  },
+  {
+   "id": "business-india-uk-whisky",
+   "cat": "business",
+   "title": "Scotch on the Table",
+   "headline": "India agrees to release impounded Scotch whisky shipments as finance ministers hold annual UK dialogue",
+   "sub": "Customs has freed 50,000 litres held over whether bulk Scotch is a spirit or a concentrate",
+   "dek": "A trade deal's fine print, tested at the customs shed",
+   "body": [
+    "Finance Minister Nirmala Sitharaman and Britain's Chancellor of the Exchequer John Healey met in New Delhi for the annual India-UK Economic and Financial Dialogue. India agreed to release impounded shipments of Scotch whisky and return guarantees posted by importers, and customs has released 50,000 litres so far, with Healey saying the first two containers were freed.",
+    "The dispute turns on classification: importers say bulk Scotch is a spirit, while Indian customs have treated it as an alcoholic concentrate carrying a higher 150% tariff. The UK-India trade agreement, in force since July 15, aims to halve tariffs on Scotch. The talks also covered critical minerals, financial services, digital finance and AI."
+   ],
+   "points": [
+    "50,000 litres of bulk Scotch released so far",
+    "India is the world's largest whisky market",
+    "UK expects over GBP 550 million in new trade and investment from the deal"
+   ],
+   "source": "Associated Press (via News4JAX)",
+   "url": "https://www.news4jax.com/business/2026/12/10/india-and-uk-discuss-closer-trade-ties-and-iron-out-differences-over-whisky/"
+  },
+  {
+   "id": "tech-time-person-of-year",
+   "cat": "tech",
+   "title": "Person of the Year",
+   "headline": "Time names Anthropic chief executive Dario Amodei its 2026 Person of the Year",
+   "sub": "The magazine says the year's biggest stories kept leading back to AI's growing capabilities and to him",
+   "dek": "A magazine cover becomes a marker for an AI-heavy year",
+   "body": [
+    "Time magazine on Thursday named Dario Amodei, chief executive of the AI company Anthropic, as its 2026 Person of the Year. Editor-in-chief Sam Jacobs wrote that the year's major stories repeatedly traced back to artificial intelligence and to Amodei himself, and the magazine justified the choice by calling AI the most impactful technology in the world.",
+    "Last year the title went to the Architects of AI, a group of US technology leaders. The pick comes amid growing pressure to regulate AI. Amodei has said he would favour slowing the AI race if restrictions applied across the whole industry, and he expects serious congressional efforts in January, when Democrats take control of both chambers."
+   ],
+   "points": [
+    "Announced by Time on December 10",
+    "The 2025 honour went to the Architects of AI",
+    "Earlier picks include Donald Trump, Taylor Swift and Volodymyr Zelensky"
+   ],
+   "source": "BNN Bloomberg (AFP)",
+   "url": "https://www.bnnbloomberg.ca/business/2026/12/10/time-magazine-names-its-person-of-the-year-for-2026/"
+  },
+  {
+   "id": "tech-australia-cyber-breaches",
+   "cat": "tech",
+   "title": "Breach After Breach",
+   "headline": "Australia Post says hackers reached data on 5 million customers as Woolworths keeps its online shop shut",
+   "sub": "The government says it will examine the Australia Post incident as breaches hit at least six organisations",
+   "dek": "Holiday shopping season meets a wave of intrusions",
+   "body": [
+    "Australia Post said hackers had accessed details of about 5 million customers and roughly 335,000 current and former staff, including names, addresses, phone numbers, dates of birth and some salary information. It said banking details and identity documents were not included, and that the incident had been contained with no effect on its services.",
+    "Woolworths, hit by a second major breach within days, suspended online shopping and its Everyday Rewards services, which have about 14 million registered users, while keeping stores open and refunding online orders. Attorney-General Michelle Rowland said the government would investigate the Australia Post case. No one has been publicly named as responsible for either attack."
+   ],
+   "points": [
+    "About 5 million customers and 335,000 workers affected at Australia Post",
+    "Woolworths is working with NSW Police and the national cyber centre",
+    "Australia logged a cybercrime report about every six minutes in 2025-26"
+   ],
+   "source": "The Nightly",
+   "url": "https://thenightly.com.au/australia/australia-post-hack-hits-customers-exposing-millions-data-as-woolworths-remains-offline-c-23272508"
+  },
+  {
+   "id": "science-cancer-sugar-trap",
+   "cat": "science",
+   "title": "The Sugar Trap",
+   "headline": "Experimental compound kills cancer cells by forcing them to burn more sugar while blocking their use of fat",
+   "sub": "A UT Austin-led study in Nature Chemical Biology reports effects in six cancer types and in mice",
+   "dek": "Turning a tumour's appetite into its weakness",
+   "body": [
+    "Scientists led by the University of Texas at Austin have designed an experimental drug that pushes cancer cells to break down more sugar while cutting off their ability to burn fat for energy, a double metabolic squeeze that many tumour cells cannot survive. The work, published in Nature Chemical Biology, uses a targeting molecule called XJ-4-85 that switches on the enzyme PFKL.",
+    "Once bound, the molecule releases a second compound that interferes with CPT2, an enzyme involved in breaking down fat. It worked against human cells from six cancers, including melanoma, leukaemia, breast and lung cancer, and in mice with aggressive melanoma it killed most cancer cells while sparing healthy ones far more. Much more lab work is needed before human testing."
+   ],
+   "points": [
+    "Targets two enzymes: PFKL for sugar and CPT2 for fat",
+    "Tested on cells from six cancer types",
+    "Team proposes a new drug class, electrophile-drug conjugates"
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm"
+  },
+  {
+   "id": "health-ebola-drc-security-council",
+   "cat": "health",
+   "title": "Medicine Needs Peace",
+   "headline": "WHO chief tells UN Security Council that insecurity is the biggest obstacle to ending Congo's Ebola outbreak",
+   "sub": "More than 12,700 confirmed cases and 6,300 deaths; Tedros asks for truces of at least six months",
+   "dek": "In eastern Congo, the virus lingers where the fighting does",
+   "body": [
+    "WHO Director-General Tedros Adhanom Ghebreyesus told a UN Security Council briefing on December 9 that the Ebola outbreak in the Democratic Republic of the Congo had caused more than 12,700 confirmed cases and over 6,300 deaths, with about 3,600 recoveries. Transmission has stopped in the four affected provinces without violence but continues in the four where conflict persists.",
+    "WHO has verified 119 attacks on health care since the outbreak was declared in May. Tedros asked the Council to work toward truces of at least six months in all provinces so health workers can operate safely, saying the 90-day pause in a 2020 resolution was too short. Imported cases in France, Kenya, Nigeria and Uganda were contained."
+   ],
+   "points": [
+    "Over 12,700 confirmed cases and 6,300 deaths",
+    "Six in ten deaths occurred outside treatment centres",
+    "119 verified attacks on health care since May"
+   ],
+   "source": "World Health Organization",
+   "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-united-nations-security-council-briefing-on-ebola-in-the-democratic-republic-of-the-congo---9-december-2026"
+  },
+  {
+   "id": "sports-sindarov-world-champion",
+   "cat": "sports",
+   "title": "A New King in Geneva",
+   "headline": "Javokhir Sindarov draws Game 13 to beat D Gukesh 7.5-5.5 and become world chess champion",
+   "sub": "The 21-year-old is Uzbekistan's first world champion and the second-youngest undisputed title holder",
+   "dek": "Gukesh's reign ends, and chess crowns another very young king",
+   "body": [
+    "Uzbekistan's Javokhir Sindarov became the 19th undisputed world chess champion on Thursday after drawing Game 13 against India's D Gukesh in Geneva, winning the match 7.5-5.5 with a game to spare. The decisive draw ran to 69 moves over 5 hours and 22 minutes, with Gukesh, who needed to win both remaining games, playing Black.",
+    "Sindarov, 21, is the first world champion from Uzbekistan and the second-youngest undisputed champion after Gukesh, who took the title at 18 in 2024. Gukesh congratulated his opponent, and Sindarov thanked him for the match. Magnus Carlsen and Garry Kasparov were among those who publicly congratulated the new champion."
+   ],
+   "points": [
+    "Final score 7.5-5.5, with one game left unplayed",
+    "Game 13 drawn in 69 moves",
+    "Sindarov won Game 12 on his 21st birthday"
+   ],
+   "source": "Le360",
+   "url": "https://en.le360.ma/sports/chess-javokhir-sindarov-crowned-19th-undisputed-world-champion_PRQUCML4GNCVXMBMEKU3K525AU/"
+  },
+  {
+   "id": "sports-harmanpreet-test-century",
+   "cat": "sports",
+   "title": "Harmanpreet's Hundred",
+   "headline": "Harmanpreet Kaur's maiden Test century puts India 112 runs ahead of South Africa in the Gqeberha Test",
+   "sub": "India reach 388 for 6 at stumps on day two in reply to 276; Smriti Mandhana falls for 95",
+   "dek": "A first hundred in whites, and a lead to build on",
+   "body": [
+    "Harmanpreet Kaur struck an unbeaten 122, her first Test hundred, as India took control of the one-off women's Test against South Africa in Gqeberha. India closed day two on 388 for 6, a lead of 112 runs over South Africa's first-innings 276, with four wickets in hand and two days left to play.",
+    "Smriti Mandhana, leading India in a Test for the first time, made 95 before being bowled by Sune Luus, after a 100-run stand with Yastika Bhatia, who scored 46. Richa Ghosh added 88 off 110 balls. Debutant Caitlin Wyngaard was South Africa's best bowler with 3 for 68, though the hosts missed several chances."
+   ],
+   "points": [
+    "India 388/6 at stumps, leading by 112",
+    "Harmanpreet 122 not out; Ghosh 88; Mandhana 95",
+    "Wyngaard took 3 for 68 on debut"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/cricket/series/24559/report/1543896/day/2/south-africa-women-vs-india-women-only-test-24559"
+  },
+  {
+   "id": "culture-nobel-ceremonies",
+   "cat": "culture",
+   "title": "Nobel Night",
+   "headline": "2026 Nobel laureates, including Anne Carson and Navi Pillay, receive their prizes in Stockholm and Oslo",
+   "sub": "Sweden's king presented five prizes in Stockholm; the Peace Prize was handed over in Oslo",
+   "dek": "Diplomas, medals and a December evening of ceremony",
+   "body": [
+    "The 2026 Nobel laureates received their awards on Thursday. In Stockholm, King Carl XVI Gustaf presented the prizes in physics, chemistry, medicine, economics and literature at the Stockholm Concert Hall, where Canadian writer Anne Carson accepted the literature prize. In Oslo, South African jurist Navi Pillay, a former UN human rights chief, received the Peace Prize.",
+    "The other laureates are Francis Halzen in physics; Henri B. Kagan and Kenso Soai in chemistry; Karl Deisseroth, Peter Hegemann and Georg Nagel in medicine; and Robert E. Hall and Michael Woodford in economics. Each prize carries 12 million Swedish kronor. Climate activists demonstrated outside the Stockholm venue."
+   ],
+   "points": [
+    "Each award is worth 12 million Swedish kronor",
+    "Peace Prize presented in Oslo to Navi Pillay",
+    "Literature prize to Canadian poet and writer Anne Carson"
+   ],
+   "source": "News.az",
+   "url": "https://news.az/news/2026-nobel-laureates-receive-awards-in-stockholm-and-oslo"
+  }
+ ],
+ "briefs": [
+  {
+   "cat": "world",
+   "text": "The US House voted 213-208 for a resolution to halt the Iran war unless Congress authorises it, with four Republicans in favour.",
+   "url": "https://www.devdiscourse.com/article/international/4019741-reuters-world-news-summary"
+  },
+  {
+   "cat": "world",
+   "text": "Macron and Zelenskiy agreed to hold a ballistic missile defence coalition meeting in Paris on December 16.",
+   "url": "https://www.devdiscourse.com/article/international/4019741-reuters-world-news-summary"
+  },
+  {
+   "cat": "world",
+   "text": "A magnitude 4.6 quake shook Caracas; acting President Delcy Rodriguez reported no significant damage.",
+   "url": "https://www.devdiscourse.com/article/international/4019741-reuters-world-news-summary"
+  },
+  {
+   "cat": "world",
+   "text": "Taganrog in Russia and Chernihiv in Ukraine both marked December 11 as a day of mourning after deadly strikes.",
+   "url": "https://withua.org/news/ukraine-brief-2026-12-10/"
+  },
+  {
+   "cat": "world",
+   "text": "Canada unveiled North Star, its first full foreign policy strategy in over two decades, aimed at trade beyond the US.",
+   "url": "https://www.10things.news/p/10-things-global-news-10th-december-cf4"
+  },
+  {
+   "cat": "world",
+   "text": "FBI Director Kash Patel made an unannounced trip to Moscow, the first by a serving FBI director since 2013.",
+   "url": "https://www.10things.news/p/10-things-global-news-10th-december-cf4"
+  },
+  {
+   "cat": "business",
+   "text": "The European Commission proposed ReadyEU powers to impose tariffs and export curbs quickly on countries that retaliate against EU trade.",
+   "url": "https://www.10things.news/p/10-things-global-news-10th-december-cf4"
+  },
+  {
+   "cat": "tech",
+   "text": "Nvidia cut Jensen Huang's base salary to $1 after his reinstatement and disclosed a grand jury subpoena tied to a chip-diversion case.",
+   "url": "https://www.10things.news/p/10-things-global-news-10th-december-cf4"
+  }
+ ]
+}
