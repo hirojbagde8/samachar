@@ -1,372 +1,472 @@
 {
- "date": "2026-12-11",
- "edition": 9,
- "updated": "2026-12-11T05:50:00+05:30",
+ "date": "2026-12-12",
+ "edition": 10,
+ "updated": "2026-12-12T05:55:00+05:30",
  "stories": [
   {
-   "id": "world-israel-eisenkot-sworn-in",
+   "id": "world-ukraine-holiday-truce",
    "cat": "world",
-   "title": "The Fifteenth Premier",
-   "headline": "Knesset approves Gadi Eisenkot's minority government 58-50, ending Benjamin Netanyahu's term in office",
-   "sub": "The former army chief is sworn in as Israel's 15th prime minister, with 12 MKs abstaining or absent",
-   "dek": "A coalition stitched from left, right, religious and outside support",
+   "title": "Two Pauses in Winter",
+   "headline": "Trump says Putin agreed to New Year and Orthodox Christmas ceasefires in Ukraine and a 3,404-prisoner swap",
+   "sub": "A Kremlin aide says Moscow proposed truces along the whole front line; Kyiv has yet to confirm them",
+   "dek": "A holiday calendar drawn across a front line",
    "body": [
-    "Israel's parliament voted 58-50 on Thursday to approve a new government led by Gadi Eisenkot, the former military chief of staff who heads the Yashar party, removing Benjamin Netanyahu from office. Twelve lawmakers abstained or were absent. Eisenkot and his ministers took their oaths soon after the vote, making him the country's 15th prime minister.",
-    "His coalition of Yashar, Yesh Atid, The Democrats, Yisrael Beytenu and United Torah Judaism lacks a Knesset majority on its own and leans on backing from the Arab-led Ra'am faction, while Joint List members abstained. A few lawmakers voted against over concessions on ultra-Orthodox enlistment. Netanyahu, whose latest term began in 2022, vowed to form the next government."
+    "After a phone call with Vladimir Putin on Friday, Donald Trump announced on Truth Social that Russia had agreed to two holiday truces in Ukraine: one from 12:01 a.m. on December 31 through January 2, and a second from January 6 to 8, Orthodox Christmas. Washington also floated a December 24-26 pause, which Trump said both Moscow and Kyiv were weighing.",
+    "Kremlin aide Yury Ushakov said the proposal came from Putin and would apply along the entire front line. Trump added that a prisoner exchange agreed in principle at talks in Abu Dhabi in November had been finalised, returning 1,702 people to each side. Volodymyr Zelensky spoke with Trump later on Friday, but Kyiv had issued no public statement on the truces."
    ],
    "points": [
-    "Vote: 58 for, 50 against; 12 abstained or were absent",
-    "Coalition relies on outside support from the eight-member Ra'am",
-    "Six defectors from Naftali Bennett's party joined Yashar"
+    "Truce windows: Dec 31 to Jan 2, and Jan 6 to 8",
+    "Prisoner exchange: 3,404 in all, 1,702 from each side",
+    "A further Dec 24-26 pause is under consideration"
    ],
-   "source": "The Times of Israel",
-   "url": "https://www.timesofisrael.com/liveblog_entry/gadi-eisenkot-voted-in-as-israels-15th-prime-minister-ousting-benjamin-netanyahu/"
+   "source": "Kyiv Post",
+   "url": "https://www.kyivpost.com/post/92751"
   },
   {
-   "id": "world-putin-year-end-presser",
+   "id": "world-zaporizhzhia-bus-strikes",
    "cat": "world",
-   "title": "Year-End Ledger",
-   "headline": "Putin claims faster gains in Ukraine at his year-end news conference; analysts and Kyiv dispute the figures",
-   "sub": "He calls the full capture of Donetsk by spring Moscow's main goal; Ukraine says advances were repelled",
-   "dek": "Claims from Moscow, counter-claims from Kyiv, maps in between",
+   "title": "A Deadly Commute",
+   "headline": "Russian strikes on a city bus and a minibus in Zaporizhzhia kill at least 25 people, local authorities say",
+   "sub": "On the same day a car bomb in Kyiv killed four, and Ukraine's security service called it a terrorist act",
+   "dek": "Violence that did not wait for any calendar",
    "body": [
-    "At his annual year-end news conference on Thursday, Vladimir Putin said Russia held the strategic initiative in Ukraine and that its offensive was gathering pace. He claimed about 8,100 sq km of gains this year and said completing the capture of the Donetsk region by spring was Moscow's main objective, with decisions on next steps to follow.",
-    "The Institute for the Study of War puts proven Russian gains at just under 600 sq km. Ukraine's commander-in-chief, Mykhailo Drapatyi, said his forces had largely repelled Russian advances in recent months. Putin also pledged to strengthen Russia's military presence in Kaliningrad, while saying Moscow had never planned an attack on Europe."
+    "Russian strikes hit a municipal bus and a public minibus in the southern Ukrainian city of Zaporizhzhia on Friday, killing at least 25 people, according to local authorities. President Volodymyr Zelensky said the attack deliberately targeted an ordinary city bus and said Russia must be held accountable. The strikes came hours before Donald Trump announced the planned holiday truces.",
+    "In Kyiv, a car bomb on Velyka Zhytomyrska Street killed four people and injured one, Mayor Vitali Klitschko said. Sources told RFE/RL a brigadier general commanding the 11th Army Corps was among the dead, though officials had not formally named the victims. The SBU security service opened a criminal case, calling the blast a terrorist act linked to Russia."
    ],
    "points": [
-    "Putin claims about 8,100 sq km; ISW verifies under 600 sq km",
-    "He says Ukraine now holds only about 8% of Donetsk region",
-    "US envoys Kushner and Witkoff are shuttling between Moscow and Kyiv"
+    "At least 25 killed in the Zaporizhzhia bus strikes",
+    "Kyiv car bomb killed four and injured one",
+    "SBU is treating the Kyiv blast as a terrorist act"
+   ],
+   "source": "RFE/RL",
+   "url": "https://www.rferl.org/a/ukrainian-general-killed-kyiv-car-explosion-trump-putin-holiday-ceasefire/33918073.html"
+  },
+  {
+   "id": "world-france-lecornu-survives",
+   "cat": "world",
+   "title": "Lecornu Holds On",
+   "headline": "French PM Lecornu survives two no-confidence motions as the far-right National Rally declines to topple him",
+   "sub": "He at once invoked Article 49.3 again to push the social security budget's revenue section through",
+   "dek": "Budget season in Paris, one constitutional clause at a time",
+   "body": [
+    "Prime Minister Sebastien Lecornu's minority government survived two no-confidence motions in the National Assembly on Friday, tabled separately by La France Insoumise and the Socialists after he used Article 49.3 earlier in the week to pass parts of the 2027 budget without a vote. Both motions fell short of an absolute majority because Marine Le Pen's National Rally did not back them.",
+    "Lecornu immediately triggered 49.3 again for the revenue section of the social security budget, and the Socialists plan a further motion. The National Rally calls a lower cap on pensioners' tax allowance a red line. The government aims to have both budgets adopted by December 19 so they can take effect on January 1."
+   ],
+   "points": [
+    "Social security deficit target: from 21.8 billion euros in 2026 to 14 billion in 2027",
+    "The Senate approved the revised budget on December 9",
+    "Government wants both budgets passed by December 19"
+   ],
+   "source": "The Connexion",
+   "url": "https://www.connexionfrance.com/politics/french-government-survives-two-no-confidence-votes-as-budget-advances/834947"
+  },
+  {
+   "id": "world-us-senate-stopgap",
+   "cat": "world",
+   "title": "Midnight Money",
+   "headline": "US Senate advances a House-passed stopgap 85-14 to fund the government to March 19 as a deadline nears",
+   "sub": "The House approved the clean short-term bill 344-74 on Wednesday; broader spending packages were set aside",
+   "dek": "A short-term fix, with the big bills left for later",
+   "body": [
+    "The US Senate voted 85-14 on Friday to advance a House-passed stopgap that would keep the federal government funded until March 19, comfortably clearing the 60-vote threshold ahead of a midnight deadline. The House had approved the measure 344-74 on Wednesday. Without agreement on timing, a final vote could slip to Saturday evening, causing only a very brief lapse in funding.",
+    "The measure is a clean short-term extension. Majority Leader John Thune had dropped a broader package that would also have carried the annual defence policy bill, the farm bill and supplemental military funding, and said those priorities would now be handled separately, if at all. The test vote was seen as a clear sign the bill will reach President Trump."
+   ],
+   "points": [
+    "Senate test vote: 85-14, with 60 votes needed",
+    "House vote on Wednesday: 344-74",
+    "Funding would run until March 19"
+   ],
+   "source": "ABC News",
+   "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+  },
+  {
+   "id": "world-iran-hormuz-mines",
+   "cat": "world",
+   "title": "Mines in the Strait",
+   "headline": "Iran's Revolutionary Guards say two 'rogue' tankers exploded after hitting naval mines in the Strait of Hormuz",
+   "sub": "Tehran declares Saturday a public holiday to save fuel as several provinces shut schools to conserve energy",
+   "dek": "The world's busiest oil lane remains a hazard",
+   "body": [
+    "The naval arm of Iran's Revolutionary Guards said on Friday that two oil tankers it described as rogue vessels exploded and caught fire after striking naval mines in the Strait of Hormuz. One was north of Qeshm Island and the other in the eastern part of the strait. No figures on casualties or damage were given in the reports carried by Al Jazeera.",
+    "At home, Iran declared Saturday a public holiday to manage fuel consumption and curb the spread of flu. At least five provinces had already closed schools and universities until December 21 to save energy. Al Jazeera's live coverage gave no further detail on the ships involved or their crews."
+   ],
+   "points": [
+    "Two tankers hit mines, according to the IRGC navy",
+    "Saturday declared a public holiday across Iran",
+    "Schools shut in at least five provinces until December 21"
    ],
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways"
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"
   },
   {
-   "id": "world-von-der-leyen-no-third-term",
-   "cat": "world",
-   "title": "Time to Move On",
-   "headline": "Ursula von der Leyen says she will not seek a third term as European Commission president",
-   "sub": "The 68-year-old, whose mandate runs to 2029, says she wants more time with her family",
-   "dek": "Brussels begins to picture the decade after her",
-   "body": [
-    "European Commission President Ursula von der Leyen said on Thursday that she will not run for a third term, telling a Politico event in Brussels that 2029 would be the moment to move on to something else. Her current mandate expires that year, by which point she will have led the EU's executive arm for a full decade.",
-    "Von der Leyen, 68, was first nominated in 2019 and won a second five-year term in 2024. She cited a wish to spend more time with her family, describing herself as a mother of seven and grandmother of six. The Commission is the top executive body of the 27-nation European Union."
-   ],
-   "points": [
-    "Announced at a Politico event in Brussels",
-    "Current term ends in 2029, after ten years in office",
-    "First nominated in 2019; re-appointed in 2024"
-   ],
-   "source": "Free Malaysia Today (AFP)",
-   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/11/eu-chief-von-der-leyen-rules-out-seeking-third-term-in-office"
-  },
-  {
-   "id": "india-modi-canada-visit-begins",
+   "id": "india-modi-toronto-arrival",
    "cat": "india",
-   "title": "Northbound Reset",
-   "headline": "Modi reaches Canada today on a four-nation tour as envoy says trade pact talks could close during the visit",
-   "sub": "A Toronto address on December 11, then talks with Prime Minister Mark Carney in Ottawa on December 12",
-   "dek": "A relationship once frozen now has a trade deal in sight",
+   "title": "Rally at the Dome",
+   "headline": "Modi lands in Toronto on his first Canada visit in over a decade as both sides aim to close trade talks",
+   "sub": "India's envoy says the end of negotiations could be announced this week, with a formal signing next year",
+   "dek": "Trade hopes and protest placards share one pavement",
    "body": [
-    "Prime Minister Narendra Modi is due in Toronto on December 11 for an address at the Rogers Centre, followed by official engagements and a meeting with Prime Minister Mark Carney in Ottawa on December 12. Canada is the second stop on a tour running to December 17 that also covers the Czech Republic, the United States and Belgium, plus a G20 summit in Miami.",
-    "India's High Commissioner Dinesh Kumar Patnaik said negotiations on an economic partnership agreement could be concluded during the visit, with signing to follow legal scrubbing. Ties soured after Canada alleged in 2023 a possible Indian link to the killing of Hardeep Singh Nijjar, which New Delhi rejected; relations were reset after Carney took office in 2025."
+    "Prime Minister Narendra Modi arrived in Toronto on Friday for a two-day visit covering Toronto and Ottawa, his first official trip to Canada in more than a decade. Indian High Commissioner Dinesh Patnaik said both governments intend to announce the conclusion of trade negotiations this week, with a formal signing next year, while Canadian officials said talks were in their last phases.",
+    "Modi was due to address a diaspora rally at the Rogers Centre, which Prime Minister Mark Carney said he would not attend, calling it more of a personal event for Modi. Hundreds of supporters and protesters gathered outside the stadium. The visit follows a reset in ties after a 2023 rupture over the killing of a Sikh separatist, which India denies any link to."
    ],
    "points": [
-    "First bilateral visit by an Indian PM to Canada since April 2015",
-    "Both sides target US$50 billion in two-way trade by 2030, per Reuters",
-    "Energy, critical minerals, farm goods and defence are on the agenda"
+    "Two-day visit covering Toronto and Ottawa",
+    "India is Canada's 11th-biggest export market",
+    "Itinerary includes a hackathon at AI firm Cohere"
    ],
-   "source": "The Statesman",
-   "url": "https://www.thestatesman.com/india/pm-modis-canada-visit-2026-india-canada-cepa-deal-trade-and-security-talks-1503672797.html"
+   "source": "ThePrint (Reuters)",
+   "url": "https://theprint.in/world/modi-to-seek-trade-deal-in-canada-as-protesters-gather-ahead-of-toronto-rally/3124435/"
   },
   {
-   "id": "india-amendment-14-states",
+   "id": "india-apk-fraud-crackdown",
    "cat": "india",
-   "title": "Fourteen of 28",
-   "headline": "Women's quota and delimitation amendment clears the 14-state ratification mark, heads for President's assent",
-   "sub": "Odisha, Gujarat, Chhattisgarh, Uttarakhand and West Bengal ratified on Thursday; Kerala rejected it",
-   "dek": "Half the states say yes, and the Constitution moves a step",
+   "title": "Apps That Steal",
+   "headline": "Crackdown on fake government-scheme apps leads to 49 arrests in raids across eight states",
+   "sub": "Raids at 38 sites targeted a network that used malicious APK files to take over victims' bank accounts",
+   "dek": "One tap on the wrong link can empty an account",
    "body": [
-    "Five state assemblies ratified the Constitution (132nd Amendment) Bill on Thursday, taking the tally to 14 of India's 28 states, the one-half threshold required under Article 368 for such amendments. The bill, linked to delimitation, provides for 33% reservation for women in the Lok Sabha and state assemblies, and now goes to President Droupadi Murmu for assent.",
-    "Kerala's Assembly is so far the only one to reject it, with both the ruling UDF and the opposition LDF backing the rejection. In Gujarat, AAP opposed the motion and Congress MLAs walked out; in Odisha, Congress walked out and the BJD protested near the Assembly gate before the motion passed by voice vote."
+    "The Indian Cyber Crime Coordination Centre and state police units raided 38 locations in eight states from December 1 to 3 and arrested 49 people, the Home Ministry announced on Thursday. Jharkhand accounted for 17 arrests, Rajasthan 11, Bihar 10 and Uttar Pradesh five. Investigators seized 98 mobile phones, ten laptops and computers, and a batch of SIM cards.",
+    "The network allegedly disguised malicious APK files as government service apps and messaging tools, tricking victims into granting permissions that let it intercept one-time passwords and seize bank accounts. The national cyber crime portal has logged 26,268 APK-related complaints this year, with losses of about Rs 133 crore. Suspicious apps can be reported on helpline 1930."
    ],
    "points": [
-    "Ratified Thursday: Odisha, Gujarat, Chhattisgarh, Uttarakhand, West Bengal",
-    "Sources expect up to 21 states to ratify by December 12",
-    "Kerala is the only state so far to reject the bill"
+    "38 locations raided across 8 states",
+    "26,268 APK complaints in 2026; losses about Rs 133 crore",
+    "Report fraud at cybercrime.gov.in or call 1930"
    ],
-   "source": "The Tribune",
-   "url": "https://www.tribuneindia.com/news/india/delimitation-bill-clears-14-state-ratification-test/"
+   "source": "ThePrint",
+   "url": "https://theprint.in/india/android-apk-files-disguised-as-mobile-apps-38-locations-raided-49-arrested-in-multi-state-crackdown/3123464/"
   },
   {
-   "id": "india-drug-networks-busted",
+   "id": "india-students-uk-licence",
    "cat": "india",
-   "title": "Monsoon Thunder",
-   "headline": "Five international drug networks dismantled in a joint India-US operation with 16 arrests, says Amit Shah",
-   "sub": "More than 41 lakh tablets and Rs 1.84 crore in cash seized across five states",
-   "dek": "Online pharmacies and call centres, traced across two continents",
+   "title": "Licence Revoked",
+   "headline": "About 500 Indian students in limbo after a UK university loses its licence to sponsor overseas students",
+   "sub": "Unions ask Britain's Home Office to line up two or three universities willing to take transfers",
+   "dek": "Visas, fees and futures suddenly on hold",
    "body": [
-    "Union Home Minister Amit Shah said anti-narcotics agencies had dismantled five international drug trafficking networks operating across Delhi, Karnataka, Chhattisgarh, Maharashtra and Uttarakhand, with 16 people arrested. Shah shared the details in a post on X. The campaign, called Operation Monsoon Thunder, was run jointly with the US Drug Enforcement Administration.",
-    "The networks allegedly used online pharmacies, call centres and overseas warehouses to supply narcotics to the United States. Seizures included more than 41 lakh tablets, Rs 1.84 crore in cash and a substantial amount of cryptocurrency. Shah said the action deepened Indian-US cooperation and restated the government's aim of a drug-free India by the end of 2029."
+    "Britain's Home Office revoked Buckinghamshire New University's licence to sponsor international students on December 3, after suspending it on September 30 over concerns about course completion. Students say the university's completion rate was 73 percent, against a required 85 percent. Roughly 1,500 international students are affected, about 500 of them from India.",
+    "Unions representing Indian, Pakistani and Nepali students have written to the Home Office asking it to identify two or three universities that would accept the affected students, instead of leaving each one to search alone. A union leader said a Home Office task force was examining the matter, but students were still waiting for clarity on transfers and visas."
    ],
    "points": [
-    "16 arrests across five states",
-    "Over 41 lakh tablets and Rs 1.84 crore in cash seized",
-    "Joint operation with the US Drug Enforcement Administration"
+    "Licence suspended on Sept 30 and revoked on Dec 3",
+    "About 1,500 international students affected",
+    "Reported completion rate 73% against 85% required"
    ],
-   "source": "The Pioneer",
-   "url": "https://dailypioneer.com/india/amit-shah-announces-crackdown-on-five-international-drug-networks-16-arrested"
+   "source": "ThePrint",
+   "url": "https://theprint.in/india/education/500-indians-adrift-as-uks-buckinghamshire-new-university-loses-licence-student-unions-seek-transfers/3123293/"
   },
   {
-   "id": "india-sagarmala-2-approved",
+   "id": "india-gujarat-ats-module",
    "cat": "india",
-   "title": "Ports for a Decade",
-   "headline": "Cabinet clears Rs 8,872.85-crore Sagarmala 2.0 scheme to add 160 million tonnes of yearly port capacity",
-   "sub": "The ten-year plan to 2036 includes 18 island projects, fishing harbours and five port-linked clusters",
-   "dek": "A long bet on India's coastline",
+   "title": "Module Unravelled",
+   "headline": "Gujarat ATS arrests three young men over an online radicalisation module allegedly linked to Jaish-e-Mohammed",
+   "sub": "Police say the accused ran Instagram groups and moved recruits to encrypted apps; UAPA has been invoked",
+   "dek": "Recruitment that began on a social media feed, police say",
    "body": [
-    "The Union Cabinet chaired by Prime Minister Narendra Modi on Wednesday approved Sagarmala 2.0, a Rs 8,872.85-crore scheme running for ten years to 2036. It aims to add 160 million tonnes per annum of port capacity through port modernisation, road and rail links within major port limits, and coastal shipping facilities including five RoRo and RoPax terminals.",
-    "The plan includes 18 projects in the Andaman and Nicobar and Lakshadweep islands that can be fully funded, five port-linked industrial clusters, and fishing harbours expected to benefit 35,000 to 50,000 fisherfolk. Standard support covers up to half of a project's cost, with projects chosen in challenge mode and funding tied to reforms agreed with states."
+    "Gujarat's Anti-Terrorist Squad has arrested three men aged 19 to 21, originally from Bihar and Uttar Pradesh, over an interstate online radicalisation module allegedly tied to the banned Jaish-e-Mohammed. They have been booked under the Unlawful Activities (Prevention) Act, and a court granted police ten days' custody. Haryana's Special Task Force and the Uttar Pradesh ATS assisted.",
+    "Police allege two of the accused ran an Instagram group to recruit young people, while a third handle circulated about 33 videos of speeches by the group's chief. Investigators say recruits were then moved to encrypted messaging apps. Gujarat ATS says it has registered four UAPA cases and apprehended 18 terror suspects so far in 2026."
    ],
    "points": [
-    "Outlay of Rs 8,872.85 crore over ten years",
-    "Target: 160 MTPA of additional port capacity",
-    "A maritime research institute is planned at Lothal"
+    "Three arrested, aged 19 to 21",
+    "Court granted ten days' police custody",
+    "Gujarat ATS: 4 UAPA cases and 18 suspects held in 2026"
    ],
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/industry/news/cabinet-approves-sagarmala-2-0-with-8-872-crore-outlay-for-10-years-126120901069_1.html"
+   "source": "ThePrint",
+   "url": "https://theprint.in/india/uapa-invoked-3-held-gujarat-ats-busts-jem-module-step-by-step-terror-guides-found-on-devices/3123277/"
   },
   {
-   "id": "business-wall-street-slide",
+   "id": "business-sensex-crude-rally",
    "cat": "business",
-   "title": "Red Thursday",
-   "headline": "Wall Street's main indexes fall about 3% as hot inflation data and AI spending doubts weigh on stocks",
-   "sub": "Dow drops 3.13%, S&P 500 2.91% and Nasdaq 3.03%, a day after the Fed's quarter-point rate rise",
-   "dek": "Inflation, rates and AI jitters land on the same day",
+   "title": "Crude Relief Rally",
+   "headline": "Sensex rises 0.9% to 84,605 and Nifty reclaims 25,900 as a slide in crude lifts auto and bank shares",
+   "sub": "Brent fell 4.5% to about $86 a barrel, its lowest in over three months, easing India's import bill",
+   "dek": "Cheaper oil is good news for an importing nation",
    "body": [
-    "US stocks slid sharply on Thursday. The S&P 500 lost 2.91% to about 7,047, the Dow Jones Industrial Average fell 3.13% to about 49,149 and the Nasdaq Composite dropped 3.03% to about 23,334. Annual consumer inflation for November came in at 3.7%, strengthening expectations of more rate increases in 2027 after the Fed's hike on December 9.",
-    "Bank shares including Goldman Sachs neared bear-market territory. Confidence in AI spending was dented after Nscale paused a West Virginia data centre site being built for Anthropic while it sought funding, weighing on Nvidia and Caterpillar. Bitcoin fell below $50,000, pulling down crypto-linked shares such as Coinbase."
+    "Indian shares staged a strong recovery on Friday, with the Sensex rising 0.9% to close at 84,605.19 and the Nifty 50 gaining 0.79% to 25,921.80. Axis Bank, Tata Motors Passenger Vehicles, InterGlobe Aviation, Bajaj Auto and Mahindra & Mahindra led the Nifty gainers, while the auto, private bank and realty indices each added about 1%.",
+    "The main lift came from oil: Brent fell 4.5% to around $86 a barrel on signs of de-escalation in the Middle East, which eases India's energy import bill and imported inflation. IT, media and metal stocks lagged, with Infosys and HCL Technologies among the losers, and the Nifty Smallcap index slipped 0.4%."
    ],
    "points": [
-    "S&P 500 -2.91%, Dow -3.13%, Nasdaq -3.03%",
-    "November consumer inflation at 3.7% a year",
-    "Bitcoin slipped below $50,000"
+    "Sensex 84,605.19 (+0.9%); Nifty 25,921.80 (+0.79%)",
+    "Brent down 4.5% to about $86 a barrel",
+    "IT, media and metal were the only sectors to end lower"
+   ],
+   "source": "HDFC Sky",
+   "url": "https://hdfcsky.com/news/market-close-report-today-december-11-2026-sensex-nifty-stage-strong-recovery-amid-ai-rotation-oil-slide"
+  },
+  {
+   "id": "business-uk-gdp-flat",
+   "cat": "business",
+   "title": "Britain Flatlines",
+   "headline": "UK economy records zero growth in October as a dip in services cancels out gains in production and building",
+   "sub": "Economists had expected 0.1%; output still grew 0.6% over the three months to October",
+   "dek": "A pause in the numbers rather than a reversal",
+   "body": [
+    "Britain's economy did not grow at all in October, the Office for National Statistics said, missing the 0.1% expansion most economists had expected. Services output slipped 0.1%, cancelling out a 0.3% rise in production and a 0.7% gain in construction. Consumer-facing services fell 0.7%, and motor vehicle sales dropped 4.6% after a September boost from new number plates.",
+    "Over the three months to October, GDP still rose 0.6%, slightly slower than the 0.7% pace in the three months to September. The ONS pointed to AI-related services, which grew 2.2% over the period. Chancellor John Healey said the figures confirmed the pressure that global uncertainty is putting on families and businesses."
+   ],
+   "points": [
+    "October GDP: 0.0%, against a forecast of +0.1%",
+    "Services -0.1%, production +0.3%, construction +0.7%",
+    "Growth over three months to October: 0.6%"
+   ],
+   "source": "ITV News",
+   "url": "https://www.itv.com/news/2026-12-11/uk-economy-flatlines-in-october-with-no-growth-recorded"
+  },
+  {
+   "id": "business-wall-street-chips",
+   "cat": "business",
+   "title": "Chips Bounce Back",
+   "headline": "Nasdaq rises 1.1% as Broadcom jumps nearly 9%, while the Dow slips with energy shares as oil sinks",
+   "sub": "Wall Street ends a bruising week mixed, a day after its main indexes fell about 3%",
+   "dek": "One chipmaker's forecast steadied a nervous market",
+   "body": [
+    "US stocks finished mixed on Friday. The Nasdaq Composite rose 1.09% to 23,588 as semiconductor shares rebounded from early losses, and the S&P 500 added 0.27% to 7,066, while the Dow Jones Industrial Average slipped 0.31% to 48,994. Broadcom surged 8.72% on an upbeat outlook for AI chip sales that revived confidence in the sector.",
+    "A sharp fall in crude on hopes of easing Middle East tensions hit energy stocks, with Chevron down 5.53%, but helped airlines, as United Airlines jumped 10.81%. Dell fell 8.85% on reports of supply-chain changes. The 10-year Treasury yield edged up to 4.93%, and gold was nearly flat."
+   ],
+   "points": [
+    "Nasdaq +1.09%, S&P 500 +0.27%, Dow -0.31%",
+    "Broadcom +8.72% on its AI chip outlook",
+    "10-year Treasury yield at 4.93%"
    ],
    "source": "The Motley Fool",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
   },
   {
-   "id": "business-sensex-nifty-fall",
-   "cat": "business",
-   "title": "Streak Snapped",
-   "headline": "Sensex sheds 673 points and Nifty ends a four-day winning run as IT and metal shares slide after Fed hike",
-   "sub": "Nifty closes at 25,719.45 and Sensex at 83,839.78; none of the 12 sector indices ends higher",
-   "dek": "A rate move in Washington echoes on Dalal Street",
-   "body": [
-    "Indian shares fell on Thursday. The Nifty 50 lost 243.90 points, or 0.94%, to close at 25,719.45, ending a four-session winning streak, while the Sensex dropped 672.67 points, or 0.80%, to 83,839.78. Midcap and smallcap indices each slipped 0.88%, and all 12 tracked sector indices finished in the red.",
-    "Media and IT shares fell the most, with the IT index down 1.85% as traders booked profits after a strong rally. JSW Steel, HCL Technologies and Infosys were among the biggest losers. The mood followed the US Federal Reserve's quarter-point rate rise and projections of further increases, while the rupee weakened to about 92.77 per dollar."
-   ],
-   "points": [
-    "Nifty 50: 25,719.45 (-0.94%)",
-    "Sensex: 83,839.78 (-0.80%)",
-    "Nifty Media -2.09%; Nifty IT -1.85%"
-   ],
-   "source": "DSIJ",
-   "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-falls-over-60-points-nifty-50-snap-4-day-streak-as-us-fed-rate-outlook-hits-market-sentiment-60921"
-  },
-  {
-   "id": "business-india-uk-whisky",
-   "cat": "business",
-   "title": "Scotch on the Table",
-   "headline": "India agrees to release impounded Scotch whisky shipments as finance ministers hold annual UK dialogue",
-   "sub": "Customs has freed 50,000 litres held over whether bulk Scotch is a spirit or a concentrate",
-   "dek": "A trade deal's fine print, tested at the customs shed",
-   "body": [
-    "Finance Minister Nirmala Sitharaman and Britain's Chancellor of the Exchequer John Healey met in New Delhi for the annual India-UK Economic and Financial Dialogue. India agreed to release impounded shipments of Scotch whisky and return guarantees posted by importers, and customs has released 50,000 litres so far, with Healey saying the first two containers were freed.",
-    "The dispute turns on classification: importers say bulk Scotch is a spirit, while Indian customs have treated it as an alcoholic concentrate carrying a higher 150% tariff. The UK-India trade agreement, in force since July 15, aims to halve tariffs on Scotch. The talks also covered critical minerals, financial services, digital finance and AI."
-   ],
-   "points": [
-    "50,000 litres of bulk Scotch released so far",
-    "India is the world's largest whisky market",
-    "UK expects over GBP 550 million in new trade and investment from the deal"
-   ],
-   "source": "Associated Press (via News4JAX)",
-   "url": "https://www.news4jax.com/business/2026/12/10/india-and-uk-discuss-closer-trade-ties-and-iron-out-differences-over-whisky/"
-  },
-  {
-   "id": "tech-time-person-of-year",
+   "id": "tech-synthid-content-credentials",
    "cat": "tech",
-   "title": "Person of the Year",
-   "headline": "Time names Anthropic chief executive Dario Amodei its 2026 Person of the Year",
-   "sub": "The magazine says the year's biggest stories kept leading back to AI's growing capabilities and to him",
-   "dek": "A magazine cover becomes a marker for an AI-heavy year",
+   "title": "Proof of Origin",
+   "headline": "Google's SynthID Detector now reads C2PA Content Credentials alongside its own AI watermarks",
+   "sub": "Google Cloud also makes its Verify AI API generally available for checking images",
+   "dek": "Telling the made from the captured gets a little easier",
    "body": [
-    "Time magazine on Thursday named Dario Amodei, chief executive of the AI company Anthropic, as its 2026 Person of the Year. Editor-in-chief Sam Jacobs wrote that the year's major stories repeatedly traced back to artificial intelligence and to Amodei himself, and the magazine justified the choice by calling AI the most impactful technology in the world.",
-    "Last year the title went to the Architects of AI, a group of US technology leaders. The pick comes amid growing pressure to regulate AI. Amodei has said he would favour slowing the AI race if restrictions applied across the whole industry, and he expects serious congressional efforts in January, when Democrats take control of both chambers."
+    "Google said on Thursday that its SynthID Detector tool now checks uploaded images, video and audio for C2PA Content Credentials, an industry standard for recording how media was made, in addition to looking for SynthID watermarks. Those invisible watermarks are applied by Google and partners including OpenAI, Nvidia, Kakao and Apple, with video company HeyGen newly joining.",
+    "On the same day, Google Cloud made its Verify AI API generally available for images. The service combines Content Credentials checks with broader detection of AI-generated pictures in a single interface, giving developers one tool for both kinds of check. Google did not say whether the API will extend to video or audio."
    ],
    "points": [
-    "Announced by Time on December 10",
-    "The 2025 honour went to the Architects of AI",
-    "Earlier picks include Donald Trump, Taylor Swift and Volodymyr Zelensky"
+    "Detector now reads C2PA Content Credentials",
+    "Works on uploaded images, video and audio",
+    "Verify AI API generally available for images"
    ],
-   "source": "BNN Bloomberg (AFP)",
-   "url": "https://www.bnnbloomberg.ca/business/2026/12/10/time-magazine-names-its-person-of-the-year-for-2026/"
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
   },
   {
-   "id": "tech-australia-cyber-breaches",
+   "id": "tech-xiaomi-ai-glasses-pro",
    "cat": "tech",
-   "title": "Breach After Breach",
-   "headline": "Australia Post says hackers reached data on 5 million customers as Woolworths keeps its online shop shut",
-   "sub": "The government says it will examine the Australia Post incident as breaches hit at least six organisations",
-   "dek": "Holiday shopping season meets a wave of intrusions",
+   "title": "Eyes That Pay",
+   "headline": "Xiaomi launches AI Glasses Pro in China with 4K video, eye tracking and iris-based payments",
+   "sub": "Priced at 2,799 yuan, the glasses promise up to 16 hours of battery; no global launch has been announced",
+   "dek": "Smart eyewear keeps inching toward the everyday",
    "body": [
-    "Australia Post said hackers had accessed details of about 5 million customers and roughly 335,000 current and former staff, including names, addresses, phone numbers, dates of birth and some salary information. It said banking details and identity documents were not included, and that the incident had been contained with no effect on its services.",
-    "Woolworths, hit by a second major breach within days, suspended online shopping and its Everyday Rewards services, which have about 14 million registered users, while keeping stores open and refunding online orders. Attorney-General Michelle Rowland said the government would investigate the Australia Post case. No one has been publicly named as responsible for either attack."
+    "Xiaomi has launched its AI Glasses Pro in China at 2,799 yuan, about $420. The glasses record 4K video and 120fps slow motion, and use an infrared light and a high-speed camera built into the nose pad for eye tracking. That tracking supports iris-based payments, menu translation and voice control of other Xiaomi devices.",
+    "Xiaomi rates the battery at up to 16 hours on a single charge, though real-world use will vary with camera and feature load. Launch offers include a trade-in subsidy of up to 100 yuan and a free Xiaomi Tag for a limited period. The company has not announced international availability for the Pro model."
    ],
    "points": [
-    "About 5 million customers and 335,000 workers affected at Australia Post",
-    "Woolworths is working with NSW Police and the national cyber centre",
-    "Australia logged a cybercrime report about every six minutes in 2025-26"
+    "Price: 2,799 yuan (about $420)",
+    "Up to 16 hours of battery life",
+    "China-only for now"
    ],
-   "source": "The Nightly",
-   "url": "https://thenightly.com.au/australia/australia-post-hack-hits-customers-exposing-millions-data-as-woolworths-remains-offline-c-23272508"
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/12/10/xiaomi-ai-glasses-pro-launches-with-4k-recording-and-eye-tracking/"
   },
   {
-   "id": "science-cancer-sugar-trap",
+   "id": "science-vanishing-planet",
    "cat": "science",
-   "title": "The Sugar Trap",
-   "headline": "Experimental compound kills cancer cells by forcing them to burn more sugar while blocking their use of fat",
-   "sub": "A UT Austin-led study in Nature Chemical Biology reports effects in six cancer types and in mice",
-   "dek": "Turning a tumour's appetite into its weakness",
+   "title": "Now You See It",
+   "headline": "Astronomers find a giant planet whose transits have vanished because a hidden neighbour is tilting its orbit",
+   "sub": "TOI-2535 b, about 1,000 light-years away, may stay out of view from Earth for 30 to 50 years",
+   "dek": "Sometimes a missing planet is simply facing the other way",
    "body": [
-    "Scientists led by the University of Texas at Austin have designed an experimental drug that pushes cancer cells to break down more sugar while cutting off their ability to burn fat for energy, a double metabolic squeeze that many tumour cells cannot survive. The work, published in Nature Chemical Biology, uses a targeting molecule called XJ-4-85 that switches on the enzyme PFKL.",
-    "Once bound, the molecule releases a second compound that interferes with CPT2, an enzyme involved in breaking down fat. It worked against human cells from six cancers, including melanoma, leukaemia, breast and lung cancer, and in mice with aggressive melanoma it killed most cancer cells while sparing healthy ones far more. Much more lab work is needed before human testing."
+    "A UCLA-led team reports that TOI-2535 b, a hot Jupiter roughly the size of Jupiter about 1,000 light-years away, had stopped passing in front of its star from Earth's point of view by 2026. The planet orbits every 8.25 days, and NASA's TESS satellite tracked it from April 2019 to March 2026, with follow-up from the WIYN telescope at Kitt Peak.",
+    "The researchers conclude that the gravity of an unseen companion planet is gradually tilting the orbit, so it no longer lines up with our line of sight. Before the transits disappeared, their timing had drifted by as much as six hours. The findings appear in The Astrophysical Journal Letters."
    ],
    "points": [
-    "Targets two enzymes: PFKL for sugar and CPT2 for fat",
-    "Tested on cells from six cancer types",
-    "Team proposes a new drug class, electrophile-drug conjugates"
+    "Orbital period: 8.25 days",
+    "Transit timing shifted by up to six hours",
+    "Expected to stay hidden for 30 to 50 years"
    ],
    "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm"
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
   },
   {
-   "id": "health-ebola-drc-security-council",
+   "id": "science-europa-clipper-earth",
+   "cat": "science",
+   "title": "Postcard From Home",
+   "headline": "NASA's Europa Clipper turns its instruments on Earth during a gravity-assist flyby on its way to Jupiter",
+   "sub": "Its thermal imager mapped heat patterns over South America and Africa in a test ahead of reaching Europa",
+   "dek": "A practice run for reading the warmth of an icy moon",
+   "body": [
+    "NASA's Europa Clipper swung past Earth on December 3 for a gravity assist that sped it toward Jupiter, and used the encounter to test its instruments. Its E-THEMIS thermal imager scanned the planet at eight-hour intervals, producing an infrared image at about 25 kilometres per pixel that shows temperature patterns over South America, Patagonia and Africa's west coast.",
+    "A star tracker normally used for navigation photographed Earth as a crescent as the spacecraft receded, and about 36 hours after the flyby the Hale Telescope at Palomar Observatory imaged the probe itself. At Europa, the thermal camera will search for unusually warm ice that could point to water near the surface."
+   ],
+   "points": [
+    "Earth flyby took place on December 3",
+    "Infrared image at about 25 km per pixel",
+    "E-THEMIS will hunt for warm ice on Europa"
+   ],
+   "source": "ScienceDaily (NASA JPL)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm"
+  },
+  {
+   "id": "health-ebola-13000-cases",
    "cat": "health",
-   "title": "Medicine Needs Peace",
-   "headline": "WHO chief tells UN Security Council that insecurity is the biggest obstacle to ending Congo's Ebola outbreak",
-   "sub": "More than 12,700 confirmed cases and 6,300 deaths; Tedros asks for truces of at least six months",
-   "dek": "In eastern Congo, the virus lingers where the fighting does",
+   "title": "Thirteen Thousand",
+   "headline": "Congo's Ebola outbreak passes 13,000 confirmed cases, the worst in the country's history",
+   "sub": "Nearly half of those infected have died, and there is no approved vaccine for the Bundibugyo strain",
+   "dek": "Conflict keeps tracing teams a step behind",
    "body": [
-    "WHO Director-General Tedros Adhanom Ghebreyesus told a UN Security Council briefing on December 9 that the Ebola outbreak in the Democratic Republic of the Congo had caused more than 12,700 confirmed cases and over 6,300 deaths, with about 3,600 recoveries. Transmission has stopped in the four affected provinces without violence but continues in the four where conflict persists.",
-    "WHO has verified 119 attacks on health care since the outbreak was declared in May. Tedros asked the Council to work toward truces of at least six months in all provinces so health workers can operate safely, saying the 90-day pause in a 2020 resolution was too short. Imported cases in France, Kenya, Nigeria and Uganda were contained."
+    "The Ebola outbreak in the Democratic Republic of Congo, which began in May, has reached 13,037 confirmed cases, including 6,495 deaths, a fatality rate of 49.8%, according to WHO and Congolese health ministry figures. Eastern Congo is the epicentre, and armed conflict and mass displacement are hampering surveillance, case investigation and contact tracing.",
+    "The outbreak is caused by the Bundibugyo virus, for which there is no approved vaccine or specific treatment; trials of two experimental vaccines began in November. Uganda and Nigeria have been declared free of the disease, while Kenya, with no new cases since October 19, can be declared free on December 23 if none appear."
    ],
    "points": [
-    "Over 12,700 confirmed cases and 6,300 deaths",
-    "Six in ten deaths occurred outside treatment centres",
-    "119 verified attacks on health care since May"
+    "13,037 confirmed cases and 6,495 deaths",
+    "Case fatality rate: 49.8%",
+    "Kenya's 42-day countdown ends on December 23"
    ],
-   "source": "World Health Organization",
-   "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-united-nations-security-council-briefing-on-ebola-in-the-democratic-republic-of-the-congo---9-december-2026"
+   "source": "Euronews",
+   "url": "https://euronews.com/2026/12/11/ebola-outbreak-in-congo-worsens-as-cases-top-13000"
   },
   {
-   "id": "sports-sindarov-world-champion",
+   "id": "health-us-measles-deaths",
+   "cat": "health",
+   "title": "Measles Toll Rises",
+   "headline": "US measles deaths this year reach 17 as confirmed cases climb to 7,828, latest CDC figures show",
+   "sub": "97% of this year's cases were in people who were unvaccinated or whose status was unknown",
+   "dek": "A preventable disease keeps finding gaps",
+   "body": [
+    "The Centers for Disease Control and Prevention reported 7,828 confirmed measles cases in the United States for 2026 as of December 10, up 885 in a week, along with 17 measles-associated deaths, up from 12. Three deaths were recorded in all of 2025. There have been 847 hospitalisations, with children under five the most likely to be admitted.",
+    "Of this year's cases, 97% were in people who were unvaccinated or whose vaccination status was unknown, and adults now account for 41% of patients. Kindergarten MMR coverage has fallen to 92.4% from 95.2% in 2019-20. The United States lost its measles elimination status this year, 26 years after it was declared."
+   ],
+   "points": [
+    "7,828 confirmed cases and 44 new outbreaks in 2026",
+    "17 deaths, against 3 in all of 2025",
+    "847 hospitalisations, 11% of cases"
+   ],
+   "source": "Contagion Live",
+   "url": "https://contagionlive.com/view/measles-update-december-11-2026"
+  },
+  {
+   "id": "sports-women-test-gqeberha",
    "cat": "sports",
-   "title": "A New King in Geneva",
-   "headline": "Javokhir Sindarov draws Game 13 to beat D Gukesh 7.5-5.5 and become world chess champion",
-   "sub": "The 21-year-old is Uzbekistan's first world champion and the second-youngest undisputed title holder",
-   "dek": "Gukesh's reign ends, and chess crowns another very young king",
+   "title": "Proteas Dig In",
+   "headline": "South Africa reach 159 for 2, trailing by 22, after Harmanpreet's 131 lifts India to 457 in Gqeberha",
+   "sub": "Laura Wolvaardt and Alexandra Candler hit half-centuries to keep the one-off Test alive into day four",
+   "dek": "A big lead, and a fightback that refuses to fold",
    "body": [
-    "Uzbekistan's Javokhir Sindarov became the 19th undisputed world chess champion on Thursday after drawing Game 13 against India's D Gukesh in Geneva, winning the match 7.5-5.5 with a game to spare. The decisive draw ran to 69 moves over 5 hours and 22 minutes, with Gukesh, who needed to win both remaining games, playing Black.",
-    "Sindarov, 21, is the first world champion from Uzbekistan and the second-youngest undisputed champion after Gukesh, who took the title at 18 in 2024. Gukesh congratulated his opponent, and Sindarov thanked him for the match. Magnus Carlsen and Garry Kasparov were among those who publicly congratulated the new champion."
+    "India were bowled out for 457 on the third day of the one-off women's Test at St George's Park, with captain Harmanpreet Kaur making 131 off 209 balls, her maiden Test century, and Richa Ghosh adding 88. That gave India a first-innings lead of 181 after South Africa had been dismissed for 276.",
+    "South Africa replied strongly, reaching 159 for two at stumps, still 22 runs behind with eight wickets in hand. Laura Wolvaardt made 70 before falling to Deepti Sharma, and Alexandra Candler scored 54 before Sneh Rana removed her. Nondumiso Shangase and Sune Luus were unbeaten at the close."
    ],
    "points": [
-    "Final score 7.5-5.5, with one game left unplayed",
-    "Game 13 drawn in 69 moves",
-    "Sindarov won Game 12 on his 21st birthday"
+    "India 457; Harmanpreet 131 off 209 balls",
+    "First-innings lead: 181",
+    "South Africa 159/2, trailing by 22"
    ],
-   "source": "Le360",
-   "url": "https://en.le360.ma/sports/chess-javokhir-sindarov-crowned-19th-undisputed-world-champion_PRQUCML4GNCVXMBMEKU3K525AU/"
+   "source": "Outlook India",
+   "url": "https://www.outlookindia.com/sports/cricket/south-africa-women-vs-india-women-only-test-day-3-live-score-sa-w-vs-ind-w-scorecard-commentary-latest"
   },
   {
-   "id": "sports-harmanpreet-test-century",
+   "id": "sports-perth-test-nicholls",
    "cat": "sports",
-   "title": "Harmanpreet's Hundred",
-   "headline": "Harmanpreet Kaur's maiden Test century puts India 112 runs ahead of South Africa in the Gqeberha Test",
-   "sub": "India reach 388 for 6 at stumps on day two in reply to 276; Smriti Mandhana falls for 95",
-   "dek": "A first hundred in whites, and a lead to build on",
+   "title": "Nicholls in Perth",
+   "headline": "Henry Nicholls hits 125 as New Zealand close day three at 383 for 7, four runs ahead of Australia",
+   "sub": "Glenn Phillips and Tom Blundell add 141 for the seventh wicket; debutant Corey Rocchiccioli takes 4-108",
+   "dek": "Honours even, with two days left out west",
    "body": [
-    "Harmanpreet Kaur struck an unbeaten 122, her first Test hundred, as India took control of the one-off women's Test against South Africa in Gqeberha. India closed day two on 388 for 6, a lead of 112 runs over South Africa's first-innings 276, with four wickets in hand and two days left to play.",
-    "Smriti Mandhana, leading India in a Test for the first time, made 95 before being bowled by Sune Luus, after a 100-run stand with Yastika Bhatia, who scored 46. Richa Ghosh added 88 off 110 balls. Debutant Caitlin Wyngaard was South Africa's best bowler with 3 for 68, though the hosts missed several chances."
+    "Henry Nicholls struck 125, his 13th Test century and his first against Australia, as New Zealand reached 383 for seven at stumps on day three of the first Test at Optus Stadium, a lead of four over Australia's 379. Nicholls fell early in the evening session to a diving catch by Pat Cummins, running back from mid-on.",
+    "Glenn Phillips made 79 from 154 balls and shared a 141-run seventh-wicket stand with Tom Blundell, who was 58 not out at the close. Phillips survived on 53 when a Cummins wicket was ruled a no-ball, before falling just ahead of stumps. Debutant Corey Rocchiccioli took 4-108 from 38 overs."
    ],
    "points": [
-    "India 388/6 at stumps, leading by 112",
-    "Harmanpreet 122 not out; Ghosh 88; Mandhana 95",
-    "Wyngaard took 3 for 68 on debut"
+    "Australia 379; New Zealand 383/7",
+    "Nicholls 125, Phillips 79, Blundell 58 not out",
+    "Rocchiccioli 4-108 on Test debut"
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/cricket/series/24559/report/1543896/day/2/south-africa-women-vs-india-women-only-test-24559"
+   "source": "Sky Sports",
+   "url": "https://www.skysports.com/cricket/news/12040/13622637/australia-vs-new-zealand-black-caps-take-four-run-first-innings-lead-after-day-three-of-opening-test"
   },
   {
-   "id": "culture-nobel-ceremonies",
+   "id": "sports-europa-league-md6",
+   "cat": "sports",
+   "title": "Juventus on Top",
+   "headline": "Juventus thrash Hapoel Beer-Sheva 5-1 to go top of the Europa League table after matchday six",
+   "sub": "Leverkusen, Benfica and Bournemouth sit a point behind on 15 as AC Milan beat Sunderland 3-0",
+   "dek": "A crowded summit with two rounds still to play",
+   "body": [
+    "Juventus won 5-1 away at Hapoel Beer-Sheva on Thursday to move top of the Europa League standings on 16 points, with Jeff Ekhator and Randal Kolo Muani each scoring twice and Nicolas Gonzalez adding another. Bayer Leverkusen beat Besiktas 4-0 and Benfica crushed OFI Crete 6-1, both moving to 15 points.",
+    "Bournemouth are also on 15 despite a 3-2 home defeat by Viktoria Plzen, sealed by Tobias Paliscak. AC Milan beat Sunderland 3-0 with goals from Goncalo Ramos, Ardon Jashari and Francesco Camarda, his first for the senior side. Fisnik Asllani hit a hat-trick in Hoffenheim's 4-1 win at Anderlecht, and Celtic won 3-2 at Omonia."
+   ],
+   "points": [
+    "Juventus 16 points; Leverkusen, Benfica and Bournemouth 15",
+    "Hoffenheim's Fisnik Asllani scores a hat-trick",
+    "Crystal Palace draw 2-2 at Jagiellonia"
+   ],
+   "source": "Blueprint",
+   "url": "https://blueprint.ng/europa-league-juventus-go-top-as-ac-milan-benfica-leverkusen-record-crucial-win-full-results/"
+  },
+  {
+   "id": "culture-brooklyn-hockney",
    "cat": "culture",
-   "title": "Nobel Night",
-   "headline": "2026 Nobel laureates, including Anne Carson and Navi Pillay, receive their prizes in Stockholm and Oslo",
-   "sub": "Sweden's king presented five prizes in Stockholm; the Peace Prize was handed over in Oslo",
-   "dek": "Diplomas, medals and a December evening of ceremony",
+   "title": "A Year in Normandie",
+   "headline": "Brooklyn Museum's 2027 season will unveil Hockney's 298-foot iPad frieze and four new African art galleries",
+   "sub": "The line-up also includes Georgia O'Keeffe, a Juanita McNeely survey and all 80 of Goya's Los Caprichos",
+   "dek": "A tablet, a tapestry tradition and two thousand years of art",
    "body": [
-    "The 2026 Nobel laureates received their awards on Thursday. In Stockholm, King Carl XVI Gustaf presented the prizes in physics, chemistry, medicine, economics and literature at the Stockholm Concert Hall, where Canadian writer Anne Carson accepted the literature prize. In Oslo, South African jurist Navi Pillay, a former UN human rights chief, received the Peace Prize.",
-    "The other laureates are Francis Halzen in physics; Henri B. Kagan and Kenso Soai in chemistry; Karl Deisseroth, Peter Hegemann and Georg Nagel in medicine; and Robert E. Hall and Michael Woodford in economics. Each prize carries 12 million Swedish kronor. Climate activists demonstrated outside the Stockholm venue."
+    "The Brooklyn Museum has set out its 2027 programme, led by the US debut of David Hockney's 298-foot frieze A Year in Normandie, painted on an iPad and inspired by the Bayeux Tapestry, Monet's Water Lilies and ancient Chinese scrolls. It will fill the fifth-floor rotunda from April 9 to August 15, as the museum's first Hockney exhibition.",
+    "In October 2027, four Arts of Africa galleries will open on the third floor with more than 300 works spanning 2,000 years, arranged around routes such as the Nile, the Congo River and the Sahara. Other shows include a Georgia O'Keeffe display marking a century since her first solo museum exhibition, and all 80 of Goya's Los Caprichos prints together."
    ],
    "points": [
-    "Each award is worth 12 million Swedish kronor",
-    "Peace Prize presented in Oslo to Navi Pillay",
-    "Literature prize to Canadian poet and writer Anne Carson"
+    "Hockney frieze on view April 9 to August 15",
+    "More than 300 African works across 6,400 sq ft",
+    "Goya's 80 Los Caprichos prints from December 3, 2027"
    ],
-   "source": "News.az",
-   "url": "https://news.az/news/2026-nobel-laureates-receive-awards-in-stockholm-and-oslo"
+   "source": "Time Out New York",
+   "url": "https://timeout.com/newyork/news/the-brooklyn-museums-2027-lineup-includes-a-298-foot-hockney-and-4-new-african-art-galleries-121126"
   }
  ],
  "briefs": [
   {
    "cat": "world",
-   "text": "The US House voted 213-208 for a resolution to halt the Iran war unless Congress authorises it, with four Republicans in favour.",
-   "url": "https://www.devdiscourse.com/article/international/4019741-reuters-world-news-summary"
+   "text": "Carney said Canada will launch a foreign human intelligence service, initially under CSIS, seeking Parliament's approval in early 2027.",
+   "url": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service"
   },
   {
    "cat": "world",
-   "text": "Macron and Zelenskiy agreed to hold a ballistic missile defence coalition meeting in Paris on December 16.",
-   "url": "https://www.devdiscourse.com/article/international/4019741-reuters-world-news-summary"
+   "text": "An 11-day-old baby died of hypothermia in a Gaza hospital amid flooding, and a 14-year-old was killed when a wall fell on a family tent.",
+   "url": "https://www.democracynow.org/2026/12/11/headlines"
   },
   {
    "cat": "world",
-   "text": "A magnitude 4.6 quake shook Caracas; acting President Delcy Rodriguez reported no significant damage.",
-   "url": "https://www.devdiscourse.com/article/international/4019741-reuters-world-news-summary"
+   "text": "Saudi Arabia's crown prince cancelled his G20 summit attendance to oversee security as Saudi-led strikes on Houthi targets went on.",
+   "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-11-2026"
   },
   {
    "cat": "world",
-   "text": "Taganrog in Russia and Chernihiv in Ukraine both marked December 11 as a day of mourning after deadly strikes.",
-   "url": "https://withua.org/news/ukraine-brief-2026-12-10/"
+   "text": "A three-judge US appeals panel ruled unanimously that ending temporary protected status for about 600,000 Venezuelans was unlawful.",
+   "url": "https://www.democracynow.org/2026/12/11/headlines"
   },
   {
-   "cat": "world",
-   "text": "Canada unveiled North Star, its first full foreign policy strategy in over two decades, aimed at trade beyond the US.",
-   "url": "https://www.10things.news/p/10-things-global-news-10th-december-cf4"
+   "cat": "india",
+   "text": "The Delhi Assembly ratified by voice vote the delimitation bills linked to the women's reservation amendment.",
+   "url": "https://theprint.in/india/delhi-assembly-ratifies-delimitation-bills-linked-to-womens-quota-by-voice-vote/3124269/"
   },
   {
-   "cat": "world",
-   "text": "FBI Director Kash Patel made an unannounced trip to Moscow, the first by a serving FBI director since 2013.",
-   "url": "https://www.10things.news/p/10-things-global-news-10th-december-cf4"
+   "cat": "india",
+   "text": "Congress demanded an independent probe into the Election Commission's IT division and its ECINET software.",
+   "url": "https://theprint.in/india/cong-demands-independent-probe-into-ecs-it-division-ecinet-software/3124110/"
   },
   {
-   "cat": "business",
-   "text": "The European Commission proposed ReadyEU powers to impose tariffs and export curbs quickly on countries that retaliate against EU trade.",
-   "url": "https://www.10things.news/p/10-things-global-news-10th-december-cf4"
+   "cat": "india",
+   "text": "The BSF seized 10 China-made drones being smuggled into India from Bangladesh and held three people.",
+   "url": "https://theprint.in/india/bsf-seizes-10-china-made-drones-being-smuggled-into-india-from-bangladesh-3-held/3123334/"
   },
   {
    "cat": "tech",
-   "text": "Nvidia cut Jensen Huang's base salary to $1 after his reinstatement and disclosed a grand jury subpoena tied to a chip-diversion case.",
-   "url": "https://www.10things.news/p/10-things-global-news-10th-december-cf4"
+   "text": "Midjourney released its V9 image model with live prompt previews, a Thinking mode and a 4,096-pixel upscaler.",
+   "url": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling"
+  },
+  {
+   "cat": "health",
+   "text": "PAHO issued a hantavirus alert after cases appeared in new areas of the Americas and rose in some Southern Cone countries.",
+   "url": "https://www.paho.org/en/documents/epidemiological-alert-hantavirus-americas-region-11-december-2026"
   }
  ]
 }
