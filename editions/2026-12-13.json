@@ -1,0 +1,467 @@
+{
+ "date": "2026-12-13",
+ "edition": 11,
+ "updated": "2026-12-13T05:49:00+05:30",
+ "stories": [
+  {
+   "id": "india-canada-trade-pact",
+   "cat": "india",
+   "title": "The Ottawa Accord",
+   "headline": "India and Canada conclude talks on a trade pact as Modi and Carney meet in Ottawa, with signing due in 2027",
+   "sub": "Canada will scrap duties on nearly all tariff lines, and India opens up to potash, crude oil and timber",
+   "dek": "A long chill gives way to a deal on paper",
+   "body": [
+    "India and Canada concluded negotiations on a comprehensive economic partnership agreement on Saturday, exchanging a political declaration after talks between Narendra Modi and Mark Carney in Ottawa. Formal signing is expected next year, when Carney visits India. Talks began in November 2025, and their terms of reference were signed in New Delhi in March.",
+    "Canada will remove tariffs on 97.77% of its tariff lines, covering about 99.64% of trade by value, while India will offer preferential access on about 84% of lines. Indian textiles, gems, leather and furniture gain immediate duty-free access on most lines. Modi called the pact a historic milestone and set a C$70 billion trade goal for 2030."
+   ],
+   "points": [
+    "Canada scraps duties on 97.77% of tariff lines",
+    "India sets zero duty on Canadian potash, crude oil, timber and maple syrup",
+    "Leaders also backed energy, uranium and defence cooperation"
+   ],
+   "source": "ThePrint (PTI)",
+   "url": "https://theprint.in/world/india-canada-seal-mega-trade-pact-following-modi-carney-talks/3125104/"
+  },
+  {
+   "id": "world-serbia-factory-blast",
+   "cat": "world",
+   "title": "Night of the Blast",
+   "headline": "Huge blasts level a Serbian explosives factory near Belgrade, killing at least 11 and injuring more than 1,700",
+   "sub": "Authorities evacuated a town of about 6,000 as investigators said no cause, including sabotage, was ruled out",
+   "dek": "A small town, a chain reaction, and a nation asking why",
+   "body": [
+    "A series of explosions tore through the Prva Iskra factory in Baric, about 29 km from Belgrade, before dawn on Saturday, killing at least 11 people. The first blast came at about 3:40 a.m. and was followed by smaller ones. More than 1,700 people were hurt, among them 41 children and 14 Chinese nationals, and the town of about 6,000 was evacuated.",
+    "The factory's manager said the first detonation appeared to begin where large stocks of explosives were kept. Defence Minister Bratislav Gasic said no cause, including sabotage, was being excluded, and organised-crime prosecutors are investigating. Seismic stations logged a magnitude 2.8 tremor, and the complex appeared largely flattened."
+   ],
+   "points": [
+    "At least 11 dead and more than 1,700 injured",
+    "Town of about 6,000 evacuated over fears of further blasts",
+    "Acoustic waves were detected up to 200 km away"
+   ],
+   "source": "PBS NewsHour (AP)",
+   "url": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700"
+  },
+  {
+   "id": "world-belgium-de-wever-resigns",
+   "cat": "world",
+   "title": "Brussels Deadlock",
+   "headline": "Belgian Prime Minister Bart De Wever resigns after failing to break a budget deadlock that lasted over a year",
+   "sub": "King Philippe accepted the resignation and asked the government to stay on in a caretaker role",
+   "dek": "Ten billion euros of cuts proved a bridge too far",
+   "body": [
+    "Belgian Prime Minister Bart De Wever handed his government's resignation to King Philippe on Saturday after budget talks collapsed, the royal palace said. The king accepted and asked ministers to carry on as caretakers. De Wever, a conservative Flemish nationalist, took office in February 2025 at the head of a five-party coalition.",
+    "The central dispute was how to trim 10 billion euros from the deficit by 2029, with first steps due in next year's budget. De Wever tried to quit last month, but the king sent him back to negotiate. It is unclear whether an election will follow. The European Commission expects Belgian debt to reach 111% of GDP this year."
+   ],
+   "points": [
+    "Deadlock centred on 10 billion euros of deficit cuts by 2029",
+    "An earlier resignation attempt was rejected by the king last month",
+    "Belgian debt forecast at 111% of GDP this year"
+   ],
+   "source": "Spectrum News NY1 (AP)",
+   "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/12/belgian-prime-minister-bart-de-wever-resigns-after-failing-to-break-budget-deadlock"
+  },
+  {
+   "id": "world-us-shutdown-averted",
+   "cat": "world",
+   "title": "Lights Stay On",
+   "headline": "Trump signs a stopgap bill that averts a US government shutdown and funds most agencies to March 19",
+   "sub": "The Senate passed the narrow House bill hours before the deadline after a broader package stalled",
+   "dek": "A short reprieve, with the next fight pencilled in for spring",
+   "body": [
+    "President Donald Trump signed a short-term spending bill on Saturday, ending the threat of a government shutdown. The Senate approved the House-passed measure on Friday night, hours before a midnight deadline. It funds most federal agencies through March 19, while veterans' affairs, military construction and the legislative branch receive funding for the full year.",
+    "An annual defence bill was left out after Senate Republicans and Democrats could not agree; Democrats had sought limits on money for offensive operations in the Iran war. Senator Rick Scott held up the vote for hours over daylight saving time legislation. Democrats take control of both chambers in January, setting up another spending debate."
+   ],
+   "points": [
+    "Most agencies funded through March 19",
+    "Veterans' affairs and military construction get full-year funding",
+    "Defence bill dropped amid dispute over Iran war spending limits"
+   ],
+   "source": "PBS NewsHour (AP)",
+   "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown"
+  },
+  {
+   "id": "world-gaza-eisenkot-first-day",
+   "cat": "world",
+   "title": "A New Cabinet's Day",
+   "headline": "Israeli strikes kill at least 10 Palestinians in Gaza on Gadi Eisenkot's first full day as prime minister",
+   "sub": "Hamas called the attacks an escalation; Israel's military said it targeted an Islamic Jihad commander",
+   "dek": "A change at the top, and no pause on the ground",
+   "body": [
+    "Israeli strikes killed at least 10 Palestinians across Gaza on Friday, Gadi Eisenkot's first full day as prime minister, according to local and medical sources. A tent strike near Khan Younis killed a man and his pregnant wife; doctors delivered their baby, who was in critical condition. Several others were wounded in strikes on tents.",
+    "Israel's military said one man it killed was an Islamic Jihad deputy commander; Palestinian health officials said he was a former national basketball player. On Saturday Hamas called the strikes a significant escalation and urged Trump's Board of Peace to press for the ceasefire. Eisenkot, sworn in Thursday after a 58-50 Knesset vote, has pledged to end Hamas rule."
+   ],
+   "points": [
+    "At least 10 killed on Friday, local and medical sources said",
+    "Eisenkot's government was approved 58-50 by the Knesset",
+    "Gaza health authorities put the war's toll above 74,000"
+   ],
+   "source": "The National",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/12/israeli-strikes-kill-at-least-10-in-gaza-on-eisenkots-first-full-day-as-pm/"
+  },
+  {
+   "id": "world-g20-miami-arrivals",
+   "cat": "world",
+   "title": "Summit at the Resort",
+   "headline": "Delegations arrive in Miami for a G20 summit at Trump's Doral resort, with Xi Jinping and Narendra Modi due",
+   "sub": "Thirty-four delegations are expected for the December 14-15 meeting under tight Secret Service security",
+   "dek": "Florida plays host to the world's biggest economies",
+   "body": [
+    "World leaders are converging on South Florida for the G20 Leaders' Summit at Trump National Doral Miami on December 14 and 15. Officials expect 34 delegations, some with more than 100 members. The Secret Service is protecting every delegation, and about 70 miles of Florida's Turnpike will close for four hours at a time from December 14.",
+    "China said Xi Jinping will attend at Trump's invitation, and Narendra Modi arrives as the third stop of a four-nation tour. The US presidency has set three priorities: cutting regulatory burdens, securing energy supply chains and leading on AI. South Africa, host of the 2025 summit, was not invited after a dispute with Washington."
+   ],
+   "points": [
+    "Summit runs December 14-15 at Trump National Doral",
+    "34 delegations expected, each under Secret Service protection",
+    "South Africa was not invited this year"
+   ],
+   "source": "CBS News Miami",
+   "url": "https://www.cbsnews.com/miami/news/g20-summit-south-florida-miami-impacts-begin/"
+  },
+  {
+   "id": "india-women-quota-assent",
+   "cat": "india",
+   "title": "Seats for Half",
+   "headline": "President Murmu assents to three laws enabling a 33% women's quota and a bigger Lok Sabha after delimitation",
+   "sub": "The Lok Sabha cap rises from 543 to 850 seats, with the women's quota possible from the 2029 election",
+   "dek": "A constitutional change moves from Parliament to the rulebook",
+   "body": [
+    "President Droupadi Murmu on Saturday approved the Constitution (107th Amendment) Act, the Delimitation Act and an amendment to Union Territory laws, all of 2026. Together they raise the Lok Sabha's maximum strength from 543 to 850 and the cap for state assemblies from 500 to 650, with each state's seats rising by half. The Centre will notify when they take effect.",
+    "A 33% quota for women in the Lok Sabha and assemblies would apply after the first delimitation under the new framework, possibly from 2029, for 15 years. Seats will be redrawn on 2011 Census data, and states' relative shares are frozen until 2051. Assent followed ratification by more than half of the 28 state assemblies."
+   ],
+   "points": [
+    "Lok Sabha cap raised to 850, including 35 seats from Union Territories",
+    "Delimitation to use 2011 Census figures",
+    "A commission led by a Supreme Court judge will redraw seats"
+   ],
+   "source": "Onmanorama",
+   "url": "https://www.onmanorama.com/news/india/2026/12/12/president-murmu-gives-assent-to-delimitation-act-laws-paving-way-for-33-women-s-quota.html"
+  },
+  {
+   "id": "india-sc-heavy-vehicle-liability",
+   "cat": "india",
+   "title": "Weight of the Road",
+   "headline": "Supreme Court says heavy vehicles can bear full blame in crashes with two-wheelers, depending on the facts",
+   "sub": "The court held a Bengaluru city bus driver solely negligent for a fatal collision with a scooter",
+   "dek": "Bigger vehicles, the court says, owe greater care",
+   "body": [
+    "The Supreme Court has held a Bangalore Metropolitan Transport Corporation bus driver entirely to blame for a crash that killed a woman riding a scooter. The bus struck her from behind on the right side. The Karnataka High Court had split responsibility 60:40 between the driver and the rider, but a bench of Justices SVN Bhatti and NV Anjaria set that aside.",
+    "Restoring a claims tribunal's finding, the bench said the size and momentum of a heavy vehicle demand extra care, while stressing that this was not a blanket rule and each case turns on its facts. It ordered compensation of Rs 33,38,000 with 6% annual interest from the date the claim was filed."
+   ],
+   "points": [
+    "High Court's 40% blame on the scooter rider set aside",
+    "Court applied the principle that the facts speak for themselves",
+    "Compensation of Rs 33.38 lakh plus 6% interest"
+   ],
+   "source": "ThePrint (PTI)",
+   "url": "https://theprint.in/india/in-road-accident-reasonable-to-attribute-total-negligence-on-part-of-heavy-vehicle-sc/3124683/"
+  },
+  {
+   "id": "india-delhi-mdma-lab",
+   "cat": "india",
+   "title": "The Chander Vihar Lab",
+   "headline": "Delhi Police bust an MDMA lab in West Delhi, seizing precursors they value at Rs 1,551 crore",
+   "sub": "Four people are held, three of them Nigerian, in a network police say took orders from three countries",
+   "dek": "A quiet rented building, and parcels that crossed borders",
+   "body": [
+    "Delhi Police's Crime Branch says a syndicate rented a building in Chander Vihar, West Delhi, for nearly two years to make MDMA. Officers seized precursor chemicals they estimate could have produced drugs worth Rs 1,551 crore on the street. Four people have been arrested, three of them Nigerian nationals, and one of two alleged chemists remains at large.",
+    "Police say a handler in Nigeria took orders from buyers in New Zealand, Nepal and the Philippines, with payments routed to Nigerian accounts and cash sent back through hawala. A Mumbai-based former airline cabin crew member allegedly arranged couriers for Rs 20,000 a parcel. The account is based on police statements."
+   ],
+   "points": [
+    "Four arrested, including three Nigerian nationals",
+    "Lab allegedly ran for nearly two years",
+    "Couriers were reportedly rotated every five to ten shipments"
+   ],
+   "source": "ThePrint",
+   "url": "https://theprint.in/india/delhi-drug-lab-its-handler-in-nigeria-cabin-crew-turned-courier-who-dispatched-mdma/3124666/"
+  },
+  {
+   "id": "business-nasdaq-100-reshuffle",
+   "cat": "business",
+   "title": "New Names on the Board",
+   "headline": "Nasdaq adds Anthropic, GM, Hilton, Kimberly-Clark and Medline to the Nasdaq-100 in its annual reshuffle",
+   "sub": "CoreWeave, Alnylam, DexCom, Microchip and Old Dominion drop out when changes take effect on December 21",
+   "dek": "An index refresh that tracks where money is moving",
+   "body": [
+    "Nasdaq said five companies will join the Nasdaq-100 index in its annual reconstitution: Anthropic, General Motors, Hilton Worldwide, Kimberly-Clark and Medline. Leaving the index are Alnylam Pharmaceuticals, CoreWeave, DexCom, Microchip Technology and Old Dominion Freight Line. The changes take effect before the market opens on Monday, December 21.",
+    "Anthropic's entry is being handled under the index's Fast Entry rules, which Nasdaq said it had announced on December 3. The reshuffle matters for funds that track the benchmark, which must adjust their holdings to match the new line-up."
+   ],
+   "points": [
+    "Five companies in, five out",
+    "Changes effective before market open on December 21",
+    "Anthropic added under Fast Entry provisions"
+   ],
+   "source": "Nasdaq via GlobeNewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
+  },
+  {
+   "id": "business-china-us-automakers",
+   "cat": "business",
+   "title": "Cars on the Agenda",
+   "headline": "China says it summoned GM and other US carmakers over their support for a bill to ban Chinese-built cars",
+   "sub": "Beijing's commerce ministry spoke out as Xi Jinping prepared to travel to Miami for the G20 summit",
+   "dek": "Trade friction rides along to the summit",
+   "body": [
+    "China's Ministry of Commerce said on Saturday it had recently called in General Motors and other American automakers for talks about their backing for a US bill that would bar Chinese-built cars from the American market. The ministry did not name the other companies involved in the talks.",
+    "It said the firms should avoid steps that could undermine stable China-US economic and trade ties, and asked them to help keep global auto supply chains steady. The warning came as Xi Jinping prepared to leave on Sunday for the G20 summit in Miami, which he is attending at Donald Trump's invitation."
+   ],
+   "points": [
+    "General Motors named; other US automakers unnamed",
+    "US bill would ban Chinese-built cars from the market",
+    "Xi due to leave for Miami on Sunday"
+   ],
+   "source": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/world/ahead-of-xi-visit-beijing-cautions-american-auto-firms-backing-bill-to-ban-chinese-cars"
+  },
+  {
+   "id": "tech-openai-gpt-6-3-astra",
+   "cat": "tech",
+   "title": "Astra Takes Its Time",
+   "headline": "OpenAI releases GPT-6.3 Astra, which reads audio and video directly and adds a long-running persistent mode",
+   "sub": "The model arrives less than a month after GPT-6.2 Astra and is rolling out to paid ChatGPT plans and the API",
+   "dek": "A faster release cycle, measured in weeks",
+   "body": [
+    "OpenAI has launched GPT-6.3 Astra, less than a month after GPT-6.2 Astra. The model handles sound and video as native input rather than relying on transcripts or still frames, and OpenAI says it runs 25% faster than its predecessor. A new persistent mode in Codex and the API lets it work on a task for hours, sometimes more than a day.",
+    "In OpenAI's internal tests, persistent mode raised the share of unsolved maths problems cracked from 67.3% to 78.5%. Independent benchmarker Artificial Analysis ranked the model second on its intelligence index. API pricing is $8 per million input tokens and $40 per million output tokens; audio and video features are arriving gradually."
+   ],
+   "points": [
+    "Rolling out to Plus, Pro, Business, Edu and Enterprise users",
+    "Persistent mode available in Codex and the Responses API",
+    "OpenAI kept its 'Critical' cybersecurity risk rating unchanged"
+   ],
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/"
+  },
+  {
+   "id": "tech-microsoft-iis-emergency-patch",
+   "cat": "tech",
+   "title": "Patch Before Monday",
+   "headline": "Microsoft rushes out an emergency fix for an actively exploited IIS flaw affecting Windows and Windows Server",
+   "sub": "A separate ASP.NET bug patched days earlier has been found on more than 3,000 compromised hosts",
+   "dek": "Server admins get an unscheduled weekend task",
+   "body": [
+    "Microsoft issued an out-of-band security update on December 10 for CVE-2026-105519, a critical flaw in its IIS web server that it says attackers are already exploiting. An unauthenticated attacker can slip past some access restrictions in ASP.NET Forms authentication apps, which may expose data or, in some setups, allow remote code execution. Windows 10, Windows 11 and Windows Server 2016 to 2025 are affected.",
+    "A related classic ASP.NET flaw nicknamed NemesIIS, fixed on December 8, has been seen on 3,157 hosts across 2,863 organisations, according to security firm Huntress. Administrators are advised to patch internet-facing servers first and not to assume the earlier fix covers the new bug."
+   ],
+   "points": [
+    "CVE-2026-105519 scored 8.1 and rated Critical by Microsoft",
+    "Exploitation needs ASP.NET Forms authentication with config-based restrictions",
+    "Admins urged to rotate ASP.NET machine keys if compromise is suspected"
+   ],
+   "source": "Cyber Security News",
+   "url": "https://cybersecuritynews.com/microsoft-out-of-band-iis-security-update/"
+  },
+  {
+   "id": "science-geminids-peak",
+   "cat": "science",
+   "title": "Sparks of Phaethon",
+   "headline": "The Geminid meteor shower peaks over the nights of December 13 and 14, with dark skies helped by a thin moon",
+   "sub": "In India the best views come after midnight, when the shower's radiant climbs high in the sky",
+   "dek": "The year's richest shower, courtesy of a rocky comet",
+   "body": [
+    "The Geminids, often the strongest meteor shower of the year, reach their maximum at about 7:30 pm IST on December 14, when the radiant sits low for Indian observers. That makes the nights of December 13 and 14 the best bets, with viewing best around 2 am. On December 13 the moon is a thin crescent that sets in the evening.",
+    "Under ideal conditions the rate could reach 150 meteors an hour, though a dark site near the peak should show at least 50. The meteors come from debris shed by 3200 Phaethon, an object some scientists call a rock comet, and hit the atmosphere at about 35 km a second. No telescope is needed."
+   ],
+   "points": [
+    "Shower active from December 4 to 20",
+    "Give eyes 20 to 30 minutes to adapt to the dark",
+    "Moon only about 18% lit on December 13"
+   ],
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/science/photo/up-to-150-meteors-an-hour-when-to-watch-the-geminids-from-delhi-mumbai-and-chennai-570309-2026-11-30"
+  },
+  {
+   "id": "science-webb-little-red-dots",
+   "cat": "science",
+   "title": "Dots That Disappear",
+   "headline": "Astronomers propose Webb's mysterious 'little red dots' are star clusters being born around a giant star",
+   "sub": "A University of Texas team links the objects to the unusual chemistry of today's globular clusters",
+   "dek": "An early-universe puzzle gets a new candidate answer",
+   "body": [
+    "Researchers at the University of Texas at Austin suggest that the compact, glowing objects known as little red dots, spotted by the James Webb Space Telescope in the early universe, may be globular clusters in formation. At the heart of each, they propose, a supermassive star hundreds of thousands of times the Sun's mass forms through stellar collisions.",
+    "Such a star would burn out quickly, which could explain why the dots seem to vanish later in cosmic history. The team notes that globular clusters are unusually rich in helium, nitrogen, sodium and aluminium, hinting at very hot fusion. The authors concede there is no decisive proof; black holes in dense gas remain the leading rival idea."
+   ],
+   "points": [
+    "Published in The Astrophysical Journal Letters",
+    "Dots appear as early as about 600 million years after the Big Bang",
+    "The Milky Way hosts roughly 150 globular clusters"
+   ],
+   "source": "SciTechDaily",
+   "url": "https://scitechdaily.com/webbs-mysterious-little-red-dots-may-finally-have-an-explanation/"
+  },
+  {
+   "id": "health-telangana-nipah-seventh",
+   "cat": "health",
+   "title": "Seventh in Karimnagar",
+   "headline": "Telangana confirms a seventh Nipah case, a woman already in quarantine, as contacts under watch fall to 579",
+   "sub": "All her contacts were traced and isolated, and the health minister will review containment in Jagtial",
+   "dek": "Containment holds, but the count has not stopped",
+   "body": [
+    "Telangana reported one new Nipah case on Saturday, taking its total to seven. The patient, a woman from Karimnagar, had been in institutional quarantine since December 8, and her contacts were traced and quarantined. Of 98 samples tested that day, 97 were negative. No deaths were reported on Saturday.",
+    "The number of people under active surveillance dropped to 579 from 699 a day earlier, with 299 in home quarantine and 280 in hospital isolation. Health Minister Damodar Raja Narasimha is due in Jagtial on Sunday to inspect containment. Officials have linked the state's first outbreak to suspected drinking of contaminated raw palm sap."
+   ],
+   "points": [
+    "Seven confirmed cases; 307 samples tested in all",
+    "Cases concentrated in Jagtial and Karimnagar districts",
+    "Officials advise avoiding raw toddy and fruit with bite marks"
+   ],
+   "source": "Telangana Today",
+   "url": "https://telanganatoday.com/nipah-tally-rises-to-seven"
+  },
+  {
+   "id": "health-exercise-afib-trial",
+   "cat": "health",
+   "title": "A Steadier Beat",
+   "headline": "Year-long exercise programme cuts time spent in atrial fibrillation by 45% in a Norwegian trial",
+   "sub": "Patients who trained spent 3.9% of the time in an irregular rhythm, against 7.1% for those on usual care",
+   "dek": "Fitness enters the heart-rhythm conversation",
+   "body": [
+    "A randomised trial in Norway found that a 12-month exercise programme reduced the time people with intermittent atrial fibrillation spent in an irregular heart rhythm. The 295 participants, with an average age of 64, were all exercising less than recommended. Half received supervised sessions plus digitally supported home workouts on top of usual care.",
+    "Continuous monitors showed the exercise group in atrial fibrillation 3.9% of the time, against 7.1% for usual care, a relative drop of 45%. The group also had fewer related hospital admissions and procedures. Quality of life improved in both arms without a clear difference, and the authors say results may not apply everywhere."
+   ],
+   "points": [
+    "Published in The BMJ",
+    "295 adults followed for 12 months",
+    "Exercise also improved cardiorespiratory fitness"
+   ],
+   "source": "SciTechDaily (BMJ Group)",
+   "url": "https://scitechdaily.com/exercise-cuts-time-spent-in-an-irregular-heart-rhythm-by-45/"
+  },
+  {
+   "id": "sports-women-test-draw",
+   "cat": "sports",
+   "title": "Hanging On",
+   "headline": "India hold on for a draw in the one-off women's Test in Gqeberha after slipping to 85 for 5 in the chase",
+   "sub": "Set 178 in 28 overs, India closed on 103 for 6 as Harmanpreet Kaur and Sneh Rana saw out the final overs",
+   "dek": "A tense last hour ends with handshakes",
+   "body": [
+    "The one-off women's Test between South Africa and India ended in a draw on Saturday. South Africa, 276 in their first innings, batted deep to declare their second on 358 for 6, with Sune Luus making 71, Laura Wolvaardt 70 and Annerie Dercksen 60. That left India needing 178 from 28 overs.",
+    "India chased briefly, with Smriti Mandhana scoring 34 and Yastika Bhatia 27, but slid to 85 for 5. Harmanpreet Kaur, whose maiden Test hundred of 131 had powered India to 457 in the first innings, and Sneh Rana then batted out the remaining overs. Nonkululeko Mlaba took 3 for 16."
+   ],
+   "points": [
+    "Final scores: SA 276 and 358/6d; India 457 and 103/6",
+    "Harmanpreet's 131 was her first Test century",
+    "Mandhana made 95 and 34 in the match"
+   ],
+   "source": "Deccan Herald",
+   "url": "https://www.deccanherald.com/sports/cricket/india-south-africa-settle-for-draw-in-one-off-womens-test-4252105"
+  },
+  {
+   "id": "sports-perth-test-day-four",
+   "cat": "sports",
+   "title": "Perth on a Knife-Edge",
+   "headline": "Blundell hits a century and O'Rourke takes three as Australia reach 185 for 4, leading New Zealand by 84",
+   "sub": "New Zealand posted 480 for a 101-run lead before Australia's second innings wobbled on day four",
+   "dek": "One day left, and every session counts",
+   "body": [
+    "Tom Blundell made 100, his seventh Test century, as New Zealand extended their first innings to 480 on day four in Perth, a lead of 101 over Australia's 379. Henry Nicholls had earlier scored 125. Debutant spinner Corey Rocchiccioli took 4 for 125 for Australia but left for scans on a finger injury.",
+    "Australia then lost four second-innings wickets, with Will O'Rourke taking 3 for 32. Jack Clayton, who scored a century on debut in the first innings, added 65, and Steve Smith fell for 44. Cameron Green and Josh Inglis were together at stumps with Australia 185 for 4, 84 ahead going into the final day."
+   ],
+   "points": [
+    "New Zealand 480; Australia 379 and 185/4",
+    "O'Rourke 3 for 32 in the second innings",
+    "Rocchiccioli sent for scans on a finger injury"
+   ],
+   "source": "bdnews24.com",
+   "url": "https://bdnews24.com/cricket/r1uk49ku2u"
+  },
+  {
+   "id": "sports-premier-league-saturday",
+   "cat": "sports",
+   "title": "Brentford Climb",
+   "headline": "Brentford win 2-0 at Fulham to climb to fourth as Newcastle beat Ipswich 3-0 and Liverpool draw with Leeds",
+   "sub": "Ipswich slipped into the relegation zone after a heavy home defeat on Saturday",
+   "dek": "Early goals settle a lopsided Saturday",
+   "body": [
+    "Brentford moved up to fourth in the Premier League with a 2-0 win at Fulham on Saturday, a London derby settled inside the opening 12 minutes by goals from Jaidon Anthony and Keane Lewis-Potter. The result leaves Fulham only one point above the relegation places, while two early strikes proved enough for Brentford.",
+    "Newcastle United won 3-0 at Ipswich Town, with Matias Fernandez-Pardo scoring in the opening minutes, a defeat that sent Ipswich into the bottom three. At Anfield, Liverpool and Leeds United played out a goalless draw."
+   ],
+   "points": [
+    "Fulham 0-2 Brentford",
+    "Ipswich 0-3 Newcastle",
+    "Liverpool 0-0 Leeds"
+   ],
+   "source": "101 Great Goals",
+   "url": "https://www.101greatgoals.com/football/premier-league/premier-league-round-up-fulham-brentford-newcastle-ipswich/"
+  },
+  {
+   "id": "sports-india-sri-lanka-odi",
+   "cat": "sports",
+   "title": "Vizag Opener",
+   "headline": "India host Sri Lanka in Visakhapatnam today in the first of three one-day internationals",
+   "sub": "Shubman Gill leads India against Kusal Mendis's side, with play due to begin at 2 pm IST",
+   "dek": "A fresh series and a familiar rivalry",
+   "body": [
+    "India open a three-match ODI series against Sri Lanka at the ACA-VDCA Stadium in Visakhapatnam on Sunday, with play scheduled from 2 pm IST. Shubman Gill captains India, coming off a 3-1 win on their recent tour of New Zealand, while Kusal Mendis leads Sri Lanka, whose last ODI outing was a tri-series final defeat to Pakistan.",
+    "The rivalry is one of the most played in the format: of 171 ODIs between the sides, India have won 99 and Sri Lanka 59, with 11 no-results and two ties. Sri Lanka won the most recent meeting, in August 2024. Rohit Sharma, Virat Kohli and Jasprit Bumrah are among the names to watch."
+   ],
+   "points": [
+    "First ODI at Visakhapatnam, 2 pm IST",
+    "Head-to-head: India 99 wins, Sri Lanka 59",
+    "Sri Lanka won the last meeting in August 2024"
+   ],
+   "source": "CricTracker",
+   "url": "https://www.crictracker.com/cricket-previews/india-vs-sri-lanka-2026-1st-odi-preview-2655/"
+  },
+  {
+   "id": "culture-iffk-opens",
+   "cat": "culture",
+   "title": "Reels in the Capital",
+   "headline": "The 31st International Film Festival of Kerala opens in Thiruvananthapuram with Mungiu's Fjord",
+   "sub": "Iranian director Mohsen Makhmalbaf received the lifetime achievement award as the eight-day festival began",
+   "dek": "Cheers for the guests, grumbles about the logistics",
+   "body": [
+    "The 31st International Film Festival of Kerala opened on Friday at Nishagandhi Auditorium in Thiruvananthapuram, with Cristian Mungiu's Fjord, starring Sebastian Stan and Renate Reinsve, as the opening film. The festival runs until December 18 across 19 venues and includes a retrospective of Iranian filmmaker Mohsen Makhmalbaf, who received its lifetime achievement award.",
+    "Makhmalbaf and actor Urvashi drew loud cheers, but the chairman of the Kerala State Chalachitra Academy was jeered by sections of the audience. The discontent was linked to a delayed screening schedule, errors in the festival handbook and confusion over delegate passes."
+   ],
+   "points": [
+    "Festival runs to December 18 at 19 venues",
+    "Opening film: Cristian Mungiu's Fjord",
+    "Lifetime achievement honour for Mohsen Makhmalbaf"
+   ],
+   "source": "The Federal",
+   "url": "https://thefederal.com/category/entertainment/iffk-opens-boos-academy-chairman-cheers-mkhamalbaf-urvashi-265914"
+  }
+ ],
+ "briefs": [
+  {
+   "cat": "world",
+   "text": "The death toll from Friday's Russian strikes on a bus and minibus in Zaporizhzhia rose to 27, including a child, with 50 wounded.",
+   "url": "https://www.ksat.com/news/world/2026/12/12/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/"
+  },
+  {
+   "cat": "world",
+   "text": "A Kremlin aide said prisoners in the agreed exchange would return home on December 15-16; Zelenskyy again invited Trump to visit.",
+   "url": "https://www.ksat.com/news/world/2026/12/12/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/"
+  },
+  {
+   "cat": "world",
+   "text": "The US released Russian state TV correspondent Mikhail Akinchenko pending deportation, and Putin thanked Trump for the move.",
+   "url": "https://www.ksat.com/news/world/2026/12/12/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/"
+  },
+  {
+   "cat": "world",
+   "text": "Palestinian authorities said at least 47 people were arrested in Israeli raids across the occupied West Bank on Saturday.",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/12/israeli-strikes-kill-at-least-10-in-gaza-on-eisenkots-first-full-day-as-pm/"
+  },
+  {
+   "cat": "india",
+   "text": "Modi's four-nation tour ends in Belgium on December 16-17, where talks with EU leaders and the Belgian PM had been scheduled.",
+   "url": "https://businessupturn.com/nation/pm-modi-to-attend-21st-g20-summit-in-miami-on-december-14-15/"
+  },
+  {
+   "cat": "india",
+   "text": "The Delhi High Court will hear wrestler Vinesh Phogat's plea against her six-month WFI suspension on December 14.",
+   "url": "https://hindi.theprint.in/india/headlines-till-930-pm-2/1081438/"
+  },
+  {
+   "cat": "sports",
+   "text": "At the national shooting championship, Maharashtra's Parth Mane and Sakshi Suni won 10m air rifle mixed team gold.",
+   "url": "https://hindi.theprint.in/india/headlines-till-930-pm-2/1081438/"
+  },
+  {
+   "cat": "health",
+   "text": "Telangana has deployed an ICMR-NCDC outbreak team and a mobile BSL-3 lab to support Nipah testing in Jagtial and Karimnagar.",
+   "url": "https://english.publictv.in/zero-new-cases-all-78-daily-tests-negative-telangana-tightens-nipah-containment-as-699-remain-under-quarantine/"
+  }
+ ]
+}
