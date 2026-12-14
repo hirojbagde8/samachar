@@ -1,0 +1,424 @@
+{
+ "date": "2026-12-14",
+ "edition": 12,
+ "updated": "2026-12-14T05:51:00+05:30",
+ "stories": [
+  {
+   "id": "world-g20-miami-opens",
+   "cat": "world",
+   "title": "Summit at Doral",
+   "headline": "G20 leaders gather in Miami for a two-day summit hosted by Trump, with South Africa left off the guest list",
+   "sub": "Putin will join by video while Lavrov leads Russia's team, and Saudi Arabia's crown prince stays home",
+   "dek": "A club of twenty meets with some chairs empty",
+   "body": [
+    "The Group of 20 summit opens in Miami on Monday for two days of talks hosted by US President Donald Trump. Leaders expected in person include India's Narendra Modi, China's Xi Jinping, Canada's Mark Carney, Germany's Friedrich Merz, Australia's Anthony Albanese, Indonesia's Prabowo Subianto and Turkey's Recep Tayyip Erdogan, with the EU represented by Antonio Costa and Ursula von der Leyen.",
+    "South Africa, still a full member, was not invited, and Pretoria has objected. Vladimir Putin will take part remotely, a format the Kremlin accepted after Trump proposed it, while Foreign Minister Sergey Lavrov leads Moscow's delegation on site. Saudi Crown Prince Mohammed bin Salman is staying home over security concerns, and Ukraine says it received no invitation."
+   ],
+   "points": [
+    "Summit runs December 14-15 in Miami",
+    "Spain, Poland, Kenya, Nigeria, Singapore and Vietnam are among invited guests",
+    "The UN said on December 3 that it had not been invited"
+   ],
+   "source": "Outlook India",
+   "url": "https://www.outlookindia.com/international/trump-miami-g20-summit-attendees-putin-mbs-modi-south-africa"
+  },
+  {
+   "id": "india-modi-leaves-for-miami",
+   "cat": "india",
+   "title": "Ottawa to Miami",
+   "headline": "Modi ends his Canada visit with 21 agreements and flies to Miami for the G20 summit",
+   "sub": "The PM is expected to meet several leaders there, including Trump, before his tour ends in Belgium",
+   "dek": "One leg of a four-nation week closes, another opens",
+   "body": [
+    "Prime Minister Narendra Modi wrapped up a two-day visit to Canada and left for Miami, where the G20 summit begins on Monday. His talks with Prime Minister Mark Carney concluded negotiations on a comprehensive economic partnership agreement and produced 21 agreements, arrangements and initiatives. Foreign Minister Anita Anand saw him off at the airport.",
+    "During the visit Modi also met Governor General Louise Arbour in Ottawa and addressed the Indian community in Toronto. He is expected to meet world leaders at the summit, including US President Donald Trump, though no meeting has been confirmed. The tour, which began on December 10, also takes in the Czech Republic and ends in Belgium."
+   ],
+   "points": [
+    "21 agreements, arrangements and initiatives from the Canada visit",
+    "G20 summit runs December 14-15",
+    "Four-nation tour ends in Belgium on December 17"
+   ],
+   "source": "Oneindia",
+   "url": "https://www.oneindia.com/international/thank-you-canada-pm-modi-wraps-up-ottawa-visit-heads-to-us-for-g20-summit-8288369.html"
+  },
+  {
+   "id": "world-zelenskyy-warns-partners",
+   "cat": "world",
+   "title": "Make a Deal",
+   "headline": "Zelenskyy warns allies against welcoming Russia back as Trump presses him to strike a deal",
+   "sub": "Trump says Putin agreed to two short holiday ceasefires, and a large prisoner swap is due on December 15-16",
+   "dek": "Holiday pauses on the calendar, drones in the sky",
+   "body": [
+    "Volodymyr Zelenskyy on Sunday urged Ukraine's partners not to ease Russia back onto the world stage while it keeps striking Ukraine's power grid in winter, and said Moscow's conduct should weigh in decisions on supplying antiballistic missiles. He said Kyiv had answered every constructive proposal positively, while Russia delayed decisions and blocked progress.",
+    "Donald Trump said he had told Zelenskyy that Ukraine has to make a deal. Trump said Vladimir Putin agreed to short ceasefires from December 31 to January 2 and from January 6 to 8, and that a swap of 1,702 prisoners from each side was finalised. Russia launched about 1,740 drones, nearly 1,500 aerial bombs and more than 80 missiles last week, AP reported."
+   ],
+   "points": [
+    "Kremlin aide says prisoners return home on December 15-16",
+    "Overnight strikes damaged infrastructure in six Ukrainian regions",
+    "Zelenskyy says Kyiv will support the temporary ceasefires"
+   ],
+   "source": "AP (via KSAT)",
+   "url": "https://www.ksat.com/news/world/2026/12/13/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/"
+  },
+  {
+   "id": "world-serbia-blast-toll",
+   "cat": "world",
+   "title": "Mourning in Baric",
+   "headline": "Serbia declares three days of mourning as the toll from the Baric explosives factory blasts rises to 13",
+   "sub": "Officials say sabotage has not been ruled out as organised crime prosecutors investigate the cause",
+   "dek": "A village counts its losses as questions pile up",
+   "body": [
+    "Rescuers recovered two more bodies from homes near the Prva Iskra explosives plant in Baric, about 30 km southwest of Belgrade, raising the death toll from Saturday's blasts to 13. At least 1,772 people were injured and thousands were evacuated. The plant is run by a state-owned defence and chemicals manufacturer.",
+    "Acting Prime Minister Duro Macut declared three days of national mourning, and acting President Aleksandar Cupic convened the National Security Council and urged people not to speculate. Caretaker Defence Minister Bratislav Gasic said the possibility of sabotage had not been excluded. The cause remains unknown, and organised crime prosecutors are investigating."
+   ],
+   "points": [
+    "Death toll now 13, up from 11 reported earlier",
+    "At least 1,772 people injured",
+    "National Security Council convened by the acting president"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
+  },
+  {
+   "id": "world-gaza-eisenkot-strikes",
+   "cat": "world",
+   "title": "No Grace Period",
+   "headline": "Israeli strikes kill at least 25 in Gaza since Thursday as Eisenkot's new government settles in",
+   "sub": "Israel's army says weekend strikes killed more than 10 low-ranking Hamas and Islamic Jihad operatives",
+   "dek": "A new government, and the same rhythm of strikes",
+   "body": [
+    "Israeli attacks have killed at least 25 people across Gaza since Thursday, when Gadi Eisenkot was declared de facto prime minister, according to an Al Jazeera tally based on medical sources. Weekend strikes on tents in al-Mawasi killed a pregnant woman and her husband. The Israeli army said the weekend strikes killed more than 10 low-ranking Hamas and Palestinian Islamic Jihad operatives.",
+    "Eisenkot and Defence Minister Avigdor Lieberman reportedly authorised targeted killings in Gaza without case-by-case political approval, and Eisenkot warned Israel's enemies not to expect a grace period. The UN humanitarian office says the zone under Israeli restriction has grown from 53% to 65% of Gaza since the October 2025 truce, and a fuel import halt since December 2 has delayed surgeries."
+   ],
+   "points": [
+    "US-brokered truce took effect on October 10, 2025",
+    "OCHA says the restricted zone now covers 65% of the Strip",
+    "Winter cold and rain killed at least 15 people by December 10"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill"
+  },
+  {
+   "id": "world-drc-ebola-13000",
+   "cat": "world",
+   "title": "Fever and Fighting",
+   "headline": "Congo's Ebola outbreak passes 13,000 confirmed cases as fighting in the east hampers the response",
+   "sub": "Nearly half of those infected have died, and WHO's chief calls for a six-month humanitarian truce",
+   "dek": "An outbreak that insecurity keeps alive",
+   "body": [
+    "Congolese health authorities have confirmed 13,037 Ebola cases since the outbreak began in May, with 6,495 deaths, a fatality rate close to 50%. Eight provinces are affected, but Ituri and North Kivu account for 94% of all cases and almost all new infections. More than 80 new cases were reported in a single 24-hour period.",
+    "Fighting near a displacement camp in Ituri and mass displacement around Uvira have closed or moved at least 10 health centres, the UN says. WHO Director-General Tedros Adhanom Ghebreyesus warned that containment would become almost impossible unless the violence stops, and urged a six-month humanitarian truce. Insecurity, more than money or vaccines, is now the main obstacle."
+   ],
+   "points": [
+    "13,037 confirmed cases and 6,495 deaths since May",
+    "Ituri holds about two-thirds of all cases",
+    "At least 156,000 people displaced around Uvira since November 20"
+   ],
+   "source": "UN News",
+   "url": "https://news.un.org/en/story/2026/12/1168991"
+  },
+  {
+   "id": "india-mp-ucc-january",
+   "cat": "india",
+   "title": "One Code, Bhopal",
+   "headline": "Madhya Pradesh will enforce a Uniform Civil Code from January 1 after the President's assent, CM says",
+   "sub": "The law bans polygamy, makes live-in relationships registrable and keeps tribal communities outside it",
+   "dek": "A state law gets its start date",
+   "body": [
+    "Madhya Pradesh will bring its Uniform Civil Code into force on January 1, 2027, Chief Minister Mohan Yadav said on Saturday, after President Droupadi Murmu gave her assent to the bill. The state assembly had passed the Madhya Pradesh Uniform Civil Code 2026 Bill by voice vote on July 21.",
+    "Under the bill, polygamy will be banned and registration of live-in relationships will become mandatory. Tribal communities are kept outside its scope. Announcing the date, Yadav said the code would bring people of all religions under one common legal framework, with implementation starting at the turn of the year."
+   ],
+   "points": [
+    "President Murmu has assented to the bill",
+    "Assembly passed it by voice vote on July 21",
+    "Tribal communities excluded from its scope"
+   ],
+   "source": "Deccan Herald",
+   "url": "https://www.deccanherald.com/india/madhya-pradesh/mp-gets-presidents-assent-to-ucc-implementation-from-january-cm-mohan-yadav-4251942"
+  },
+  {
+   "id": "india-shaheedi-diwas-holiday",
+   "cat": "india",
+   "title": "A Day for the Guru",
+   "headline": "Delhi, Uttar Pradesh and Uttarakhand close schools today for Guru Tegh Bahadur's martyrdom day",
+   "sub": "Some universities have postponed exams as Delhi marks the final day of commemorations",
+   "dek": "A Monday set aside for remembrance",
+   "body": [
+    "Schools are closed on Monday in Delhi, Uttar Pradesh and Uttarakhand as the three states mark Shaheedi Diwas, the martyrdom day of Guru Tegh Bahadur, the ninth Sikh Guru. Delhi declared the holiday on Chief Minister Rekha Gupta's orders so families can attend the closing day of the samagam, while Uttar Pradesh moved its holiday from November 24.",
+    "Several universities have rescheduled exams, including Mahatma Gandhi Kashi Vidyapith in Varanasi and Mahatma Jyotiba Phule Rohilkhand University, which moved some papers to December 18. Guru Tegh Bahadur was executed at Chandni Chowk in Delhi in 1675 on Aurangzeb's orders after opposing forced conversions, and Gurdwara Sis Ganj Sahib stands at the site."
+   ],
+   "points": [
+    "Holiday in Delhi, Uttar Pradesh and Uttarakhand",
+    "Uttar Pradesh shifted its holiday from November 24",
+    "Some university exams moved to December 18"
+   ],
+   "source": "Republic World",
+   "url": "https://www.republicworld.com/india/schools-closed-in-delhi-up-and-uttarakhand-tomorrow-why-december-14-is-a-holiday-2026-12-13-143207"
+  },
+  {
+   "id": "india-fog-cold-wave",
+   "cat": "india",
+   "title": "Fog Over the Plains",
+   "headline": "IMD warns of dense fog and cold wave across north India, with rain and snow in the hills and the east",
+   "sub": "Visibility in parts of Delhi may drop to about 50 metres, while Himachal and J&K face storms and snow",
+   "dek": "Winter tightens its grip on the north",
+   "body": [
+    "The India Meteorological Department has issued dense fog and cold wave alerts for Monday across much of north and central India. Visibility in parts of Delhi may fall to about 50 metres, with fog also covering Noida, Ghaziabad, Faridabad and Gurugram. Around 20 Uttar Pradesh districts, including Agra, Kanpur and Prayagraj, are under fog and severe cold wave warnings.",
+    "Bihar, Punjab, Rajasthan and Madhya Pradesh also face fog or cold wave alerts. In the hills, Himachal Pradesh and Jammu and Kashmir expect thunderstorms, with heavy snow in upper reaches such as Gulmarg and Sonamarg. West Bengal and Jharkhand may see rain with gusts of up to 45 km/h."
+   ],
+   "points": [
+    "Rain and strong wind alerts in 10 states",
+    "Severe cold wave warnings for Bihar and Madhya Pradesh",
+    "Snowfall expected at Pahalgam, Gulmarg and Sonamarg"
+   ],
+   "source": "News24",
+   "url": "https://news24online.com/photos/india/weather-today-december-14-2026-heavy-rain-alert-in-10-states-dense-fog-cold-wave-warning-in-delhi-ncr-up-bihar-check-full-imd-forecast-962838"
+  },
+  {
+   "id": "business-wall-street-week",
+   "cat": "business",
+   "title": "Sentiment Test",
+   "headline": "Wall Street enters a busy week with Oracle and Micron results after a Fed rate hike rattled stocks",
+   "sub": "The S&P 500 sits nearly 10% below its October record as worries over AI spending weigh on tech",
+   "dek": "Earnings are asked to calm nerves the Fed unsettled",
+   "body": [
+    "US stocks head into a crowded week after a two-month slide. The S&P 500 closed on Thursday nearly 10% below its October 6 record, trimming its gain for 2026 to 2.9%. The Federal Reserve raised interest rates as expected and signalled that more increases were possible next year, while fears that the AI data-centre build-out could falter hit big tech names.",
+    "Oracle reports quarterly results on Monday, with investors watching its cloud growth and data-centre financing, and Micron follows on Thursday. Retail sales figures are due on Wednesday, alongside producer prices and housing data. Commerce Secretary Howard Lutnick testifies on export controls before the Senate Banking Committee on Thursday."
+   ],
+   "points": [
+    "Oracle reports on December 14, Micron on December 17",
+    "US retail sales data due on December 16",
+    "Nike, General Mills and Lennar also report this week"
+   ],
+   "source": "Reuters (via Devdiscourse)",
+   "url": "https://www.devdiscourse.com/article/international/4019979-wall-st-week-ahead-investors-seek-balm-in-tech-earnings-after-rocky-week"
+  },
+  {
+   "id": "business-india-markets-week",
+   "cat": "business",
+   "title": "Range-Bound Week",
+   "headline": "Sensex and Nifty seen range-bound this week after a second straight weekly gain, with FIIs still selling",
+   "sub": "Domestic institutions bought heavily last week as foreign investors sold, mainly via Adani bulk deals",
+   "dek": "Local money keeps holding the line",
+   "body": [
+    "Indian shares are expected to trade within a range this week after the Nifty 50 rose 0.87% and the Sensex 0.96% last week, their second weekly gain in a row. Smallcaps and midcaps also advanced, and Bank Nifty gained 0.68%. Analysts point to global cues and foreign selling as the main forces to watch.",
+    "Foreign institutional investors were net sellers of Rs 1,592.96 crore last week, largely through bulk deals in Adani group stocks, while domestic institutions bought a net Rs 22,785.95 crore. A global sell-off in technology shares over AI valuations and funding worries drew buyers to Indian IT stocks, and uncertainty over the US Fed's path lingers."
+   ],
+   "points": [
+    "Nifty 50 up 0.87% and Sensex up 0.96% last week",
+    "FIIs net sold Rs 1,592.96 crore",
+    "DIIs net bought Rs 22,785.95 crore"
+   ],
+   "source": "Goodreturns",
+   "url": "https://www.goodreturns.in/news/indian-stock-market-outlook-next-week-14-18-december-2026-sensex-nifty-likely-to-trade-rangebound-fi-1553503.html"
+  },
+  {
+   "id": "tech-sim-binding-rule",
+   "cat": "tech",
+   "title": "Bound to the SIM",
+   "headline": "Messaging apps such as WhatsApp and Telegram must tie new accounts to an active SIM from January 1, says DoT",
+   "sub": "Existing accounts will move to SIM binding in stages, and web versions still work through a linked phone",
+   "dek": "New rules aim to keep numbers tied to real phones",
+   "body": [
+    "The Department of Telecommunications said on Saturday that messaging apps must enforce SIM binding, linking an account to the SIM card in the user's phone. From January 1, 2027, new accounts may only be created with SIM binding. The department says the rules aim to stop cybercriminals from registering an account with a SIM and then using the number without it.",
+    "Accounts that exist on December 31 will be moved to SIM binding automatically and in stages. Users on dual-SIM phones, on devices without a SIM or with a different SIM may get in-app prompts. If verification fails, apps may impose phased limits and then log the account out after notice. Web and desktop versions keep working once linked to the phone."
+   ],
+   "points": [
+    "Applies to new accounts from January 1, 2027",
+    "Existing accounts to be bound in a graded manner",
+    "Laptops and desktops need no SIM of their own"
+   ],
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/india-news/whatsapp-telegram-to-enforce-sim-binding-for-new-accounts-from-jan-1-dot-126121200831_1.html"
+  },
+  {
+   "id": "tech-openai-revenue-shortfall",
+   "cat": "tech",
+   "title": "Short of Target",
+   "headline": "OpenAI missed a quarterly business revenue goal by 42%, according to a Wall Street Journal report",
+   "sub": "Annualised revenue reached $50 billion in November, about 20% below plan, the report says",
+   "dek": "Even the fastest growers have targets to answer to",
+   "body": [
+    "OpenAI fell 42% short of its fourth-quarter revenue goal for business products, the Wall Street Journal reported on Friday, citing figures it had seen and people familiar with the matter. Revenue was flat over the two months to November, and annualised revenue for November was $50 billion, about 20% below target. Advertising revenue also trailed its goal by about 20%.",
+    "OpenAI released GPT-6.3 Astra on December 11 after its November model drew criticism. Executives reportedly told investors that revenue should improve with new sources, including a chip developed with Broadcom and a personal device. The company shifted its focus toward business products in March, dropping its Sora video app."
+   ],
+   "points": [
+    "Q4 business revenue goal missed by 42%",
+    "November annualised revenue of $50 billion",
+    "Ad revenue about 20% short of target"
+   ],
+   "source": "Gizmodo (citing WSJ)",
+   "url": "https://gizmodo.com/openai-has-reportedly-had-a-bad-couple-months-business-wise-2000852109"
+  },
+  {
+   "id": "science-cats-oxytocin",
+   "cat": "science",
+   "title": "Purr Chemistry",
+   "headline": "Cats and their owners show linked hormone levels, with more time close together tied to lower owner stress",
+   "sub": "A Kyoto University study tracked 29 cats and 19 owners for a month using urine samples and collar sensors",
+   "dek": "A small study with a warm, if tentative, finding",
+   "body": [
+    "Researchers led by Saho Takagi at Kyoto University measured oxytocin and cortisol in urine samples from 29 cats and their 19 owners over a month of normal life, publishing the results in iScience. Bluetooth tags on the cats' collars logged how long they spent near their owners, while the owners filled in mood questionnaires.",
+    "Owners with higher oxytocin tended to have cats with higher levels too, and higher oxytocin in cats went with lower cortisol and fewer negative feelings in owners. Time spent close together mattered more than years of ownership. The authors note the sample was small and the links are correlations, not proof of cause."
+   ],
+   "points": [
+    "29 cats and 19 owners studied over one month",
+    "Time together mattered more than length of ownership",
+    "Findings are correlations from a small sample"
+   ],
+   "source": "Euronews",
+   "url": "https://euronews.com/2026/12/13/study-finds-hormonal-link-between-cats-and-owners-and-their-stress-levels"
+  },
+  {
+   "id": "health-ohio-measles-death",
+   "cat": "health",
+   "title": "Measles in Ohio",
+   "headline": "An unvaccinated 17-year-old dies of measles in Ohio, the state's first such death of a resident in decades",
+   "sub": "Ohio has logged 495 measles cases this year, nearing its 1990 total, health officials say",
+   "dek": "A year of rising cases brings its hardest news",
+   "body": [
+    "The Ohio Department of Health said an unvaccinated 17-year-old from Wayne County has died of measles, the first measles-related death of an Ohio resident in decades. The state had recorded 495 cases and 50 hospitalisations this year as of December 10, approaching the 549 cases logged in 1990.",
+    "Dr Bruce Vanderhoff of the Ohio Department of Health called the death a tragedy and said the department's thoughts were with the family. Governor Mike DeWine said he was very sad about the loss and urged parents to talk with their paediatricians about vaccines."
+   ],
+   "points": [
+    "Patient was 17, unvaccinated and from Wayne County",
+    "495 cases and 50 hospitalisations as of December 10",
+    "Ohio recorded 549 cases in 1990"
+   ],
+   "source": "ABC6 (WSYX)",
+   "url": "https://abc6onyourside.com/newsletter-daily/unvaccinated-teen-dies-in-ohios-first-measles-related-death-in-decades"
+  },
+  {
+   "id": "health-telangana-nipah-pause",
+   "cat": "health",
+   "title": "No New Nipah",
+   "headline": "Telangana reports no fresh Nipah case as all 75 samples tested on Sunday come back negative",
+   "sub": "The tally stays at seven cases and five deaths, with 579 people in quarantine or isolation",
+   "dek": "One calm day in a long watch",
+   "body": [
+    "Telangana reported no new Nipah infection on Sunday, with all 75 samples tested that day returning negative. Of 382 samples tested so far, seven have been positive, and the death toll remains five. Officials say 299 people are in home quarantine and 280 are in hospital isolation.",
+    "Health teams are running intensive monitoring, testing and contact tracing in Jagtial district, where the first cases emerged, along with fever surveys in nearby villages. The sale of fruit bitten by bats is barred, 33 bats have been sampled, and toddy collection and sale are temporarily banned in Jagtial and Karimnagar districts."
+   ],
+   "points": [
+    "382 samples tested, seven positive",
+    "Five deaths so far, none new on Sunday",
+    "Temporary toddy ban in Jagtial and Karimnagar"
+   ],
+   "source": "ThePrint (PTI)",
+   "url": "https://theprint.in/india/no-fresh-nipah-case-in-telangana-75-samples-test-negative/3125580/"
+  },
+  {
+   "id": "sports-sri-lanka-stun-india",
+   "cat": "sports",
+   "title": "Tons in Vain",
+   "headline": "Sri Lanka chase 341 to beat India by six wickets in Visakhapatnam despite centuries from Kohli and Rohit",
+   "sub": "Kusal Mendis and Pavan Rathnayake add 242 for the third wicket to give the visitors a 1-0 series lead",
+   "dek": "Big runs, and an even bigger chase",
+   "body": [
+    "Sri Lanka beat India by six wickets with 47 balls to spare in the first one-day international in Visakhapatnam on Sunday, going 1-0 up in the three-match series. India were bowled out for 340 after Virat Kohli hit 136 off 96 balls and Rohit Sharma made 106. The hosts were 234 for 1 but added only 106 runs in their final 18 overs.",
+    "Gurnoor Brar removed both openers to leave Sri Lanka at 51 for 2, but Kusal Mendis, with 123 off 95 balls, and Pavan Rathnayake, with 119 off 87, put on 242, the second-highest ODI partnership against India. The defeat ended India's run of six straight home ODI wins over Sri Lanka since 2017."
+   ],
+   "points": [
+    "Kohli 136 off 96 balls; Rohit 106 off 108",
+    "Mendis and Rathnayake added 242 for the third wicket",
+    "Next games: Bengaluru on December 16, Ahmedabad on December 19"
+   ],
+   "source": "India TV",
+   "url": "https://www.indiatvnews.com/sports/cricket/virat-kohli-and-rohit-sharma-s-historic-streak-ends-as-sri-lanka-crush-india-in-first-odi-2026-12-13-1061775"
+  },
+  {
+   "id": "sports-perth-test-drawn",
+   "cat": "sports",
+   "title": "Holding the Fort",
+   "headline": "Carey and Cummins bat out the final day as Australia draw the first Test against New Zealand in Perth",
+   "sub": "Will O'Rourke took five wickets, but Australia closed on 307 for 6 to secure the draw",
+   "dek": "Patience, not power, saves the day",
+   "body": [
+    "Australia held on for a draw in the first Test against New Zealand in Perth on Sunday, closing their second innings on 307 for 6. Resuming on 185 for 4, they lost Cameron Green for 48 before Alex Carey and Pat Cummins dug in for a long stand, with Carey reaching an unbeaten half-century.",
+    "New Zealand had taken a 101-run first-innings lead after making 480 in reply to Australia's 379. Fast bowler Will O'Rourke claimed five wickets in the second innings, his third five-wicket haul in Tests, but the visitors never got the chance to bat again as time ran out."
+   ],
+   "points": [
+    "Australia 379 and 307 for 6; New Zealand 480",
+    "O'Rourke's third five-wicket haul in Tests",
+    "Cameron Green fell for 48 on the final day"
+   ],
+   "source": "VAVEL",
+   "url": "https://www.vavel.com/en/cricket/2026/12/13/1283469-australia-vs-new-zealand-1st-test-day-5-live-black-caps-cricket-scorecard-wickets-and-updates.html"
+  },
+  {
+   "id": "sports-arsenal-end-drought",
+   "cat": "sports",
+   "title": "Back to Winning",
+   "headline": "Arsenal beat Bournemouth 4-1 to end a six-game winless run and go six points clear at the top",
+   "sub": "Martin Odegaard scored twice and Kai Havertz converted a penalty as the leaders pulled away from City",
+   "dek": "The leaders rediscover their stride",
+   "body": [
+    "Arsenal ended a six-match winless run with a 4-1 home win over Bournemouth on Sunday, their first victory in any competition since November 7. Kai Havertz scored from the penalty spot in the ninth minute and Martin Odegaard struck twice, once from a penalty. James Hill replied for Bournemouth in the first half.",
+    "The result lifts Arsenal six points clear of second-placed Manchester City, who were held 3-3 by Chelsea on Saturday, after the Gunners had drawn four straight league games. Brighton climbed to third by beating Everton 2-1, ending their own winless run, while Sunderland and Nottingham Forest drew 2-2."
+   ],
+   "points": [
+    "Arsenal's first win since November 7",
+    "Lead over Manchester City now six points",
+    "Brighton move third after a 2-1 win over Everton"
+   ],
+   "source": "AP (via WSLS)",
+   "url": "https://www.wsls.com/sports/2026/12/13/arsenal-ends-winless-run-and-extends-lead-at-the-top-of-the-premier-league-to-6-points/"
+  },
+  {
+   "id": "culture-iffk-padayaatra-row",
+   "cat": "culture",
+   "title": "Chaos at Tagore",
+   "headline": "Premiere of Adoor and Mammootty's Padayaatra at IFFK is marred by entry chaos and a delayed start",
+   "sub": "Adoor Gopalakrishnan called some delegates unqualified, and the academy promises an extra screening",
+   "dek": "A long-awaited reunion meets a crowded doorway",
+   "body": [
+    "The International Film Festival of Kerala premiere of Padayaatra, which reunites director Adoor Gopalakrishnan with Mammootty after 32 years, began about 45 minutes late at Thiruvananthapuram's Tagore Theatre on Saturday. Delegates had started queuing from 1 pm, but only a limited number were let in, and those turned away protested outside.",
+    "Kerala State Chalachithra Academy vice-chairperson Priyanka Nair alleged that the projector's power had been switched off and a surveillance camera tampered with, and promised an extra screening. Adoor described some delegates as unqualified, citing disruptive behaviour, and called for stricter pass criteria. Mammootty plays a doctor who leaves a thriving career to run a clinic for a tribal community."
+   ],
+   "points": [
+    "Screening started about 45 minutes late",
+    "Adoor and K V Mohankumar wrote the script",
+    "Mammootty Kampany produced the film"
+   ],
+   "source": "Onmanorama",
+   "url": "https://www.onmanorama.com/entertainment/entertainment-news/2026/12/12/adoor-slams-iffk-delegates-as-unqualified-after-padayaatra-screening-controversy.html"
+  }
+ ],
+ "briefs": [
+  {
+   "cat": "world",
+   "text": "Iran's Revolutionary Guards said five tankers hit mines in the Strait of Hormuz within 24 hours; US Central Command denied the claim.",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
+  },
+  {
+   "cat": "world",
+   "text": "Yemen's state-run Saba agency said Houthi shelling and sniper fire in Taiz killed two children and injured 17 civilians.",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
+  },
+  {
+   "cat": "world",
+   "text": "Belgium's government stays on as caretaker; early elections would need an absolute majority in parliament to back dissolution.",
+   "url": "https://english.news.cn/20261213/fb3b96bde7ec451282f9f8c7cb459660/c.html"
+  },
+  {
+   "cat": "india",
+   "text": "The CBI arrested three people over an AI-enabled cyberattack that cost a fintech firm over Rs 26 crore, after searches in nine states.",
+   "url": "https://theheadandtale.com/fintech-news/cbi-arrests-three-in-ai-enabled-cyberattack-on-fintech-firm/"
+  },
+  {
+   "cat": "business",
+   "text": "Polymarket traders put the odds of a quarter-point Fed rate hike on January 27 at 77%, up from 53% a week earlier.",
+   "url": "https://unusualwhales.com/news/week-ahead-november-ppi-retail-sales-fed-hike-odds-oracle-micron-2026-12-13"
+  },
+  {
+   "cat": "health",
+   "text": "Ho Chi Minh City logged 2,317 dengue cases in week 48, an unusual year-end surge that lifts its 2026 total to 53,872.",
+   "url": "https://en.vietnamplus.vn/ho-chi-minh-citys-dengue-cases-top-2300-a-week-in-unusual-year-end-surge-post357105.vnp"
+  },
+  {
+   "cat": "science",
+   "text": "NASA's Roman Space Telescope produced a billion-pixel image of the Carina Nebula showing more than 2 million stars.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm"
+  }
+ ]
+}
