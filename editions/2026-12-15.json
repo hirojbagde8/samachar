@@ -1,0 +1,467 @@
+{
+ "date": "2026-12-15",
+ "edition": 13,
+ "updated": "2026-12-15T05:51:00+05:30",
+ "stories": [
+  {
+   "id": "india-us-interim-trade-deal",
+   "cat": "india",
+   "title": "The Doral Handshake",
+   "headline": "India and the US conclude talks on an interim trade deal as Modi and Trump meet on the G20 sidelines",
+   "sub": "Goyal and Greer signed at Doral; both sides must still finish internal steps before the pact takes effect",
+   "dek": "A long negotiation reaches its first landing",
+   "body": [
+    "India and the United States said on Monday they had reached a substantial conclusion of negotiations on an interim bilateral trade agreement, the first part of a wider pact. Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer signed at Trump National Doral as Prime Minister Narendra Modi and President Donald Trump looked on during their meeting on the sidelines of the G20 summit.",
+    "The joint statement says each side will now begin internal processes to prepare the agreement for signature and entry into force. Indian exports such as textiles, leather, gems, pharmaceuticals and smartphones keep concessional duties, while India shields sensitive farm imports including dairy, cereals and GM foods. Trump valued the deal at over $500 billion; Goyal called it a big win."
+   ],
+   "points": [
+    "Negotiations were launched by Modi and Trump on February 13, 2025",
+    "India's exports to the US were worth $86.35 billion in 2024",
+    "Indian farm exports worth $1.8 billion get preferential duty treatment"
+   ],
+   "source": "The Tribune (ANI)",
+   "url": "https://tribuneindia.com/news/bilateral-trade-agreement/deal-about-jobs-exports-investment-innovation-piyush-goyal-hails-signing-of-landmark-india-us-trade-deal-calls-it-historic-big-win"
+  },
+  {
+   "id": "world-g20-christmas-truce",
+   "cat": "world",
+   "title": "A Truce for Christmas",
+   "headline": "Trump opens the G20 in Florida by announcing a Russia-Ukraine ceasefire over December 24 to 26",
+   "sub": "Putin, speaking by video, thanked Trump; Zelenskyy, who was not invited, had backed holiday truce ideas",
+   "dek": "Talk of peace at a summit with an empty chair",
+   "body": [
+    "US President Donald Trump opened the G20 leaders' summit at his Doral resort near Miami on Monday by announcing that Russia and Ukraine had agreed to a ceasefire covering December 24, 25 and 26. On Friday he had announced holiday pauses for Orthodox Christmas and New Year's Eve. Vladimir Putin, addressing the summit by video, thanked Trump for his contribution.",
+    "Putin said Ukraine was ready but added that its authorities must confirm their legitimacy. Volodymyr Zelenskyy, who was not invited, had not commented on Monday's announcement, though he said over the weekend that Ukraine would support holiday ceasefire proposals. EU Commission President Ursula von der Leyen urged Putin to end the war now. Trump is due to dine with Xi Jinping on Tuesday."
+   ],
+   "points": [
+    "The summit runs December 14-15 at Trump National Doral",
+    "The US-China trade truce expires on January 10",
+    "South Africa, a G20 member, was not invited"
+   ],
+   "source": "ABC News",
+   "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178"
+  },
+  {
+   "id": "world-gansu-earthquake",
+   "cat": "world",
+   "title": "Cold Ground, Gansu",
+   "headline": "Shallow earthquake in China's Gansu province kills 62 and injures at least 121 in freezing weather",
+   "sub": "Rescuers say searches are largely complete as Xi, at the G20 in Miami, orders survivors kept warm",
+   "dek": "A dawn tremor in the hills of the northwest",
+   "body": [
+    "A magnitude 5.4 earthquake, as measured by the US Geological Survey, struck Huining County in northwestern China's Gansu province at 5:13 a.m. local time on Monday. State media said 62 people were killed, 60 in Gansu and two in neighbouring Ningxia, and at least 121 were injured. The shallow quake hit a rural, mountainous area in bitter cold.",
+    "By Monday evening officials said two rounds of searches were complete. Crews had rescued 73 people, evacuated 455 and searched more than 1,000 homes, with over 900 rescuers deployed. Authorities sent winter tents, stoves and heavy coats. President Xi Jinping, attending the G20 in Miami, ordered thorough rescue work. Local officials restricted filming, livestreaming and drone flights."
+   ],
+   "points": [
+    "The epicentre was about 45 miles east-northeast of Dingxi",
+    "116 of the injured are in Gansu and five in Ningxia",
+    "Rescue teams used 202 vehicles and 26 dogs"
+   ],
+   "source": "The Weather Channel",
+   "url": "https://weather.com/2026/12/14/news/china-deadly-earthquake-gansu-province-huining"
+  },
+  {
+   "id": "world-israel-oct7-inquiry",
+   "cat": "world",
+   "title": "The Inquiry Begins",
+   "headline": "Israel's cabinet under Gadi Eisenkot approves a state commission of inquiry into the October 7 attack",
+   "sub": "The panel will examine the years from 2014 to 2026, with interim findings due within a year",
+   "dek": "Three years on, an official reckoning is set in motion",
+   "body": [
+    "Israel's new cabinet led by Prime Minister Gadi Eisenkot approved on Monday a state commission of inquiry into the Hamas attack of October 7, 2023, a step Benjamin Netanyahu's government had declined to take. The five-member commission will be chosen after consultation with Supreme Court President Isaac Amit, with interim findings due within a year and full findings within two.",
+    "Its mandate runs from the end of the 2014 Gaza operation to January 2026, when the last hostage's body was returned, and it will also give a view on the 2005 disengagement and the 2007 Hamas takeover of Gaza. Netanyahu had argued a state commission would be biased against him. Foreign Minister Yair Lapid said the inquiry came late but was happening now."
+   ],
+   "points": [
+    "Approved by the cabinet on December 14, 2026",
+    "Five members, chosen after consulting the Supreme Court president",
+    "Former chief justice Esther Hayut is reportedly the expected chair"
+   ],
+   "source": "The Times of Israel",
+   "url": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre/"
+  },
+  {
+   "id": "world-uk-fsb-cyberattack",
+   "cat": "world",
+   "title": "Wires Under Watch",
+   "headline": "Britain says Russia's FSB almost certainly carried out a June cyberattack on its energy sector",
+   "sub": "London sanctions the FSB's Centre 16 unit; the Kremlin rejects the accusation as baseless",
+   "dek": "A quiet intrusion becomes a public accusation",
+   "body": [
+    "The office of British Prime Minister Andy Burnham said on Monday that Russia's Federal Security Service had almost certainly carried out an offensive cyberattack on a target in Britain's energy sector in June. The government blamed the FSB's Centre 16 unit, described the impact as limited and said energy supplies were never at risk. It also imposed sanctions on the unit.",
+    "Officials briefed energy company chief executives on protecting their systems. Burnham said Russian aggression did not stop at Ukraine's borders and that state-backed attacks on critical infrastructure would not be tolerated. Kremlin spokesman Dmitry Peskov firmly rejected the claims as baseless. The same unit has been linked to a cyber operation against Poland's energy grid in December 2025."
+   ],
+   "points": [
+    "The attack took place in June",
+    "The UK sanctioned FSB Centre 16",
+    "The finding was announced as G20 leaders gathered in Miami"
+   ],
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/14/uk-blames-russias-fsb-for-first-known-state-cyberattack-on-its-energy-sector"
+  },
+  {
+   "id": "world-paul-martin-dies",
+   "cat": "world",
+   "title": "Father of the G20",
+   "headline": "Paul Martin, Canada's 21st prime minister and a driving force behind the G20, dies at 88",
+   "sub": "As finance minister he erased the federal deficit before leading the country from 2003 to 2006",
+   "dek": "A budget-balancer who left a global table behind",
+   "body": [
+    "Paul Martin, Canada's 21st prime minister, has died at 88, his family said. Before taking the top job he was finance minister under Jean Chretien, eliminating the federal deficit and delivering five straight surpluses; his 1995 budget cut programme spending by 8.8% over two years. Prime Minister Mark Carney said Martin was the driving force behind the G20's creation and its first chair.",
+    "Martin won the Liberal leadership and succeeded Chretien in late 2003, serving two years and 56 days before his government lost the January 2006 election to Stephen Harper's Conservatives. He backed the Kelowna Accord, agreements with provinces and Indigenous nations to improve education, jobs and living conditions. He leaves behind Sheila, his wife of 61 years."
+   ],
+   "points": [
+    "Prime minister for two years and 56 days",
+    "Delivered five consecutive surpluses as finance minister",
+    "His death comes as G20 leaders meet in Miami"
+   ],
+   "source": "The Conversation (Yahoo News Canada)",
+   "url": "https://ca.news.yahoo.com/paul-martin-canada-21st-prime-000006723.html"
+  },
+  {
+   "id": "india-chinakuri-mine-blast",
+   "cat": "india",
+   "title": "Deep in Chinakuri",
+   "headline": "Two dead and dozens feared trapped after an explosion at a coal mine near Asansol in West Bengal",
+   "sub": "Toxic gases slow rescuers at Chinakuri No. 3 colliery as police arrest two officials of the operator",
+   "dek": "Rescue crews inch forward through gas and dark",
+   "body": [
+    "An explosion on Sunday evening at the Chinakuri No. 3 colliery near Kulti, in West Bengal's Paschim Bardhaman district, killed at least two workers and left dozens trapped underground. Estimates of those trapped range from 51, given by Eastern Coalfields and a state minister, to 57, the figure Chief Minister Suvendu Adhikari gave the Assembly. Five workers were brought out on Sunday night; two later died.",
+    "More than 22 hours after the blast, rescuers had yet to reach the core area as carbon monoxide and methane slowed their progress. A team from Nagpur was airlifted by the Air Force and the coal ministry set up an expert committee. Police arrested a director and an employee of the private operator, Innovative Mining Project. Prohibitory orders were imposed after relatives confronted police."
+   ],
+   "points": [
+    "Up to 58 workers were inside, the district magistrate said ECL reported",
+    "Rescuers had reached the 13th pillar by Monday afternoon",
+    "Three rescued workers were taken to hospital, two to the ICU"
+   ],
+   "source": "National Herald",
+   "url": "https://www.nationalheraldindia.com/national/bengal-chinakuri-coal-mine-blast-asansol-kulti-lathicharge-workers-trapped"
+  },
+  {
+   "id": "india-indigo-azure-outage",
+   "cat": "india",
+   "title": "Grounded by the Cloud",
+   "headline": "IndiGo cancels 287 flights after a Microsoft Azure outage knocks out its check-in systems overnight",
+   "sub": "More than 51,000 passengers were affected; the aviation ministry expected operations to normalise by evening",
+   "dek": "One server fault, thousands of missed connections",
+   "body": [
+    "A Microsoft Azure outage that began around midnight on Sunday knocked out IndiGo's check-in systems across India for about six hours. The airline switched to a backup system by 12:30 a.m., and the civil aviation ministry said services were restored around 6 a.m. Of the 2,253 flights IndiGo had scheduled on Monday, 287 were cancelled, about 12% of the day's schedule.",
+    "The ministry said 51,264 passengers were affected, of whom 31,134 were rebooked and 3,497 opted for refunds. Civil Aviation Minister K Rammohan Naidu said the cancellations were made proactively to limit inconvenience. The ministry said it did not expect further significant cancellations and would make sure refunds were processed quickly."
+   ],
+   "points": [
+    "458 flights had departed when the figures were given",
+    "Backup check-in was running by 12:30 a.m.",
+    "Systems were stable by 6:30 a.m., the ministry said"
+   ],
+   "source": "Deccan Herald",
+   "url": "https://www.deccanherald.com/india/51000-passengers-hit-by-indigo-cancellations-operations-may-normalise-by-late-evening-says-ministry-4253473"
+  },
+  {
+   "id": "india-sailors-missing-oman",
+   "cat": "india",
+   "title": "Fire Off Khasab",
+   "headline": "Two Indian sailors missing and three injured after a livestock vessel is struck off Khasab in Oman",
+   "sub": "India's foreign ministry calls attacks on merchant ships condemnable and urges free navigation",
+   "dek": "Hormuz's dangers reach the dhows of Kutch",
+   "body": [
+    "Two Indian seafarers are missing after the Emirates 5, a wooden Dubai-registered dhow carrying sheep and goats from Somalia to the UAE, was struck on December 13 near Khasab, Oman, in the Strait of Hormuz. Indications were that a missile hit the vessel. All 11 crew members were Indian; six were recovered unhurt and three were taken to hospital in Oman with burns.",
+    "Local fishermen helped bring the crew ashore. India's Ministry of External Affairs called the strikes condemnable and repeated its call for attacks on commercial ships to end and for free navigation and commerce to resume. The incident follows a strike the previous week on the Indian-flagged tanker Desh Viraat, whose 33 Indian crew were unhurt."
+   ],
+   "points": [
+    "The vessel was sailing from Somalia to the UAE",
+    "11 Indian crew: six safe, three injured, two missing",
+    "No attacker has been officially confirmed"
+   ],
+   "source": "The Maritime Executive",
+   "url": "https://maritime-executive.com/article/two-indian-seafarers-missing-after-iran-attacks-dhow-carrying-livestock"
+  },
+  {
+   "id": "business-wpi-november",
+   "cat": "business",
+   "title": "Prices Ease a Notch",
+   "headline": "India's wholesale inflation eases to 11.92% in November from 12.29% as food and fuel prices cool",
+   "sub": "Fuel and power inflation stays above 31% while non-food items climb to 13.85%",
+   "dek": "A small step down from a steep height",
+   "body": [
+    "Wholesale price inflation in India slowed to 11.92% in November from 12.29% in October, Commerce and Industry Ministry data showed on Monday. Inflation in food articles eased to 7.81% from 8.26%, fuel and power fell to 31.22% from 32.84%, and manufactured products slowed to 9.05% from 9.54%, helped by softer food and fuel prices.",
+    "Not every group cooled. Inflation in non-food items rose to 13.85% from 11.69%, and essential goods edged up to 9.35% from 9.24%. Industry body PHDCCI called the moderation encouraging but said input costs remained high, pointing to November inflation of 17.02% in chemicals and 16.61% in basic metals."
+   ],
+   "points": [
+    "Minerals inflation eased to 11.90% from 12.64%",
+    "Rubber and plastics inflation was 14.23%",
+    "Textiles inflation was 13.87%"
+   ],
+   "source": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/business/wpi-inflation-declines-to-11-92-in-november-as-food-fuel-price-pressures-ease/"
+  },
+  {
+   "id": "business-japan-tankan",
+   "cat": "business",
+   "title": "Tokyo's Bright Mood",
+   "headline": "Japan's big manufacturers grow more upbeat as the Bank of Japan's Tankan index climbs to a series high",
+   "sub": "The large-manufacturer reading rises to 27 from 24, days before the central bank's policy meeting",
+   "dek": "Confidence climbs as a rate decision looms",
+   "body": [
+    "Sentiment among Japan's large manufacturers rose to 27 in the Bank of Japan's December Tankan survey, up from 24 in September and the highest since at least March 2004, when the series begins. It was the seventh straight quarterly rise. The mood among large non-manufacturers edged up to 36 from 35.",
+    "Firms expect conditions to soften, forecasting readings of 23 for manufacturers and 31 for non-manufacturers in March 2027. The survey comes ahead of the central bank's two-day policy meeting ending on Friday, December 18, with the policy rate at 1.25%. The manufacturers' index has now stayed above zero for 24 straight quarters."
+   ],
+   "points": [
+    "Large manufacturers: 27, up from 24",
+    "Large non-manufacturers: 36, up from 35",
+    "The BOJ policy rate stands at 1.25%"
+   ],
+   "source": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/japan-tankan-large-manufacturers-december-2026/"
+  },
+  {
+   "id": "tech-cloudflare-cpu-deal",
+   "cat": "tech",
+   "title": "CPUs for the Agents",
+   "headline": "Cloudflare signs a seven-year deal worth over $8.6 billion to supply computing to an unnamed AI company",
+   "sub": "The contract centres on CPUs rather than GPUs, betting that AI agents run on general-purpose chips",
+   "dek": "A bet that the agents will need ordinary engines",
+   "body": [
+    "Cloudflare has signed a seven-year agreement worth more than $8.6 billion with a leading US-based AI company it did not name. The deal pairs a $7.9 billion contract for CPU computing infrastructure with over $750 million in cloud services. It is the first time Cloudflare has dedicated hardware capacity to a single customer, and averages over $1.2 billion a year.",
+    "About 45% of the capacity is due by the end of June 2027 and the rest by the end of 2027, with roughly $2.3 billion in capital spending funded from cash. Cloudflare nudged its 2026 revenue forecast up to about $2.99 billion and warned in a filing that much of its future revenue will depend on this one customer. Its shares rose after hours."
+   ],
+   "points": [
+    "$7.9 billion for CPU infrastructure plus over $750 million in services",
+    "Yearly value equals about 40% of expected 2026 revenue",
+    "Cloudflare expects agents to outnumber humans online within five years"
+   ],
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/cloudflare-8-6b-cpu-deal-unnamed-ai-company"
+  },
+  {
+   "id": "tech-korea-public-ai",
+   "cat": "tech",
+   "title": "AI for Everyone",
+   "headline": "South Korea launches a free public AI assistant built on homegrown models with SK Telecom, KT and Kakao",
+   "sub": "From 10 a.m. on Tuesday anyone in the country can use it to book trains, check benefits and more",
+   "dek": "A state-backed helper arrives in every pocket",
+   "body": [
+    "South Korea's free public AI assistant, called AI for Everyone, goes live at 10 a.m. on Tuesday, December 15. Led by the Ministry of Science and ICT and built on a homegrown AI model, it is delivered by SK Telecom, KT and Kakao through their own services, including SKT's A.Dot All and a service inside KakaoTalk, with 51 companies taking part.",
+    "Users can book and pay for KTX train tickets, check government support programmes and pension records, search property listings and get help filling in Korean documents. Vouchers cover specialised help such as mock job interviews and small-business tax filing. President Lee Jae Myung said the service would be a smart assistant that anyone can easily use."
+   ],
+   "points": [
+    "Launches at 10 a.m. KST on December 15",
+    "51 companies take part across three consortiums",
+    "Government support for each firm will depend on public choice"
+   ],
+   "source": "The Financial News",
+   "url": "https://en.fnnews.com/news/202612141840096303"
+  },
+  {
+   "id": "science-egg-cohesin",
+   "cat": "science",
+   "title": "The Waiting Eggs",
+   "headline": "Chromosomes in dormant human eggs begin losing their grip years before ovulation, Edinburgh study finds",
+   "sub": "A decline in the protein complex cohesin may help explain why fertility falls with age",
+   "dek": "Ageing begins long before an egg is released",
+   "body": [
+    "Researchers at the University of Edinburgh report that chromosomes in dormant eggs become less tightly held together with age, alongside a fall in cohesin, the protein complex that keeps chromosomes connected. In ovarian tissue donated by patients, a cohesin marker was about six times lower in women aged 27 to 32 than in girls aged 3 to 9.",
+    "Mice showed a similar, roughly twofold drop between 3 and 12 months of age. The study, published in Current Biology, suggests such changes could contribute to chromosome errors linked to miscarriage, infertility and Down's syndrome, though exactly how still needs more research. The team says understanding how cohesin is maintained might one day help slow egg ageing."
+   ],
+   "points": [
+    "Changes were detectable between women in their twenties and thirties",
+    "Eggs can stay dormant in primordial follicles for decades",
+    "Published in the journal Current Biology"
+   ],
+   "source": "News-Medical",
+   "url": "https://www.news-medical.net/news/20261214/Age-related-chromosome-changes-in-human-eggs-may-drive-fertility-decline.aspx"
+  },
+  {
+   "id": "science-tibet-volcanoes",
+   "cat": "science",
+   "title": "When Tibet Breathed",
+   "headline": "Silica-rich volcanoes in southern Tibet helped power Earth's warmest spell of the past 65 million years",
+   "sub": "Magma baking carbonate rocks released extra CO2 during a peak burst 52 to 50 million years ago",
+   "dek": "Ancient fire beneath the roof of the world",
+   "body": [
+    "A study in National Science Review links the Linzizong volcanic belt, which runs about 1,500 km across southern Tibet, to the Early Eocene Climatic Optimum, the warmest interval of the past 65 million years. The system erupted from about 70 to 50 million years ago, with an intense pulse between 52 and 50 million years ago that matched peak warmth.",
+    "Led by the Chinese Academy of Sciences' Institute of Geology and Geophysics, the team found that besides gas from the magma, carbonate rocks heated by it released extra CO2. Modelling needed about 6 trillion moles of added carbon a year to match the era's climate, more than southern Tibet alone could supply but within the wider arc's capacity."
+   ],
+   "points": [
+    "Up to 277,000 cubic km of volcanic material erupted",
+    "Methods included zircon dating and carbon-cycle modelling",
+    "Silica-rich systems have drawn less study than basalt provinces"
+   ],
+   "source": "BrightSurf",
+   "url": "https://www.brightsurf.com/news/LMJYN4VL/tibets-ancient-silica-volcanoes-released-vast-co2-and-helped-drive-earths-warmest-climate-of-the-past-65-million-years.html"
+  },
+  {
+   "id": "health-gut-brain-aging",
+   "cat": "health",
+   "title": "Gut Feelings, Aged",
+   "headline": "Two molecules made by gut microbes may play a part in brain ageing, a Stanford-led study in mice suggests",
+   "sub": "TMAO and GDCA rise in the blood with age and altered brain cells in lab tests and in mice",
+   "dek": "What the gut makes, the brain may feel",
+   "body": [
+    "A Stanford Medicine-led study published on December 14 in Nature Microbiology searched large human datasets and found 30 blood molecules that rise with age and are made wholly or partly by gut microbes. After testing them on lab-grown human brain blood-vessel cells, the team injected four top candidates into mice and singled out two: TMAO and the bile acid GDCA.",
+    "In mice, TMAO disrupted energy production in brain cells, while GDCA made genes harder to read, and male mice given it orally were less active. Both molecules have been reported at higher levels in people with Alzheimer's or Parkinson's, but that link is correlational and the brain effects were shown only in mice."
+   ],
+   "points": [
+    "Senior author is Ami Bhatt of Stanford",
+    "Microbes make TMAO from a compound found in red meat",
+    "Female mice were unaffected by oral GDCA"
+   ],
+   "source": "Stanford Medicine",
+   "url": "https://med.stanford.edu/news/all-news/2026/12/is-your-gut-aging-your-brain--stanford-medicine-led-study-links-.html"
+  },
+  {
+   "id": "health-kenya-ebola-countdown",
+   "cat": "health",
+   "title": "Seven Days to Clear",
+   "headline": "Kenya enters the final week of its Ebola countdown and could be declared free of the disease on December 23",
+   "sub": "The country recorded nine cases and two deaths, with no community spread, health officials say",
+   "dek": "A careful count toward the all-clear",
+   "body": [
+    "Kenya is in the last week of a 42-day countdown and will be declared free of Ebola on December 23 if no new infections emerge, health officials said. The country confirmed its first case of the Bundibugyo strain on October 6, in a man who had travelled from Congo through Uganda, and recorded nine confirmed cases, two deaths and seven recoveries.",
+    "The last patient left hospital on November 11. Health Cabinet Secretary Aden Duale said no one is under treatment or in quarantine, and that all cases were linked to the first patient. Surveillance has been stepped up at airports, borders, hospitals and in communities, and officials expect the declaration to ease travel restrictions and help tourism."
+   ],
+   "points": [
+    "The countdown began on November 12",
+    "42 days is twice the longest incubation period",
+    "The two deaths were the first patient and a relative"
+   ],
+   "source": "The Star (Kenya)",
+   "url": "https://www.the-star.co.ke/news/2026-12-14-kenya-enters-final-week-of-ebola-virus-countdown"
+  },
+  {
+   "id": "sports-hull-beat-spurs",
+   "cat": "sports",
+   "title": "Tigers Climb to Sixth",
+   "headline": "Hull City beat Tottenham 2-0 at home to climb to sixth in the Premier League",
+   "sub": "A Kinsky own goal and an Oli McBurnie penalty settle it inside 21 minutes on Monday night",
+   "dek": "An early double, then a long defence",
+   "body": [
+    "Hull City beat Tottenham Hotspur 2-0 at the MKM Stadium on Monday night to rise to sixth in the Premier League, two points off the top four. Spurs goalkeeper Antonin Kinsky palmed Matt Crooks' cross into his own net in the 10th minute, and Oli McBurnie scored a 21st-minute penalty after Mohammed Kudus handled at a corner.",
+    "Tottenham had 80% of the ball and 21 shots but failed to put one on target in the first half, ending a four-game unbeaten run and dropping to 12th. Hull remain unbeaten at home this season. McBurnie went off injured early in the second half and is due to have a scan."
+   ],
+   "points": [
+    "Hull are unbeaten at home this season",
+    "Konstantinos Tzolakis made a late save from Micky van de Ven",
+    "Spurs were without Jan Paul van Hecke and Sandro Tonali"
+   ],
+   "source": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13623680/hull-city-2-0-tottenham-spurs-errors-gift-tigers-win-to-move-up-to-sixth-in-the-premier-league"
+  },
+  {
+   "id": "sports-man-utd-19th",
+   "cat": "sports",
+   "title": "Trouble at the Bottom",
+   "headline": "Manchester United lose 2-1 to Crystal Palace and sit 19th as Pochettino's difficult start goes on",
+   "sub": "Jean-Philippe Mateta scores twice before Bryan Mbeumo pulls one back",
+   "dek": "A grand old club stares at the drop zone",
+   "body": [
+    "Manchester United lost 2-1 to Crystal Palace on Sunday and sit 19th in the Premier League, ahead of Palace only on goal difference with both clubs on 11 points from 15 games. Jean-Philippe Mateta scored in the 35th and 59th minutes before Bryan Mbeumo replied from a Marcus Rashford cross.",
+    "Mauricio Pochettino, appointed last month, has lost four of his first five league games, matching the most defeats by any United manager at that stage. He said his side had not been clinical enough despite creating more chances. United have won only two league games all season, while Palace earned their first league win since October 11 and their first under Thomas Frank."
+   ],
+   "points": [
+    "Both clubs have 11 points from 15 games",
+    "United have conceded in 15 straight league matches",
+    "Palace's first league win since October 11"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50772220/man-united-crystal-palace-premier-league"
+  },
+  {
+   "id": "sports-bwf-finals-antonsen",
+   "cat": "sports",
+   "title": "Hangzhou Crowns",
+   "headline": "Anders Antonsen routs Alwi Farhan to win the BWF World Tour Finals and is set to become world No. 1",
+   "sub": "Wang Zhiyi beats Chen Yufei for the women's crown as the season-ending event wraps up in Hangzhou",
+   "dek": "A season closes with a Danish flourish",
+   "body": [
+    "Denmark's Anders Antonsen beat Indonesia's Alwi Farhan 21-9, 21-9 in 43 minutes on Sunday to win the men's singles at the BWF World Tour Finals in Hangzhou, China. The win at the season-ending event puts the Dane on course to become world number one for the first time in his career.",
+    "In the women's singles, China's Wang Zhiyi defeated her teammate Chen Yufei 21-19, 21-7. South Korea's Kim Won-ho and Seo Seung-jae took the men's doubles title, while China's Liu Shengshu and Tan Ning won the women's doubles."
+   ],
+   "points": [
+    "The men's final lasted 43 minutes",
+    "Antonsen is set to reach world No. 1 for the first time",
+    "Men's doubles went to Kim Won-ho and Seo Seung-jae"
+   ],
+   "source": "Free Malaysia Today (AFP)",
+   "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/13/antonsen-beats-farhan-to-win-second-bwf-world-tour-finals-title"
+  },
+  {
+   "id": "sports-india-squash-worlds",
+   "cat": "sports",
+   "title": "Clean Sweeps in Korea",
+   "headline": "India's men and women open the World Squash Team Championships in South Korea with 3-0 wins",
+   "sub": "The women beat China and the men beat Kuwait in Pool E, with Belgium and Spain up next",
+   "dek": "Two flawless starts on a new stage",
+   "body": [
+    "India's men's and women's teams began the World Squash Team Championships in South Korea with clean sweeps on Monday. In Pool E, the women beat China 3-0 with wins from Anahat Singh, Joshna Chinappa and Rathika Seelan, while the men beat Kuwait 3-0 through Veer Chotrani, Velavan Senthilkumar and Ramit Tandon.",
+    "The women face Belgium next and the men take on Spain. South Korea is hosting the event for the first time, with 25 teams in the men's draw and 24 in the women's. The championships run until December 19."
+   ],
+   "points": [
+    "Both Indian teams are in Pool E",
+    "The event runs until December 19",
+    "South Korea is hosting for the first time"
+   ],
+   "source": "All India Radio News",
+   "url": "https://newsonair.gov.in/indias-mens-and-womens-teams-begin-world-squash-team-championships-with-wins-in-south-korea/"
+  },
+  {
+   "id": "culture-lee-majors-dies",
+   "cat": "culture",
+   "title": "The Bionic Man Bows",
+   "headline": "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies at 87",
+   "sub": "His wife Faith announced the death of the actor whose bionic astronaut became a 1970s icon",
+   "dek": "Slow-motion running into television history",
+   "body": [
+    "Lee Majors, the American actor who played bionic astronaut Steve Austin in The Six Million Dollar Man, died on Saturday, December 12, at the age of 87, his wife Faith said in a statement. Born Harvey Lee Yeary in Michigan in 1939, he first drew wide notice in the western series The Big Valley from 1965.",
+    "The Six Million Dollar Man, which ran from 1973 to 1978, made him famous around the world. He later played stuntman and bounty hunter Colt Seavers in The Fall Guy from 1981 to 1986, also singing its theme song, and made a cameo in the 2024 film. He is survived by Faith, four children and six grandchildren."
+   ],
+   "points": [
+    "Later guest roles included Grey's Anatomy and Ash vs Evil Dead",
+    "He sang The Fall Guy theme, The Unknown Stuntman",
+    "Survived by four children and six grandchildren"
+   ],
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/14/lee-majors-known-for-the-fall-guy-dies-aged-87-american-actor"
+  }
+ ],
+ "briefs": [
+  {
+   "cat": "world",
+   "text": "Close to 1,000 people gathered at Bondi Pavilion to mark a year since the terror attack that killed 16 people in Sydney.",
+   "url": "https://www.sbs.com.au/news/live-blog/bondi-beach-terror-attack-anniversary-wrap/vndiijm5e"
+  },
+  {
+   "cat": "world",
+   "text": "UKMTO said a tanker leaving Hormuz was hit by an unidentified projectile off Oman's Limah, starting a fire; no casualties were reported.",
+   "url": "https://gulfnews.com/world/mena/unknown-projectile-strikes-tanker-near-oman-as-hormuz-tensions-persist-1.500782692"
+  },
+  {
+   "cat": "business",
+   "text": "Sensex ended flat at 84,602.55 and Nifty at 25,931.50 on Monday as the Nifty PSU Bank index fell 2.59%.",
+   "url": "https://www.kotakneo.com/news/market-news/closing-bell-14-december-2026-benchmarks-finish-flat-at-the-end-of-todays-trade-amid-domestic-and-global-headwinds/"
+  },
+  {
+   "cat": "india",
+   "text": "Maharashtra led the Khelo India Youth Games medal table after day three with 13 gold, 3 silver and 15 bronze.",
+   "url": "https://newsonair.gov.in/maharashtra-retains-top-spot-at-khelo-india-youth-games/"
+  },
+  {
+   "cat": "sports",
+   "text": "India beat Pakistan by 99 runs in the Under-19 Women's T20 Asia Cup in Dubai to reach the semifinals.",
+   "url": "https://newsonair.gov.in/india-thrash-pakistan-by-99-runs-in-under-19-womens-t20-asia-cup/"
+  },
+  {
+   "cat": "sports",
+   "text": "Italy beat Spain 3-1 in the FIFA U-17 World Cup final in Qatar to win the title for the first time.",
+   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-14-2026/4157836"
+  },
+  {
+   "cat": "sports",
+   "text": "The Delhi High Court allowed Vinesh Phogat to take part in Haryana wrestling trials despite a six-month WFI suspension.",
+   "url": "https://newsonair.gov.in/delhi-high-court-allows-vinesh-phogat-to-participate-in-haryana-wrestling-trials/"
+  },
+  {
+   "cat": "culture",
+   "text": "J.K. Rowling will not attend the December 16 London world premiere of HBO's Harry Potter series, which streams from December 25.",
+   "url": "https://au.variety.com/2026/tv/news/jk-rowling-harry-potter-premiere-london-43594/"
+  }
+ ]
+}
