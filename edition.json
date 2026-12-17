@@ -1,429 +1,472 @@
 {
- "date": "2026-12-16",
- "edition": 14,
- "updated": "2026-12-16T05:57:00+05:30",
+ "date": "2026-12-17",
+ "edition": 15,
+ "updated": "2026-12-17T05:55:00+05:30",
  "stories": [
   {
-   "id": "world-g20-doral-declaration",
+   "id": "india-eu-trade-deal",
+   "cat": "india",
+   "title": "The Brussels Signing",
+   "headline": "India and the EU sign their long-negotiated free trade agreement in Brussels during Modi's visit",
+   "sub": "Tariffs fall on over 90% of EU exports to India, while 99.5% of Indian exports gain preferential access",
+   "dek": "Nineteen years of talks end with ink on paper",
+   "body": [
+    "India and the European Union signed their free trade agreement in Brussels on Wednesday, during Prime Minister Narendra Modi's visit, and both sides describe it as the largest trade deal either has struck. India will cut or scrap duties on more than 90% of EU exports, which could save the bloc up to €4 billion a year, while 99.5% of Indian exports win preferential entry to Europe.",
+    "Car tariffs drop from 110% to 10% within an annual quota of 250,000 vehicles, and wine falls from 150% to 20%. EU duties of up to 17% on Indian leather and footwear, and up to 12% on textiles, are removed. India keeps dairy, cereals and poultry protected. The pact still needs European Parliament and Union cabinet approval, which officials say could take up to four months."
+   ],
+   "points": [
+    "Two-way goods and services trade is worth about $192 billion",
+    "Talks began in 2007 and were revived in 2021",
+    "A dedicated dialogue will cover the EU's carbon border levy"
+   ],
+   "source": "The Wire",
+   "url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+  },
+  {
+   "id": "world-prisoner-swap",
    "cat": "world",
-   "title": "The Doral Declaration",
-   "headline": "G20 leaders close the Miami summit with the Doral Declaration, adopted without Brazil's signature",
-   "sub": "The text backs open shipping through Hormuz and Bab al-Mandab and welcomes $2.5 billion in Ebola pledges",
-   "dek": "One text, many names, and a notable absence",
+   "title": "1,002 Home Each Way",
+   "headline": "Russia and Ukraine complete the largest prisoner exchange of the war, swapping 1,002 people each",
+   "sub": "The two-day handover in Belarus followed agreements reached at talks in Abu Dhabi in November",
+   "dek": "Two days, one border and a thousand reunions a side",
    "body": [
-    "G20 leaders ended their two-day summit at Trump National Doral near Miami on Tuesday by adopting the Doral Declaration, which the White House published the same day. Nineteen members, including India, China, Russia and the African Union, endorsed it alongside 17 guest nations. Brazil, which had pushed back on US-drafted language on trade and energy, was missing from the list, and South Africa had not been invited.",
-    "The text calls free and safe navigation through the Strait of Hormuz, Bab al-Mandab and the Black Sea essential to growth, condemns using food trade to extract political concessions and welcomes more than $2.5 billion pledged against Ebola. Out of respect for the US presidency it uses the term Super Intelligence for AI. Trump was due to host Xi Jinping at a private dinner afterwards."
+    "Russia and Ukraine finished their largest prisoner exchange of the war on Wednesday, with each side handing over 1,002 people across two days in Belarus. On Tuesday, 500 people went each way, followed by 502 more on Wednesday, according to Russia's Defence Ministry. The previous record was a swap of 1,000 each in May 2025.",
+    "The exchange was the main result of talks held in Abu Dhabi on November 10 and 11. US President Donald Trump said the agreement provides for 1,702 people from each side in total, and Ukrainian lawmaker Davyd Arakhamia said another swap of roughly 700 each was tentatively planned before the end of 2026. US envoy Steve Witkoff also commented on the exchange."
    ],
    "points": [
-    "The UK hosts in 2027, South Korea in 2028, Mexico in 2029 and Saudi Arabia in 2030",
-    "Members kept a sovereign right to choose their own energy mix",
-    "On excess capacity and MFN rules the text records only discussions"
+    "Belarus hosted the handover",
+    "The swap beat May 2025's record of 1,000 each",
+    "About 700 more each could follow before year-end"
    ],
-   "source": "Garowe Online",
-   "url": "https://www.garoweonline.com/en/news/world/g20-ends-with-doral-declaration-on-hormuz-bab-al-mandab-shipping"
+   "source": "Meduza",
+   "url": "https://meduza.io/en/news/2026/12/16/russia-and-ukraine-complete-largest-prisoner-exchange-of-the-war"
   },
   {
-   "id": "india-chinakuri-army-rescue",
+   "id": "india-chinakuri-toll",
    "cat": "india",
-   "title": "Soldiers to Chinakuri",
-   "headline": "Army sends 85 personnel to the Chinakuri mine near Asansol as more than 50 miners remain trapped",
-   "sub": "Engineers will lead the Army effort as gas slows a rescue that has yet to make contact with the miners",
-   "dek": "A slow descent against gas and time",
+   "title": "Hope Underground",
+   "headline": "Chinakuri mine death toll rises to 18 as about 40 workers remain missing in West Bengal",
+   "sub": "Rescuers have pushed about 1,350 metres in from the incline mouth as toxic gas and cave-ins slow the search",
+   "dek": "Every metre won underground is a metre fought for",
    "body": [
-    "The Army has dispatched 85 personnel to the Chinakuri No. 3 mine at Kulti near Asansol in West Bengal, where more than 50 miners have been trapped since an explosion on the evening of December 13. Union Coal Minister G Kishan Reddy said he sought Army support after speaking to Home Minister Amit Shah and Defence Minister Rajnath Singh, describing it as reinforcement for a rescue already under way.",
-    "Teams from the 70 Engineer Regiment and 17 Kumaon were due at the site on Tuesday night, each with a doctor and an ambulance, and a six-member 12 PARA (Special Forces) group is to join on Wednesday. Methane and carbon monoxide have slowed rescuers, and Eastern Coalfields said ventilation had covered roughly half the distance to the trapped men."
+    "Rescuers have recovered 18 bodies from the Chinakuri No. 3 coal mine near Asansol, where an explosion on Sunday trapped roughly 58 to 60 workers; about 40 remain missing. Most of the bodies are badly burnt or decomposed and have been sent to Burdwan Medical College for post-mortems and DNA identification. Grieving relatives protesting at the hospital scuffled with police.",
+    "Teams have advanced about 1,350 metres from the incline mouth, with ventilation restored up to 1,300 metres. The Army has deployed engineering, medical and special forces teams, and Australian underground rescue expert Arnold Dix has joined the operation. Coal India will pay Rs 77 lakh for each worker who died, and the state government will add Rs 20 lakh per family."
    ],
    "points": [
-    "The force comprises five officers, seven JCOs and 73 soldiers",
-    "The mine is owned by Eastern Coalfields and run by a private operator",
-    "The blast struck during the second shift at about 7 pm"
-   ],
-   "source": "NationPress",
-   "url": "https://www.nationpress.com/national/85-army-personnel-for-chinakuri-mine-rescue"
-  },
-  {
-   "id": "world-pretti-murder-charge",
-   "cat": "world",
-   "title": "The Pretti Case",
-   "headline": "Minnesota prosecutors charge a federal immigration officer with murder in the killing of nurse Alex Pretti",
-   "sub": "Jesus Ochoa, 44, faces second-degree murder over the January 24 shooting during a federal surge",
-   "dek": "A state case tests the reach of local prosecutors",
-   "body": [
-    "A Minnesota prosecutor on Tuesday charged Jesus Ochoa, a 44-year-old federal immigration officer, with second-degree murder in the death of Alex Pretti, a 37-year-old intensive care nurse at a Veterans Affairs hospital. Pretti was shot in Minneapolis on January 24 after officers wrestled him to the ground outside a doughnut shop, where bystander videos show he had been filming protesters.",
-    "Pretti carried a holstered pistol with a permit, and none of the videos show him holding it. Administration officials initially portrayed him as a domestic terrorist, and the administration has suggested state prosecutors lack jurisdiction over federal officers. Minnesota officials said they ran their own inquiry because they did not trust a federal self-investigation. The Justice Department has opened a civil rights probe."
-   ],
-   "points": [
-    "Pretti had stepped between a protester and an officer who shoved her",
-    "Video shows two officers firing again as he lay motionless",
-    "Minnesota sued the administration in March to obtain evidence"
-   ],
-   "source": "PBS NewsHour (AP)",
-   "url": "https://www.pbs.org/newshour/nation/immigration-officer-charged-with-murder-in-shooting-death-of-alex-pretti-in-minneapolis"
-  },
-  {
-   "id": "world-iran-blockade-orders",
-   "cat": "world",
-   "title": "Orders at Hormuz",
-   "headline": "Iran says it has ordered forces to strike US ships that come too close, aiming to break the naval blockade",
-   "sub": "Tehran also claims eight tankers hit mines in Hormuz in a day, as a Qatari LNG carrier is struck",
-   "dek": "A narrow strait grows narrower still",
-   "body": [
-    "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, said in a state television interview on Monday that Tehran had ordered its armed forces to strike American ships approaching within a certain distance, as a first step toward breaking the US naval blockade. He said further phases would follow. Washington reimposed the blockade after an interim deal to end the war stalled in July.",
-    "Iranian forces separately claimed that eight oil tankers struck naval mines in the eastern Strait of Hormuz within a day. Qatar's Nakilat said its LNG carrier Al Kharsaah was hit by an unidentified object in the strait on Monday, damaging the vessel without injuring any crew. Visible Iranian crude exports have fallen to near zero under the blockade."
-   ],
-   "points": [
-    "The first order was issued by Iran's General Staff",
-    "Iran says it will reopen Hormuz only if the US ends hostilities and lifts the blockade and sanctions",
-    "The US has added aviation and land transport curbs through new sanctions"
-   ],
-   "source": "Al-Monitor (Reuters)",
-   "url": "https://www.al-monitor.com/originals/2026/12/iran-issues-orders-aimed-breaking-us-naval-blockade-top-security-official-says"
-  },
-  {
-   "id": "india-sc-air-india-report",
-   "cat": "india",
-   "title": "Under Sealed Cover",
-   "headline": "Supreme Court tells the Centre to file the Air India crash probe report in a sealed cover",
-   "sub": "The court will decide whether to make the findings public only after it has reviewed them",
-   "dek": "Eighteen months on, families still wait for answers",
-   "body": [
-    "A Supreme Court bench led by Chief Justice Surya Kant on Tuesday directed the Centre to submit the investigation report into the June 2025 Air India crash in Ahmedabad in a sealed cover. The request came from senior advocate Gopal Sankaranarayanan, appearing for the father of the deceased pilot, who pointed to earlier leaks of probe details in the foreign press.",
-    "Solicitor General Tushar Mehta said the inquiry was in its final stages and opposed a parallel investigation, saying the AAIB is the competent authority under the ICAO framework. Petitioners, including the Federation of Indian Pilots, want an independent committee led by a retired Supreme Court judge. The London-bound Boeing 787 crashed into a medical college hostel shortly after take-off."
-   ],
-   "points": [
-    "241 of the 242 people on board died, along with 19 on the ground",
-    "The preliminary report said the fuel-control switches moved from run to cutoff",
-    "Mehta asked for the case to be listed in the second week of January"
-   ],
-   "source": "Business Standard (PTI)",
-   "url": "https://www.business-standard.com/india-news/sc-directs-centre-to-submit-air-india-crash-probe-report-in-sealed-cover-126121501393_1.html"
-  },
-  {
-   "id": "india-modi-g20-initiatives",
-   "cat": "india",
-   "title": "Three Ideas at Doral",
-   "headline": "Modi proposes three G20 initiatives on reforms, credit ratings and remittances for the Global South",
-   "sub": "The plans, named DEEP, FAIR and FAST, were set out at the opening session on growth and deregulation",
-   "dek": "Making the case for cheaper money in the developing world",
-   "body": [
-    "Prime Minister Narendra Modi used the G20 summit's opening plenary on growth and deregulation in Doral on Monday to propose three initiatives aimed at the Global South. G20 DEEP would be a voluntary digital platform for countries to share reform experiences. G20 FAIR seeks more transparent and accountable international credit ratings, so that developing nations are not saddled with higher borrowing costs.",
-    "The third, G20 FAST, aims to make cross-border remittances quicker, cheaper and more secure. Modi described the present as the most challenging decade for humanity since the Second World War and urged a human-centred approach to growth. He cited India's reforms, saying the country builds about 25 km of highway a day and has lifted 500 million people out of poverty."
-   ],
-   "points": [
-    "Modi said India is growing at 7.9%",
-    "He said the Gati Shakti portal cut project report time from six months to five days",
-    "It is the first US-hosted G20 since the 2008 financial crisis"
-   ],
-   "source": "Siasat.com",
-   "url": "https://www.siasat.com/pm-modi-proposes-three-g20-initiatives-for-global-south-3601566/"
-  },
-  {
-   "id": "india-raga-martial-tunes",
-   "cat": "india",
-   "title": "Ragas on Parade",
-   "headline": "Rajnath Singh releases 20 military martial tunes based on Indian ragas on the eve of Vijay Diwas",
-   "sub": "The quick marches, slow marches and fanfares join the Army's repertoire for parades and ceremonies",
-   "dek": "Classical roots for the parade ground",
-   "body": [
-    "Defence Minister Rajnath Singh on Tuesday released an album of 20 military martial tunes rooted in Indian ragas at the Manekshaw Centre in Delhi Cantonment. The Indian Army organised the event on the eve of Vijay Diwas, which marks the 1971 war victory. The compositions include quick marches, slow marches and fanfares meant for march-pasts, parades and other ceremonial occasions.",
-    "Singh described the album as a cultural dimension of Aatmanirbhar Bharat, arguing that colonial-era marching tunes had lingered in parades after Independence, and stressed that the effort was not opposed to Western music. The new pieces will be added to the existing repertoire rather than replace it. The Army band played Kalingada, based on Raga Kalingada, and a piece titled Vijay."
-   ],
-   "points": [
-    "The tunes may feature at Republic Day season events",
-    "The chiefs of the Army, Navy and Air Force attended",
-    "Vijay Diwas is observed on December 16"
-   ],
-   "source": "NationPress",
-   "url": "https://www.nationpress.com/national/rajnath-unveils-20-raga-based-martial-tunes"
-  },
-  {
-   "id": "business-spicejet-grounded",
-   "cat": "business",
-   "title": "Grounded Till New Year",
-   "headline": "SpiceJet extends its halt on scheduled flights to December 31 as a tribunal rejects its share appeal",
-   "sub": "The airline has run no scheduled passenger services since December 5 and hopes to raise Rs 5,500 crore",
-   "dek": "A once-busy carrier waits on the tarmac for cash",
-   "body": [
-    "SpiceJet has extended the cancellation of its scheduled flights to December 31, according to sources cited on Tuesday, which would mean 27 straight days without scheduled passenger services. The halt began on December 5 and had earlier been stretched to December 17. The same day, the Securities Appellate Tribunal dismissed the airline's appeal against the BSE's suspension of trading in its shares from December 10.",
-    "The exchange acted after SpiceJet missed deadlines to file its June and September quarter results. The airline lost Rs 1,842.76 crore on a standalone basis in 2025-26, and its board has approved raising up to Rs 5,500 crore, none of it yet secured. Civil Aviation Minister K Rammohan Naidu said the ministry wants the airline revived as soon as possible."
-   ],
-   "points": [
-    "1,583 of 2,324 planned flights did not operate between November 1 and December 2",
-    "The DGCA cut its approved winter schedule from 66 to 20 daily flights",
-    "Charter services continue; refund complaints can go through AirSewa"
-   ],
-   "source": "NewsDrum",
-   "url": "https://www.newsdrum.in/business/spicejet-flight-cancellations-extended-december-31-financial-crisis-sat-bse-trading-suspension-12911494"
-  },
-  {
-   "id": "business-wall-street-ppi",
-   "cat": "business",
-   "title": "Dow Gives It Back",
-   "headline": "Dow drops 786 points and erases its 2026 gains as hot core producer prices revive rate-hike fears",
-   "sub": "Core wholesale prices rose 0.4% in November, twice forecasts, and Nvidia fell to its lowest since May 2025",
-   "dek": "Inflation worries return to spoil the year-end mood",
-   "body": [
-    "US stocks reversed early gains on Tuesday to close lower for a second straight session. The Dow Jones Industrial Average fell 786.04 points, or 1.62%, leaving it down 0.7% for the year, while the S&P 500 lost 1.3% and the Nasdaq Composite 0.87%. All 11 sectors of the S&P 500 finished the day in the red.",
-    "Producer prices dipped 0.1% in November, but core prices excluding food and energy rose 0.4%, double what economists expected, feeding fears of a Federal Reserve rate increase next year. New York Fed President John Williams said further hikes may be needed in 2027. Nvidia fell 3.56% to $119.22, while Oracle jumped nearly 10% after strong results."
-   ],
-   "points": [
-    "Nvidia has lost about $2.9 trillion in value since early October",
-    "The S&P 500 is still up 0.7% for 2026",
-    "Eleven trading sessions remain in the year"
-   ],
-   "source": "Yahoo Finance (UPI)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-nearly-800-points-230538887.html"
-  },
-  {
-   "id": "business-china-november-data",
-   "cat": "business",
-   "title": "China's Slow Shoppers",
-   "headline": "China's factory output growth slows to 4.6% in November while retail sales edge up only 0.5%",
-   "sub": "Fixed-asset investment fell 8.9% in the first 11 months, a steeper drop than analysts had expected",
-   "dek": "Factories cool as consumers stay cautious",
-   "body": [
-    "China's industrial output rose 4.6% from a year earlier in November, down from 4.8% in October and short of the 5% forecast in a Reuters poll, the National Bureau of Statistics said on Tuesday. Retail sales grew 0.5%, a touch faster than October's 0.4% but below the 0.7% that economists had expected.",
-    "Fixed-asset investment shrank 8.9% in January to November, a wider fall than the 8.1% drop over the first ten months and worse than the 8.3% decline analysts had forecast. Together the figures suggest subdued household spending and weak investment in the world's second-largest economy as the year draws to a close."
-   ],
-   "points": [
-    "Industrial output: up 4.6%, against a 5% forecast",
-    "Retail sales: up 0.5%, against a 0.7% forecast",
-    "Investment: down 8.9% in January to November"
-   ],
-   "source": "Business Standard (Reuters)",
-   "url": "https://www.business-standard.com/amp/world-news/china-s-industrial-output-growth-slows-to-4-6-in-nov-retail-sales-rise-126121500158_1.html"
-  },
-  {
-   "id": "tech-tesla-eu-approval",
-   "cat": "tech",
-   "title": "Europe Says Yes",
-   "headline": "EU member states approve Tesla's supervised driver-assistance system, renamed Tesla Assisted Driving",
-   "sub": "A qualified-majority vote extends a Dutch approval across the bloc, with tighter speed and attention rules",
-   "dek": "An eight-month road from The Hague to Brussels",
-   "body": [
-    "EU member states voted on Tuesday at the European Commission's Technical Committee on Motor Vehicles to approve Tesla's driver-assistance software across the bloc. The system, sold in the US as Full Self-Driving (Supervised), carries the name Tesla Assisted Driving in Europe. The qualified-majority vote extends an authorisation granted provisionally by the Netherlands' RDW regulator in April.",
-    "Conditions include cutting the permitted margin over a detected speed limit from 50% to 10%, stricter driver monitoring and hands on the wheel above 130 km/h. Only HW4 and newer cars qualify. Twelve countries had already approved it; the rest, including Germany and France, get it once the Commission publishes its decision, for which no date has been given."
-   ],
-   "points": [
-    "A qualified majority means at least 15 states with 65% of the EU population",
-    "Germany had objected to the system's original name",
-    "Owners of older HW3 cars are excluded"
-   ],
-   "source": "Electrek",
-   "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/"
-  },
-  {
-   "id": "tech-cma-whatsapp-order",
-   "cat": "tech",
-   "title": "WhatsApp Door Ajar",
-   "headline": "UK watchdog orders Meta to let rival AI agents keep operating on WhatsApp during its investigation",
-   "sub": "The CMA says Meta was about to remove rivals while its own Muse agent sits prominently in the app",
-   "dek": "A regulator moves before the gate swings shut",
-   "body": [
-    "Britain's Competition and Markets Authority on Monday imposed interim measures requiring Meta to allow other AI agents to operate on WhatsApp on the same terms that applied just before the watchdog opened an investigation on December 9. The CMA said it moved quickly because Meta was about to remove rival agents from the messaging service.",
-    "The probe examines whether Meta is abusing a dominant position, including by making its own agent, Muse, easy to reach and highly visible inside WhatsApp. Chief executive Sarah Cardell said Meta may be limiting consumer choice just as these services launch. The measures do not prejudge the outcome, and breaches can draw penalties of up to 5% of worldwide turnover."
-   ],
-   "points": [
-    "Muse launched in the UK on November 23",
-    "The case falls under the Competition Act 1998",
-    "Daily penalties can reach 5% of daily turnover"
-   ],
-   "source": "GOV.UK (Competition and Markets Authority)",
-   "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
-  },
-  {
-   "id": "science-sahure-burial-chamber",
-   "cat": "science",
-   "title": "Sahure's Real Tomb",
-   "headline": "Archaeologists identify the true burial chamber of pharaoh Sahure, hidden under rubble in his pyramid",
-   "sub": "An Egyptian-German team says the room long taken for the burial chamber was really an antechamber",
-   "dek": "A 4,500-year-old address, corrected",
-   "body": [
-    "A joint Egyptian and German team working at the pyramid of Sahure since 2019 has identified a previously unexplored room west of the central chamber as the pharaoh's true burial chamber. The central chamber, assumed to be the tomb since the pyramid was reopened in 1837, is now considered an antechamber. The findings appear in The Journal of Egyptian Archaeology.",
-    "The newly identified chamber lay beneath about five metres of rubble and has white limestone walls, four massive ceiling beams and large fragments of a basalt sarcophagus that had been smashed and scattered. Eight more rooms holding grave goods were also found. Sahure ruled Egypt around 2487 to 2475 BCE, in the fifth dynasty of the Old Kingdom."
-   ],
-   "points": [
-    "The work was led by Mohamed Ismail Khaled of the University of Würzburg",
-    "It is the largest reliably documented burial chamber of the 5th and 6th dynasties",
-    "John Perring noted an overlooked low passage in 1837"
-   ],
-   "source": "Gizmodo",
-   "url": "https://gizmodo.com/archaeologists-thought-they-knew-where-this-pharaoh-was-buried-they-picked-the-wrong-room-2000852813"
-  },
-  {
-   "id": "science-la-fire-pfas",
-   "cat": "science",
-   "title": "What the Ash Holds",
-   "headline": "Ash from Los Angeles' 2025 wildfires is loaded with a little-studied forever chemical, a study finds",
-   "sub": "Trifluoroacetic acid made up as much as 85% of the PFAS measured in ash collected from homes",
-   "dek": "The fires are out; the chemistry lingers",
-   "body": [
-    "Researchers from Harvard's T.H. Chan School of Public Health and its engineering school sampled ash and soil from homes in and around the Palisades and Eaton burn zones. Writing in Environmental Science & Technology, they report that trifluoroacetic acid, or TFA, made up as much as 85% of the PFAS in residential ash, at roughly ten times any level recorded in typical American house dust.",
-    "Homes outside the burn zones showed similarly high levels, and indoor ash held 12 to 27 times more TFA than soil. Hotter fires above about 600°C produced more of the well-studied PFAS, while cooler burns near 300°C yielded the most TFA. The health effects of TFA are largely unknown, and the authors urge routine measurement during fire recovery."
-   ],
-   "points": [
-    "Levels stayed high more than a month after the fires",
-    "TFA is unregulated in the US, while the EU is discussing rules",
-    "The study is observational and does not establish health harm"
-   ],
-   "source": "EurekAlert! (Harvard T.H. Chan School of Public Health)",
-   "url": "https://www.eurekalert.org/news-releases/1155539"
-  },
-  {
-   "id": "health-huntington-gene-therapy",
-   "cat": "health",
-   "title": "Slowing Huntington's",
-   "headline": "Gene therapy AMT-130 is linked to 75% slower Huntington's decline over three years in a small trial",
-   "sub": "The Lancet Neurology results rely on external comparisons, and a randomised phase 3 trial is planned",
-   "dek": "Promising numbers that still need a proper test",
-   "body": [
-    "A three-year pooled analysis of two early-stage trials, published in The Lancet Neurology, found that people with early Huntington's disease given a high dose of uniQure's gene therapy AMT-130 declined 74.8% less on a composite clinical scale than matched external controls. The one-time treatment uses a viral vector to deliver instructions that lower production of the huntingtin protein.",
-    "The low dose showed no meaningful benefit, and the first year's sham-controlled phase found no clinical difference. Four high-dose patients had serious treatment-related brain inflammation or swelling, all of which resolved. The authors caution that cause and effect cannot be established given the small sample and no internal control after year one. uniQure funded the trials."
-   ],
-   "points": [
-    "44 people were enrolled out of 144 screened",
-    "The therapy is infused directly into deep brain regions in one procedure",
-    "A nerve-damage marker in spinal fluid fell 8.2% below baseline at high dose"
-   ],
-   "source": "Scientific Frontline",
-   "url": "https://www.sflorg.com/2026/12/med12152601.html"
-  },
-  {
-   "id": "health-us-measles-new-york",
-   "cat": "health",
-   "title": "Measles in New York",
-   "headline": "New York's measles count climbs to 449 as the US tally reaches 7,828 confirmed cases this year",
-   "sub": "The state reports 58 hospitalisations and two deaths, weeks after the US lost its elimination status",
-   "dek": "A disease once declared gone keeps finding gaps",
-   "body": [
-    "Measles cases in New York state have risen to 449, up 84 from the previous update, with 58 people in hospital compared with 53 reported on December 8, state health data showed on Tuesday. Two people in the state have died. Nationwide, the Centers for Disease Control and Prevention has recorded 7,828 confirmed cases so far in 2026.",
-    "The CDC recently revised its death toll to 17 to match state reports under a standard definition, though six states together report at least 18 deaths, led by Pennsylvania with nine and Wisconsin with four. The United States lost its measles elimination status in November after cases reached a 35-year high, which the report links to declining vaccination coverage."
-   ],
-   "points": [
-    "Deaths have also been reported in Virginia, Indiana and Ohio",
-    "US cases reached a 35-year high this year",
-    "New York's count rose by 84 since the last update"
-   ],
-   "source": "Investing.com (Reuters)",
-   "url": "https://www.investing.com/news/general-news/new-york-measles-cases-rise-to-449-as-us-outbreak-spreads-5088042"
-  },
-  {
-   "id": "sports-vasseur-quits-ferrari",
-   "cat": "sports",
-   "title": "Vasseur Walks Away",
-   "headline": "Fred Vasseur quits as Ferrari team principal with immediate effect after four seasons in charge",
-   "sub": "CEO Benedetto Vigna takes interim charge while Ferrari weighs internal and external candidates",
-   "dek": "Another reset for a team chasing an old title",
-   "body": [
-    "Frédéric Vasseur has resigned as Ferrari's Formula One team principal and general manager with immediate effect, citing personal reasons. Chairman John Elkann thanked him for his four seasons in charge. Chief executive Benedetto Vigna will run the Scuderia for now, and the team says it will choose a permanent successor, from inside or outside, before the 2027 season.",
-    "Vasseur replaced Mattia Binotto at the start of 2023, signed a new multi-year deal in August 2025 and lured Lewis Hamilton from Mercedes. Under the new 2026 rules Ferrari finished a distant second to Mercedes in the constructors' standings, but he drew criticism after Hamilton and Charles Leclerc compromised each other in Mexico and collided in Las Vegas."
-   ],
-   "points": [
-    "Hamilton and Leclerc remain Ferrari's drivers",
-    "Christian Horner has previously said he is interested in the role",
-    "Ferrari's championship drought now runs to 18 years"
-   ],
-   "source": "RaceFans",
-   "url": "https://www.racefans.net/2026/12/14/vasseur-resigns-as-ferrari-team-principal/"
-  },
-  {
-   "id": "sports-india-squash-worlds",
-   "cat": "sports",
-   "title": "Through to the 16",
-   "headline": "India's men sweep Spain to top their pool at the World Squash Team Championships as the women advance",
-   "sub": "Abhay Singh, Velavan Senthilkumar and Ramit Tandon win in Cheongju; the women lose 2-1 to Belgium",
-   "dek": "Two Indian teams, one knockout round ahead",
-   "body": [
-    "India's fifth-seeded men beat Spain 3-0 in Cheongju, South Korea, on Tuesday to finish top of Pool E unbeaten and reach the round of 16 at the World Squash Team Championships. Abhay Singh beat Bernat Jaume, Velavan Senthilkumar defeated Ivan Perez Saavedra and Ramit Tandon swept Sergio Garcia Pollan, a day after a straight-games win over Kuwait.",
-    "The women fell 2-1 to Belgium despite Anahat Singh's 3-0 win over Tinne Gilis, as Joshna Chinappa lost to Nele Gilis and Akanksha Salunkhe was beaten in the decider after recovering from two games down. They still advanced as pool runners-up. The finals are scheduled for December 19."
-   ],
-   "points": [
-    "28 nations are competing, with Korea hosting for the first time",
-    "India's men finished fifth and the women seventh in 2024",
-    "Egypt won both titles at the last edition"
-   ],
-   "source": "IANS",
-   "url": "https://ianslive.in/indian-men-top-pool-e-to-qualify-for-world-squash-team-cships-knockouts--20261215164431"
-  },
-  {
-   "id": "sports-ipl-auction-goa",
-   "cat": "sports",
-   "title": "Bids in Goa",
-   "headline": "IPL 2027 mini-auction opens in Goa today with 282 players competing for 66 squad places",
-   "sub": "Lucknow Super Giants carry the biggest purse at Rs 50.85 crore; Gujarat Titans have the smallest",
-   "dek": "Ten tables, sixty-six empty chairs",
-   "body": [
-    "The IPL 2027 mini-auction begins at 11 am IST on Wednesday at ITC Grand Goa, with 282 players shortlisted, 208 Indian and 74 from overseas, for 66 available places. The pool includes 196 uncapped Indians. Franchises have retained 184 players for Rs 1,002.05 crore, leaving about Rs 297.95 crore to spend before later adjustments.",
-    "Lucknow Super Giants hold the largest purse at Rs 50.85 crore for eight vacancies, followed by Kolkata Knight Riders on Rs 41.65 crore and Sunrisers Hyderabad on Rs 40.15 crore. Gujarat Titans have only Rs 8.75 crore for three spots. Marco Jansen and Mitchell Marsh have withdrawn, returning their amounts to Punjab Kings and Lucknow."
-   ],
-   "points": [
-    "The auction streams on JioHotstar and airs on Star Sports",
-    "Delhi Capitals and Mumbai Indians each have nine vacancies",
-    "Royal Challengers Bengaluru have Rs 14.15 crore for five places"
-   ],
-   "source": "NationPress",
-   "url": "https://www.nationpress.com/sports/ipl-2027-auction-282-players-66-slots"
-  },
-  {
-   "id": "culture-oscar-shortlists",
-   "cat": "culture",
-   "title": "The Long Lists",
-   "headline": "The Odyssey leads the Oscar shortlists as India's two international feature hopefuls miss the cut",
-   "sub": "A record 104 films competed for 15 international spots; Gondhal and Angh did not advance",
-   "dek": "The race narrows, and India's hopes move to a short",
-   "body": [
-    "The Academy has released shortlists in 12 categories for the 99th Oscars, with The Odyssey appearing in seven, including casting, cinematography, visual effects and score. Digger and Dune: Part Three made five lists each. A record 104 films were eligible for best international feature, narrowed to 15, among them Spain's La Bola Negra and Japan's All of a Sudden.",
-    "India's official entry, the Marathi film Gondhal by Santosh Davakhar, did not advance, nor did Theja Rio's Naga-language Angh, which qualified after winning TIFF's Platform Prize. Pranav Bhasin's 11-minute We Were Here, about fears of AI-driven job losses, made the live action short list. Nominations are due on January 21 and the ceremony is on March 14."
-   ],
-   "points": [
-    "Taylor Swift's song from Toy Story 5 is among 15 best-song contenders",
-    "Documentary contenders include You Can See Everything and Musk",
-    "We Were Here counts Priyanka Chopra Jonas among its executive producers"
+    "Coal India is exploring boreholes and inert gas to tackle toxic air",
+    "State-run ECL runs the mine with a private partner",
+    "CM Suvendu Adhikari says the state would accept a CBI probe"
    ],
    "source": "Deccan Herald",
-   "url": "https://deccanherald.com/entertainment/pranav-bhasins-we-were-here-in-oscars-shortlist-gondhal-angh-out-of-race-4255798"
+   "url": "https://www.deccanherald.com/india/west-bengal/hope-fades-anguish-mounts-as-18-bodies-recovered-from-chinakuri-mine-40-still-missing-4257257"
+  },
+  {
+   "id": "world-djibouti-tanker",
+   "cat": "world",
+   "title": "Sunk Off Djibouti",
+   "headline": "Oil tanker sinks after being hit by a projectile off Djibouti, with four crew missing",
+   "sub": "Nineteen of 23 crew were rescued by a passing sailing yacht; no group has claimed the attack",
+   "dek": "The Gulf of Aden turns perilous for shipping once more",
+   "body": [
+    "An oil tanker sank on Wednesday after an unknown projectile struck it about 33 nautical miles northeast of Djibouti, near the Bab al-Mandeb Strait, according to the UK Maritime Trade Operations centre. Security firm Vanguard Tech said 23 crew were aboard; 19 were picked up by a sailing yacht whose master saw the strike, and four are missing.",
+    "Orbital Risk Intelligence said the likely target was the Dominica-flagged tanker Lilac, owned by Saudi-based Bakri Group, though this has not been confirmed. Analysts said the attack fits the Houthi target profile, but no group has claimed it. UKMTO separately reported a second tanker attack near Basra in southern Iraq on the same day."
+   ],
+   "points": [
+    "Djibouti's coast guard is coordinating the search",
+    "The last confirmed Houthi strike on a merchant ship was on August 24",
+    "UKMTO urged vessels to transit with caution"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti"
+  },
+  {
+   "id": "world-balochistan-attack",
+   "cat": "world",
+   "title": "Highway at Pasni",
+   "headline": "Separatist gunmen kill 10 civilians on a coastal highway near Pasni in Pakistan's Balochistan",
+   "sub": "A soldier and six attackers also died; the Balochistan Liberation Front said it targeted navy posts",
+   "dek": "Another blow to a province central to Pakistan's mining hopes",
+   "body": [
+    "Gunmen opened fire on vehicles on a coastal highway near Pasni, in Balochistan's Gwadar district, killing at least 10 civilians and wounding three, Pakistan's military said. According to the military, the attackers turned on travellers after failing to storm the town, and a soldier and six fighters, including a woman, were killed before a clearance operation began.",
+    "The Balochistan Liberation Front said its fighters had attacked navy and coastguard headquarters in Pasni. Interior Minister Mohsin Naqvi blamed Baloch armed groups that the government says India supports, a charge India denies. The attack came less than two weeks after separatists struck the Reko Diq copper-gold mine, where eight hostages were killed."
+   ],
+   "points": [
+    "Balochistan is central to China's infrastructure projects",
+    "Reko Diq is Pakistan's largest mining project",
+    "Security forces launched a clearance operation around Pasni"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"
+  },
+  {
+   "id": "india-delhi-sir-deadline",
+   "cat": "india",
+   "title": "More Time to Enrol",
+   "headline": "Supreme Court asks Election Commission to extend Delhi voter enumeration deadline to December 31",
+   "sub": "The final electoral roll for Delhi's special intensive revision must now be published by January 31, 2027",
+   "dek": "A longer window for voters who fell off the rolls",
+   "body": [
+    "A Supreme Court bench led by Chief Justice Surya Kant on Wednesday asked the Election Commission to extend the deadline for submitting enumeration forms in Delhi's Special Intensive Revision to December 31. Claims and objections must be settled by January 15, 2027, and the final roll published by January 31. The order came on a petition by RTI activists Anjali Bharadwaj and Amrita Johri.",
+    "About 47 lakh voters had been placed in the absent, shifted, dead or duplicate category, and the Commission's December 8 note showed 95,358 of their forms collected. The Commission's counsel said wide publicity had been given and about one lakh voters added. The court declined to issue a general order restoring old voter ID numbers for those who had filed Form 6."
+   ],
+   "points": [
+    "Booth Level Officers must keep physical forms available",
+    "Notices are to run in English and regional languages",
+    "Around 5.5 lakh Form 6 applications had been received"
+   ],
+   "source": "LiveLaw",
+   "url": "https://www.livelaw.in/top-stories/delhi-sir-supreme-court-asks-eci-to-extend-deadline-to-submit-enumeration-forms-to-december-31-final-voter-roll-by-january-31-562808"
+  },
+  {
+   "id": "world-iraq-brigades",
+   "cat": "world",
+   "title": "Orders to Disband",
+   "headline": "Iraq's prime minister orders Kataib Hezbollah-linked militia brigades to disband within 72 hours",
+   "sub": "Fighters must move to state camps and hand over weapons, vehicles and buildings to the government",
+   "dek": "Baghdad tests how far its writ runs over armed factions",
+   "body": [
+    "Iraqi Prime Minister Ali al-Zaidi has ordered brigades of the Popular Mobilisation Forces linked to Kataib Hezbollah to disband, giving their fighters 72 hours to move to designated camps and surrender weapons, vehicles and buildings to the state. The order, announced by military spokesperson Sabah al-Numan, names the 45th, 46th and 47th brigades and a regional operations command.",
+    "The step followed the group's refusal to leave its Jurf al-Sakhar stronghold by a Tuesday deadline. A Kataib Hezbollah spokesperson said the decision broke agreements with the ruling coalition but urged fighters to show restraint, while the Defence Ministry warned against taking up arms. Al-Zaidi has also threatened to take over Kurdish-run oilfields in a crackdown on smuggling."
+   ],
+   "points": [
+    "Camps are assigned in Balad, al-Khalis and Karbala",
+    "Reuters reported at least 2,000 fighters still in the area",
+    "The US designates Kataib Hezbollah a terrorist group"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"
+  },
+  {
+   "id": "world-epstein-act",
+   "cat": "world",
+   "title": "Law by Default",
+   "headline": "Second Epstein files transparency bill is set to become law without President Trump's signature",
+   "sub": "The measure lets victims, state prosecutors and lawmakers sue the Justice Department over file releases",
+   "dek": "No signature from the White House, a new law all the same",
+   "body": [
+    "A second Epstein Files Transparency Act was set to become law at midnight on Thursday even without President Donald Trump's signature. The House passed it 419-4 on December 1 and the Senate approved it by unanimous consent the next day. Trump had been noncommittal, saying earlier this month that Congress had more important things to do.",
+    "The bill tightens the disclosure rules of the original act and allows victims, state prosecutors and members of Congress to sue the Justice Department in federal court over noncompliance. Its sponsor, Republican Representative Thomas Massie, says the department has withheld more than three million files. The Justice Department has criticised the bill, saying it would require it to violate court orders."
+   ],
+   "points": [
+    "The House vote was 419 to 4",
+    "Massie argues a pocket veto is not available",
+    "The White House did not respond to requests for comment"
+   ],
+   "source": "NBC New York",
+   "url": "https://www.nbcnewyork.com/news/national-international/new-epstein-files-bill-to-become-law/6585591/"
+  },
+  {
+   "id": "world-spain-kitchen-verdict",
+   "cat": "world",
+   "title": "Operation Kitchen",
+   "headline": "Spain's former interior minister Jorge Fernandez Diaz is sentenced to 12 years in the Kitchen case",
+   "sub": "The High Court found he and his deputy used the ministry to spy on the PP's ex-treasurer Luis Barcenas",
+   "dek": "A 2013 operation finally meets its verdict",
+   "body": [
+    "Spain's High Court on Tuesday sentenced former interior minister Jorge Fernandez Diaz and his former deputy Francisco Martinez to 12 years and three months in prison each over a 2013 operation, known as Kitchen, to secretly obtain material held by Luis Barcenas, the former treasurer of the Popular Party. The court said they had used state structures to pervert the ministry's purpose.",
+    "The convictions cover revealing secrets, a cover-up and embezzlement of public funds. Three police commissioners received 11 years and 11 months each, and the Barcenas family driver nine years and three months. The defendants had argued it was a lawful hunt for hidden money, which the court rejected. The ruling can be appealed to the Supreme Court."
+   ],
+   "points": [
+    "Fernandez Diaz served under PM Mariano Rajoy from 2011 to 2016",
+    "The court imposed the maximum sentence the law allows",
+    "The PP won a snap election last month"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case"
+  },
+  {
+   "id": "business-sensex-slide",
+   "cat": "business",
+   "title": "A 923-Point Drop",
+   "headline": "Sensex sinks 923 points and Nifty ends at 25,667 as PSU banks and IT stocks lead a broad sell-off",
+   "sub": "Only FMCG and metal shares gained as worries over global cues and tighter monetary policy weighed",
+   "dek": "Dalal Street flinches at the global mood",
+   "body": [
+    "Indian shares fell sharply on Wednesday. The BSE Sensex lost 922.59 points, or 1.09%, to close at 83,537.32, and the Nifty 50 dropped 233.90 points, or 0.9%, to 25,666.70. Mid-cap and small-cap indices slipped by about 0.8% each, and 22 of the 30 Sensex stocks ended the day lower.",
+    "The Nifty PSU Bank index fell nearly 4%, the worst sectoral performer, while bank, IT and oil and gas stocks also lagged. HCL Technologies, State Bank of India and Infosys were among the heaviest losers. Analysts cited global risk aversion, weak tech stocks overseas, inflation worries and uncertainty over the tariff structure of an interim India-US trade deal."
+   ],
+   "points": [
+    "Sun Pharma, Tata Steel and Power Grid led the Sensex gainers",
+    "FMCG and metal were the only sectoral gainers",
+    "TCS also closed lower"
+   ],
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
+  },
+  {
+   "id": "business-chip-rally",
+   "cat": "business",
+   "title": "Chips Lead the Way",
+   "headline": "Wall Street rebounds as chipmakers rally on US-China export hopes and an $8.5 billion Micron-Apple deal",
+   "sub": "The Nasdaq rose 1.48% and the S&P 500 1.17%, while the Dow added 0.43% to close at 47,916",
+   "dek": "A summit dinner echoes through the chip sector",
+   "body": [
+    "US stocks bounced back on Wednesday, led by semiconductor shares. The Nasdaq Composite climbed 1.48% to 23,448, the S&P 500 gained 1.17% to 6,974 and the Dow added 0.43% to 47,916. Reports suggested Washington is willing to export more chips to China after a meeting between Presidents Donald Trump and Xi Jinping.",
+    "Apple also announced an $8.5 billion deal with Micron for specialised memory for its in-house modems, to be made at Micron's Virginia plant. AMD rose about 9.3% and Micron about 7.9% ahead of Micron's earnings on Thursday. Stellantis fell 9.6% on reports of delayed supplier payments, and gold slipped 1.67%."
+   ],
+   "points": [
+    "The 10-year Treasury yield eased to 4.84%",
+    "Homebuilder sentiment fell to a 15-year low",
+    "Energy shares declined on the day"
+   ],
+   "source": "The Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+  },
+  {
+   "id": "tech-states-sue-ai",
+   "cat": "tech",
+   "title": "Four States vs AI",
+   "headline": "Four US states sue major AI developers in a bid to pause work on the most advanced models",
+   "sub": "New Mexico leads the federal suit, joined by Rhode Island, Kentucky and New Hampshire",
+   "dek": "A courtroom becomes the newest arena for AI safety",
+   "body": [
+    "New Mexico, joined by Rhode Island, Kentucky and New Hampshire, has filed a federal lawsuit in Rhode Island asking a court to pause development of advanced AI models until independent safety oversight is in place. The suit names ten companies, among them Alphabet, Google, OpenAI, Anthropic, SpaceX, Alibaba, DeepSeek, Moonshot AI and Z.ai.",
+    "The states want company-funded independent monitors, public disclosure of safety incidents, a finding that firms are liable for harms from high-risk development, and limits on agreements that silence would-be whistleblowers. Attorney General Raul Torrez said catastrophic risks can no longer be ignored. Anthropic said it supports strong oversight but disputes the allegations."
+   ],
+   "points": [
+    "The case was filed in the US District Court for Rhode Island",
+    "Only Anthropic had responded at publication time",
+    "Torrez also plans a state bill next year"
+   ],
+   "source": "Source New Mexico",
+   "url": "https://sourcenm.com/2026/12/16/new-mexico-leads-lawsuit-against-major-ai-companies-for-developing-high-risk-models/"
+  },
+  {
+   "id": "tech-recruitment-ring",
+   "cat": "tech",
+   "title": "A Fake Job Pipeline",
+   "headline": "Anthropic, OpenAI and Meta disrupt a Moscow-based scheme luring job seekers toward Russia's war",
+   "sub": "The operation promised noncombat jobs, mainly in Southern Africa, and used AI tools as its back office",
+   "dek": "Behind the job advert, a road to the front",
+   "body": [
+    "Anthropic says a Moscow-registered software firm, Skala Technologies, used its Claude models as a back office for a deceptive recruitment drive aimed mainly at job seekers in Southern Africa. Recruits were offered noncombat roles with Russia's armed forces but, according to the report, were meant to be enlisted as frontline soldiers, and a promised $15,000 payment was not meant to be paid in full.",
+    "The tools were used to build a recruitment database, draft scripts in three languages, plan travel and run a visa app. About 190 people entered the pipeline in September, at least 15 reached Russia and one was recorded as enlisted. Anthropic banned the accounts, Meta removed the network and its WhatsApp accounts, and OpenAI disrupted related activity."
+   ],
+   "points": [
+    "Targets included Zimbabwe, Eswatini, DR Congo and Botswana",
+    "The firm had at least 52 staff in five Moscow offices",
+    "Claude refused requests such as faking a bank statement"
+   ],
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+  },
+  {
+   "id": "science-priapulid-genomes",
+   "cat": "science",
+   "title": "Worms Time Forgot",
+   "headline": "First chromosome-scale genomes of priapulid worms show DNA little changed over 450 million years",
+   "sub": "The Cambrian-era marine worms kept ancient gene groupings that insects and nematodes lost",
+   "dek": "Living fossils turn out to be genetic archives",
+   "body": [
+    "Researchers at Queen Mary University of London have produced the first chromosome-scale genome assemblies of priapulids, marine worms whose body plans have barely changed since they appeared about 540 million years ago. Writing in Nature, they report that the two species studied, collected in Sweden, still share eight matching chromosomes after about 450 million years of separate evolution.",
+    "Compared with arthropods and nematodes, the priapulid genomes show far less shuffling of chromosomes and loss of genes, and they keep linked gene groups also found in jellyfish, sponges and molluscs. The team also found a whole-genome duplication that did not spark a burst of new species: only 22 priapulid species survive today."
+   ],
+   "points": [
+    "One species has 13 chromosomes, the other 14",
+    "Adults range from 0.2 mm to 39 cm long",
+    "The work sheds light on how the Ecdysozoa group evolved"
+   ],
+   "source": "EurekAlert!",
+   "url": "https://www.eurekalert.org/news-releases/1156268"
+  },
+  {
+   "id": "science-nature-overshoot",
+   "cat": "science",
+   "title": "Nature's Shortcut",
+   "headline": "Protecting and restoring nature could halve the years the world spends above 1.5C, study finds",
+   "sub": "Modelling suggests land-based action could cut the overshoot period from 68 years to 32",
+   "dek": "Forests and farms as a brake on warming",
+   "body": [
+    "Faster protection and restoration of nature, together with better land management, could shorten the period the planet spends above 1.5C of warming from 68 years to 32, according to a study in Nature Communications by Conservation International, the Potsdam Institute for Climate Impact Research and Global Optimism. Peak warming would also be 0.06C to 0.13C lower.",
+    "That would require farms, forests and grazing land to switch from a net source of greenhouse gases to a net sink by 2035, absorbing about 6 billion tonnes of CO2-equivalent a year by 2050. Halving the loss of forests, peatlands and mangroves within a decade could alone avoid about 3 billion tonnes of emissions a year by 2035."
+   ],
+   "points": [
+    "Land use now emits about 10.5 billion tonnes a year",
+    "Only about 3% of climate finance goes to land use",
+    "Natural regrowth costs about $25 a tonne of CO2"
+   ],
+   "source": "EurekAlert!",
+   "url": "https://www.eurekalert.org/news-releases/1156176"
+  },
+  {
+   "id": "health-kenya-anthrax",
+   "cat": "health",
+   "title": "The Sabaki Hippo",
+   "headline": "Five die and 23 are hospitalised in Kenya after eating meat from an anthrax-infected hippo",
+   "sub": "More than 1,000 people in Kilifi County are being monitored, and those exposed are getting antibiotics",
+   "dek": "A shared carcass turns into a public health emergency",
+   "body": [
+    "Five people have died and 23 have been admitted to hospital in Kenya's coastal Kilifi County after villagers ate meat from a sick hippo found floating in the Sabaki River. Laboratory tests on samples from the animal and from patients confirmed anthrax. The first patients sought care on December 7, and the most recent death was reported on December 13.",
+    "County health official Peter Mwarogo said more than 1,000 people are believed to have eaten the meat, and 156 others in nearby villages reportedly have symptoms. Health workers have opened two treatment centres, are searching door to door and are giving preventive antibiotics. Officials are weighing mass livestock vaccination and urged residents not to slaughter animals at home over the festive season."
+   ],
+   "points": [
+    "Anthrax mainly affects grazing animals but can spread to people",
+    "It is treatable with antibiotics, and early diagnosis matters",
+    "Over 1,000 residents are under monitoring"
+   ],
+   "source": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/health/anthrax-infected-hippo-meat-kills-5-people-and-sends-23-others-to-hospital-in-kenya"
+  },
+  {
+   "id": "health-galleri-approval",
+   "cat": "health",
+   "title": "One Draw, Many Cancers",
+   "headline": "FDA approves Grail's Galleri, the first blood test cleared to screen for multiple types of cancer",
+   "sub": "The $799 test is for adults aged 50 and over and is meant to complement, not replace, standard screening",
+   "dek": "A new screening tool, with caveats attached",
+   "body": [
+    "The US Food and Drug Administration has approved Galleri, a blood test from California-based Grail that screens for about 100 cancer types and subtypes from a single draw. It is cleared for adults aged 50 and older who are not suspected of having cancer, requires a prescription and costs $799 for those paying themselves; insurance coverage is still unclear.",
+    "In a study of about 35,000 adults in the US and Canada, the test found 35% of cancers over 12 months, and about 77% of positive results were confirmed as cancer. The FDA said false positives and false negatives are the main risks. Experts stress that a negative result does not rule out cancer and that the test should not replace mammograms or other screening."
+   ],
+   "points": [
+    "Approval came on December 15",
+    "The false positive rate was 0.15% in the US-Canada study",
+    "It is weaker at detecting thyroid, brain and skin cancers"
+   ],
+   "source": "ABC News",
+   "url": "https://abcnews.com/GMA/Wellness/fda-approves-blood-test-detecting-multiple-types-cancer/story?id=138946842"
+  },
+  {
+   "id": "sports-ipl-record",
+   "cat": "sports",
+   "title": "Twenty-Eight Crore",
+   "headline": "Mumbai Indians sign Matheesha Pathirana for a record Rs 28 crore at the IPL 2027 auction in Goa",
+   "sub": "Uncapped Delhi wicketkeeper Siddharth Joon went to Lucknow for Rs 19.75 crore, a record for his category",
+   "dek": "Goa's auction table rewrites the record books",
+   "body": [
+    "Mumbai Indians bought Sri Lankan fast bowler Matheesha Pathirana for Rs 28 crore at the IPL 2027 mini-auction in Goa, the highest bid in the league's history, beating Rishabh Pant's Rs 27 crore from 2024. Mumbai spent 92.6% of its purse on him. Under salary cap rules he will be paid Rs 18 crore, the overseas maximum at mini-auctions.",
+    "Siddharth Joon, a 20-year-old uncapped wicketkeeper-batter from Delhi, went to Lucknow Super Giants for Rs 19.75 crore, about 66 times his base price. Delhi Capitals signed England pacer Sonny Baker for Rs 24 crore, and Kolkata bought Ben Stokes for Rs 14 crore. The ten franchises spent Rs 223.2 crore on 68 players, 43 of them uncapped."
+   ],
+   "points": [
+    "Sunrisers paid Rs 15.25 crore for leg-spinner Bailapudi Yeswanth",
+    "Rajasthan signed Bangladesh pacer Nahid Rana for Rs 15 crore",
+    "Overseas players took 59.8% of total spending"
+   ],
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/amp/cricket/ipl/pathirana-sets-ipl-record-at-28-cr-joon-leads-uncapped-buys-at-19-75-cr-126121601271_1.html"
+  },
+  {
+   "id": "sports-rohit-179",
+   "cat": "sports",
+   "title": "Rohit's 179",
+   "headline": "Rohit Sharma's 179 powers India to a 96-run win over Sri Lanka in Bengaluru, levelling the series",
+   "sub": "India piled up 397 for 8 before bowling Sri Lanka out for 301 despite Dunith Wellalage's 94",
+   "dek": "Eleven sixes and a series back in balance",
+   "body": [
+    "Rohit Sharma struck 179 off 122 balls, with 16 fours and 11 sixes, as India beat Sri Lanka by 96 runs in the second one-day international at Bengaluru's Chinnaswamy Stadium on Wednesday. It was his 37th ODI century. He shared an opening stand of 143 with Shubman Gill, who made 52, and Ishan Kishan's 64 off 46 balls lifted India to 397 for 8.",
+    "Sri Lanka were bowled out for 301 in 39.4 overs. Dunith Wellalage hit 94 off 65 balls and Wanindu Hasaranga 58, but Mohammed Siraj took three wickets, with two each for Gurnoor Brar, Jasprit Bumrah and Nitish Kumar Reddy. The three-match series is level at 1-1 heading into the decider in Ahmedabad on Saturday."
+   ],
+   "points": [
+    "Rohit fell 21 runs short of a double century",
+    "Wellalage's 94 included seven sixes",
+    "The decider is in Ahmedabad on Saturday"
+   ],
+   "source": "Onmanorama",
+   "url": "https://www.onmanorama.com/sports/cricket/2026/12/16/rohit-sharma-lights-up-bengaluru-with-179-as-india-level-series-with-sri-lanka.html"
+  },
+  {
+   "id": "sports-squash-quarters",
+   "cat": "sports",
+   "title": "Into the Last Eight",
+   "headline": "India's men beat Germany to reach the World Squash Team Championships quarter-finals in Korea",
+   "sub": "Abhay Singh and Velavan Senthilkumar won in straight games; India's women lost 2-0 to Hong Kong",
+   "dek": "A clean sweep in Cheongju, and Switzerland next",
+   "body": [
+    "India's men reached the quarter-finals of the World Squash Team Championships in Cheongju, South Korea, with a 2-0 win over Germany in the round of 16 on Wednesday. Abhay Singh beat Raphael Kandra 15-13, 11-4, 12-10, and Velavan Senthilkumar defeated Yannik Omlor 11-4, 11-6, 11-8. They will face Switzerland for a place in the semi-finals.",
+    "India's women went out at the same stage, losing 2-0 to Hong Kong. Anahat Singh won the opening game against Chan Sin Yuk but lost the next three, and Joshna Chinappa was beaten in five games by Tse Yee Lam Toby. The women now move to the classification matches for ninth to 16th place."
+   ],
+   "points": [
+    "Both men's wins came in straight games",
+    "Abhay Singh's first game went to 15-13",
+    "Switzerland await in the quarter-finals"
+   ],
+   "source": "The Bridge",
+   "url": "https://thebridge.in/squash/india-men-quarterfinals-world-team-championships-2026-58708"
+  },
+  {
+   "id": "sports-brisbane-list",
+   "cat": "sports",
+   "title": "Brisbane's First 38",
+   "headline": "IOC names 38 sports for Brisbane 2032, leaving hockey and T20 cricket to compete for the last places",
+   "sub": "Nine more sports or disciplines will be added from two pools, with a final decision due in April 2027",
+   "dek": "Hockey, an Olympic staple, must now make its case",
+   "body": [
+    "The International Olympic Committee has announced the first 38 sports and disciplines for the 2032 Brisbane Games, among them athletics, badminton, boxing, shooting, wrestling, table tennis and weightlifting. Hockey and T20 cricket were not on the initial list, nor were water polo, surfing, golf, or baseball and softball, all of which remain in contention.",
+    "Nine more sports or disciplines will be picked from two pools: existing Olympic events such as hockey, golf, modern pentathlon and equestrian, and proposed additions including T20 cricket, flag football, sport climbing, karate and skateboarding. IOC sports director Pierre Ducrey said events were judged on global appeal, cost, complexity and athlete participation."
+   ],
+   "points": [
+    "A final decision on the programme is due in April 2027",
+    "Football, tennis and rugby sevens made the first cut",
+    "Surfing and skateboarding must also win their places"
+   ],
+   "source": "The New Daily",
+   "url": "https://www.thenewdaily.com.au/sport/olympics/2026/12/16/brisbane-olympics-chosen-sports"
+  },
+  {
+   "id": "culture-bbc-levy",
+   "cat": "culture",
+   "title": "A £150 Levy",
+   "headline": "UK confirms every household will pay a £150 levy to replace the BBC licence fee",
+   "sub": "Prime Minister Andy Burnham said poorer homes will get help and the levy will not run through council tax",
+   "dek": "A new way to pay for an old broadcaster",
+   "body": [
+    "Every household in Britain will pay a £150 annual levy to fund the BBC, replacing the £180 licence fee, Prime Minister Andy Burnham confirmed in an interview with ITV News at the end of the G20 summit in Miami. Culture Secretary Lisa Nandy was due to set out the details to Parliament on Wednesday in a White Paper on renewing the BBC's charter.",
+    "Burnham said some households would pay the full amount but others would get help, and ruled out collecting the levy through council tax or income tax. He called it the fairest option and said the BBC matters more than ever amid misinformation. Conservative leader Kemi Badenoch said the plan breaks Labour's 2024 pledge not to raise taxes on working people."
+   ],
+   "points": [
+    "The current licence fee is £180 a year",
+    "A tax on streaming services was dropped",
+    "The collection method has not yet been set out"
+   ],
+   "source": "ITV News",
+   "url": "https://www.itv.com/news/2026-12-16/every-household-to-pay-150-levy-to-replace-bbc-licence-fee-burnham-reveals"
   }
  ],
  "briefs": [
   {
-   "cat": "business",
-   "text": "Sensex ended 143 points lower and Nifty closed at 25,901 on Tuesday after volatile trade, as the Nifty Pharma index rose 1.2%.",
-   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
+   "cat": "world",
+   "text": "Saudi Arabia said it intercepted a Houthi cruise missile aimed at Riyadh; the Houthis reported overnight airstrikes in Yemen.",
+   "url": "https://justsecurity.org/179053/early-edition-december-16-2026"
+  },
+  {
+   "cat": "world",
+   "text": "A UN commission of inquiry found Russia broke international law by forcing Ukrainian children into its education system.",
+   "url": "https://justsecurity.org/179053/early-edition-december-16-2026"
+  },
+  {
+   "cat": "world",
+   "text": "South Korea's President Lee will hold a summit with Donald Trump at Mar-a-Lago on Friday.",
+   "url": "https://justsecurity.org/179053/early-edition-december-16-2026"
   },
   {
    "cat": "business",
-   "text": "India's overall trade deficit widened to $33.54 billion in November as gold imports jumped 140.77% to $9.68 billion.",
-   "url": "https://www.tribuneindia.com/news/commerce-ministry-data/indias-november-exports-rise-10-22-reach-usd-79-48-billion-overall-trade-deficit-widens-to-usd-33-54-billion"
+   "text": "Klarna agreed to pay $16 million to settle US FTC claims that it misled customers about purchase protection and refunds.",
+   "url": "https://justsecurity.org/179053/early-edition-december-16-2026"
   },
   {
    "cat": "india",
-   "text": "Amit Shah chairs a meeting in New Delhi today between the Odisha and Chhattisgarh chief ministers on sharing Mahanadi waters.",
-   "url": "https://thereader.ai/news/politics/the-hindu-morning-digest-december-15-2026-6b209828f4967e0e7c7ab800"
+   "text": "The Supreme Court Collegium recommended Punjab and Haryana High Court Chief Justice Ashwani Kumar Mishra for elevation.",
+   "url": "https://www.livelaw.in/top-stories/supreme-court-daily-round-up-december-16-2026-562893"
+  },
+  {
+   "cat": "india",
+   "text": "The Supreme Court extended the deadline for holding Maharashtra's local body elections to April 30, 2027.",
+   "url": "https://www.livelaw.in/top-stories/supreme-court-daily-round-up-december-16-2026-562893"
   },
   {
    "cat": "culture",
-   "text": "You Can See Everything, a film about Elizabeth Holmes, made three Oscar shortlists: documentary, cinematography and score.",
-   "url": "https://www.clickorlando.com/entertainment/2026/12/15/oscar-shortlists-feature-digger-dune-part-three-taylor-swift-and-a-lot-of-the-odyssey/"
-  },
-  {
-   "cat": "world",
-   "text": "Norway is giving $20 million to the IAEA to help keep Ukraine's nuclear plants operating safely as winter accident risks rise.",
-   "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"
-  },
-  {
-   "cat": "world",
-   "text": "King Mohammed VI named Zineb Bentahila as Morocco's ambassador to Israel, a first in relations between the two countries.",
-   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
+   "text": "The Supreme Court held that hotels need a separate copyright licence to play music in guest rooms through TVs.",
+   "url": "https://www.livelaw.in/top-stories/supreme-court-daily-round-up-december-16-2026-562893"
   },
   {
    "cat": "sports",
-   "text": "Manchester City's appeal against a ruling of serious Premier League financial breaches is under way in London before a three-member panel.",
-   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
+   "text": "Manchester City beat 10-man Bradford City 5-0 at the Etihad to reach the Carabao Cup semi-finals.",
+   "url": "https://www.skysports.com/football/news/13624192/man-city-5-0-bradford-enzo-marescas-side-ease-into-carabao-cup-semi-finals"
   },
   {
    "cat": "health",
-   "text": "A Vanderbilt pilot study in 16 women found the diabetes drug empagliflozin cut blood markers of vascular inflammation within two weeks.",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm"
+   "text": "The Ebola outbreak has reached 13,068 confirmed cases and 6,499 deaths, nearly all in DR Congo, per CDC data to December 9.",
+   "url": "https://www.contagionlive.com/view/ebola-outbreak-passes-13000-cases-as-drc-deaths-near-6500"
   }
  ]
 }
