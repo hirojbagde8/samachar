@@ -1,0 +1,515 @@
+{
+ "date": "2026-12-19",
+ "edition": 17,
+ "updated": "2026-12-19T05:47:00+05:30",
+ "stories": [
+  {
+   "id": "world-crimea-bridge-strike",
+   "cat": "world",
+   "title": "Night Over Kerch",
+   "headline": "Crimea bridge attacked again, Russian-installed governor says, six days before a holiday truce",
+   "sub": "Traffic was suspended on Friday; Ukraine had not claimed the attack and damage was unclear",
+   "dek": "Six days before the guns are due to pause, the bridge is hit again",
+   "body": [
+    "Traffic on the Kerch Bridge was suspended on Friday after what Sergei Aksyonov, the Russian-installed governor of Crimea, described as a Ukrainian attack. He gave no details of damage. Ukrainian officials made no immediate comment and had not claimed responsibility. Russia's Transport Ministry said trains would run again later in the day, once the line had been inspected.",
+    "The 19-kilometre bridge joins Crimea to Russia's Krasnodar region and was badly damaged in attacks last month. Three separate 48-hour ceasefires, pushed by US President Donald Trump, are planned between December 24 and January 8, covering Western Christmas, New Year and Orthodox Christmas. Russia said on Thursday that it would extend them to the Black Sea."
+   ],
+   "points": [
+    "Traffic suspended on Friday, with damage not yet known",
+    "Second month running in which the bridge has been attacked",
+    "Three 48-hour ceasefires are planned from December 24"
+   ],
+   "source": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2026-12-18/ukraine-strikes-crimean-bridge-according-to-russian-officials/107519126"
+  },
+  {
+   "id": "world-iran-tanker-record",
+   "cat": "world",
+   "title": "Eight Ships, One Day",
+   "headline": "At least eight oil tankers hit in 24 hours, the most in a single day since the Iran war began",
+   "sub": "Maritime security sources blame Iran; sailors are missing off Saudi Arabia and Djibouti",
+   "dek": "From Basra to Djibouti, a dangerous day to carry oil",
+   "body": [
+    "At least eight oil tankers were hit within 24 hours, the highest one-day count since the US-Israeli war on Iran began. Reuters, citing maritime security sources, attributed the strikes to Iran, which did not immediately respond to Al Jazeera. Ships were struck off Basra in Iraq, at Fujairah in the United Arab Emirates and in the Strait of Hormuz.",
+    "Three sailors are missing from the Mulberry, which was hit off Saudi Arabia while carrying about two million barrels of oil from Basra. The tanker Lilac sank off Djibouti on Wednesday; 19 people were rescued and seven are missing. Reuters reports that Yemen's Houthis may have carried out that attack, though they have not claimed it."
+   ],
+   "points": [
+    "Six of the eight tankers were carrying crude oil",
+    "Ten people are missing from two ships",
+    "Iraq's army called the drones off Basra unidentified"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+  },
+  {
+   "id": "world-japan-defence-overhaul",
+   "cat": "world",
+   "title": "Tokyo Redraws the Map",
+   "headline": "Japan approves a 66.3 trillion yen defence plan in its first strategy overhaul since 2022",
+   "sub": "The five-year budget is up from 43 trillion yen, and China has accused Tokyo of neo-militarism",
+   "dek": "Three documents, five years and a much larger budget",
+   "body": [
+    "Japan's cabinet has approved three security documents that will guide its defence policy for roughly a decade, the first revision of the set since 2022. The build-up programme allots about 66.3 trillion yen, or some $411 billion, for the five years starting in April 2027. The plan it replaces was worth 43 trillion yen.",
+    "The strategy again describes China as the greatest strategic challenge Japan has faced, and Beijing accused Tokyo of \"neo-militarism\". Japan plans a submarine with vertical missile launchers and will study nuclear propulsion, aiming for a conclusion in fiscal 2027. It is keeping its three non-nuclear principles."
+   ],
+   "points": [
+    "With related spending, the five-year total is put at about 90 trillion yen",
+    "Spending in fiscal 2031 would be roughly 3% of projected GDP",
+    "New interceptors are planned against hypersonic glide weapons"
+   ],
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/18/japan-new-defense-strategy/"
+  },
+  {
+   "id": "world-lampedusa-shipwreck",
+   "cat": "world",
+   "title": "Rocks at Cala Maluk",
+   "headline": "At least 16 migrants, eight of them children, die as a dinghy hits rocks off Italy's Lampedusa",
+   "sub": "Thirty-two people survived the wreck of a boat that had left Libya with 49 on board",
+   "dek": "A crossing that ended within reach of land",
+   "body": [
+    "A dinghy carrying 49 people from Libya struck rocks near Cala Maluk on the Italian island of Lampedusa shortly after midnight on Friday. The coast guard says at least 16 people died: eight women, two girls and six boys. Thirty-two people survived, and four of them were taken to hospital. Survivors said one person had fallen overboard earlier.",
+    "Those on board came from Ethiopia, Ghana, Nigeria, Sudan and Somalia, and are reported to have paid between 700 and 6,000 euros each. The International Organization for Migration counts at least 1,186 people drowned or missing on the central Mediterranean route so far this year, and says the true number may be higher."
+   ],
+   "points": [
+    "At least 16 dead, including eight children",
+    "32 survivors, four of them in hospital",
+    "1,186 people dead or missing on the route this year"
+   ],
+   "source": "CBS News",
+   "url": "https://cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island"
+  },
+  {
+   "id": "world-germany-afd-review",
+   "cat": "world",
+   "title": "Article 21",
+   "headline": "German states vote to set up an expert review of whether the far-right AfD could be banned",
+   "sub": "The commission has until November 2027 to report; no ban has been decided",
+   "dek": "A legal question, not yet a legal case",
+   "body": [
+    "The Bundesrat, the chamber that represents Germany's 16 states, voted on Friday to set up a commission on the legal grounds for banning the Alternative for Germany, or AfD. The independent panel must report by November 2027 on whether the party as a whole deliberately works against the country's free, democratic order. No ban has been decided.",
+    "If the evidence is judged clear, the chamber could bring a case before the Constitutional Court, though party bans are rare. A week earlier the AfD took charge of its first state, Saxony-Anhalt. The premier there, Ulrich Siegmund, told the Bundesrat that the move was an attempt to \"get rid of unwelcome competition\"."
+   ],
+   "points": [
+    "The panel reports by November 2027",
+    "Only the Constitutional Court can rule on a ban",
+    "The AfD has led Saxony-Anhalt for about a week"
+   ],
+   "source": "Yahoo News UK",
+   "url": "https://uk.news.yahoo.com/german-states-approve-commission-explore-111900997.html"
+  },
+  {
+   "id": "india-chinakuri-toll-42",
+   "cat": "india",
+   "title": "Pillar No. 74",
+   "headline": "Chinakuri mine toll reported at 42 as rescuers push almost 3 km into the pit near Asansol",
+   "sub": "Twenty workers are still feared trapped, and bodies may be handed to families from Sunday",
+   "dek": "Day six, and the search goes on through gas and damaged shafts",
+   "body": [
+    "Rescuers found six more bodies in the Chinakuri No. 3 colliery near Asansol on Friday, the sixth day of the search, and the toll from the December 13 explosion is now put at 42. Twenty workers were still feared trapped. Teams had reached Pillar No. 74, about 2,990 metres in, slowed by damaged ventilation and dangerous gas.",
+    "Chief Minister Suvendu Adhikari said bodies could be handed over from Sunday if DNA samples match. Early post-mortem findings on seven workers pointed to carbon monoxide poisoning and severe head and chest injuries. The Centre has formed a panel under former secretary Shailesh Kumar Singh, which must report within 15 days, and the state has its own expert committee."
+   ],
+   "points": [
+    "42 dead, up from 36 a day earlier",
+    "The state wants DNA matching finished within four days",
+    "A central panel is to report within 15 days"
+   ],
+   "source": "ETV Bharat",
+   "url": "https://www.etvbharat.com/en/state/west-bengal-asansol-chinakuri-coal-mine-blast-rescue-operation-updates-enn26121801898"
+  },
+  {
+   "id": "india-kodagu-elephant",
+   "cat": "india",
+   "title": "A Morning in Kodagu",
+   "headline": "Wild elephant kills four people near coffee plantations in Karnataka's Kodagu district",
+   "sub": "The animal was still in the area on Friday, and plantation workers were told to stop work",
+   "dek": "Villagers asked to stay indoors while the search continues",
+   "body": [
+    "A wild elephant is reported to have killed four people, two of them women, in Bellur village in Karnataka's Kodagu district on Friday. According to the PTI news agency, they were on their way to work at a plantation. The village lies near Ponnappasanthe in Ponnampet taluk. The district's minister in charge, P M Narendraswamy, was due to visit the site.",
+    "The Forest Department said the elephant was still nearby. It told plantation workers to stop at once and travel home in groups, and asked residents not to go out unnecessarily or let children and elderly people go out alone. Anyone who sees the animal is asked to keep a safe distance and inform the department."
+   ],
+   "points": [
+    "Four people killed, including two women",
+    "Plantation work stopped in the affected area",
+    "Residents told not to gather or take photographs"
+   ],
+   "source": "ThePrint",
+   "url": "https://theprint.in/india/ktaka-four-people-killed-in-wild-elephant-attack-in-kodagu/3130178/"
+  },
+  {
+   "id": "india-session-eve",
+   "cat": "india",
+   "title": "Two Days to Session",
+   "headline": "BJP executive meets in Delhi as Congress prepares its list for Monday's Winter session",
+   "sub": "Four BJP resolutions are planned; Congress wants to raise trade, farmers and delimitation",
+   "dek": "One party in conference, the other drawing up its questions",
+   "body": [
+    "The BJP's National Executive begins a two-day meeting in Delhi today, with more than 360 participants expected. Party president Nitin Nabin speaks at the opening session at 4 pm, and Prime Minister Narendra Modi will deliver the closing address. Four resolutions are planned, on the political situation, the women's reservation law, economic reforms and recent trade agreements.",
+    "Parliament's Winter session opens on Monday and is due to end on December 30. Congress leaders told ETV Bharat that the party will raise the India-US trade deal, farmers' difficulties, alleged manipulation of voter lists and the new delimitation law. Two of its allies, the RJD and the NCP-SP, voted for that law earlier this month."
+   ],
+   "points": [
+    "BJP National Executive: December 19-20, East Delhi",
+    "Winter session: December 21-30",
+    "Congress plans nationwide protests on December 28"
+   ],
+   "source": "Deccan Herald",
+   "url": "https://www.deccanherald.com/india/prime-minister-narendra-modi-to-deliver-valedictory-speech-during-bjps-two-day-national-executive-4259913"
+  },
+  {
+   "id": "india-modi-eisenkot-call",
+   "cat": "india",
+   "title": "A Call From Jerusalem",
+   "headline": "Modi and Israel's new prime minister, Gadi Eisenkot, pledge closer ties in a phone call",
+   "sub": "The two discussed West Asia, trade, defence, farming and technology on Friday",
+   "dek": "A new voice on a familiar line",
+   "body": [
+    "Prime Minister Narendra Modi took a phone call on Friday from Gadi Eisenkot, who became Israel's prime minister on December 10. Mr Modi congratulated him on his election. The two leaders reaffirmed their commitment to the strategic partnership between their countries and agreed to stay in touch, according to the PTI news agency.",
+    "They also exchanged views on West Asia, where Mr Modi repeated India's support for lasting peace and stability. Other subjects included trade and investment, defence and security, agriculture, and technology and innovation. Mr Eisenkot succeeded Benjamin Netanyahu, with whom Mr Modi had a warm personal relationship."
+   ],
+   "points": [
+    "The call took place on Friday, December 18",
+    "Mr Eisenkot has been in office since December 10",
+    "Mr Modi also announced the call on X"
+   ],
+   "source": "ThePrint",
+   "url": "https://theprint.in/india/modi-new-israel-pm-talk-over-phone-reaffirm-commitment-to-stronger-ties/3130681/"
+  },
+  {
+   "id": "business-boj-rate-hike",
+   "cat": "business",
+   "title": "Back to 1995",
+   "headline": "Bank of Japan raises its key rate to 1.5%, the highest since 1995, in a 7-2 vote",
+   "sub": "Governor Ueda gave no timing for another rise, and the yen's early gains faded",
+   "dek": "Japan's long era of near-zero money slips further away",
+   "body": [
+    "The Bank of Japan raised its overnight rate target to about 1.5% from 1.25% on Friday, taking it to a level last seen in 1995. Seven board members backed the move, while Toichiro Asada and Ayano Sato voted to hold, as they had in September. Governor Kazuo Ueda said the bank has no set pace and decides meeting by meeting.",
+    "The yen strengthened to 160.92 to the dollar after the decision, then slipped back past 161 during Mr Ueda's press conference. He said next spring's wage talks would be a key input for future increases. Currency moves matter more than before, he added, because they can feed into underlying inflation."
+   ],
+   "points": [
+    "Rate target raised from 1.25% to about 1.5%",
+    "Two of nine board members wanted no change",
+    "The bank puts the neutral rate between 1.1% and 2.5%"
+   ],
+   "source": "Babypips",
+   "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
+  },
+  {
+   "id": "business-us-chinese-car-ban",
+   "cat": "business",
+   "title": "No Entry Till 2042",
+   "headline": "US Congress passes a ban on Chinese vehicles until at least 2042 and sends it to Trump",
+   "sub": "The House voted 405-7 after unanimous approval in the Senate",
+   "dek": "Both parties agree on one thing: whose cars stay out",
+   "body": [
+    "The US Congress has passed a bill that would bar the sale or manufacture of Chinese vehicles in the United States until at least 2042. The Senate approved it unanimously on Wednesday night, and the House passed it 405-7 on Thursday. It now goes to President Donald Trump, who has made no public commitment to sign it.",
+    "The sponsors come from both parties: Republicans John Moolenaar and Bernie Moreno, and Democrats Debbie Dingell and Elissa Slotkin. Mr Moreno says the president will approve the bill. The Alliance for Automotive Innovation, an industry group, urged a quick signature, and the head of the United Auto Workers union welcomed it as a first step."
+   ],
+   "points": [
+    "House vote: 405-7, with one member voting present",
+    "The Senate approved the bill unanimously",
+    "The ban would run until at least 2042"
+   ],
+   "source": "The Detroit News (via Yahoo)",
+   "url": "https://www.yahoo.com/news/politics/articles/congress-passes-chinese-car-ban-165242436.html"
+  },
+  {
+   "id": "business-canada-india-pledge",
+   "cat": "business",
+   "title": "Fifteen-Year Promise",
+   "headline": "Goyal says Canada has committed to invest $250 billion in India over 15 years",
+   "sub": "The pledge is part of the trade pact concluded on December 12, which is not yet in force",
+   "dek": "A large number, and a long time in which to keep it",
+   "body": [
+    "Canada has committed $250 billion of foreign direct investment in India over 15 years under the trade agreement announced on December 12, Commerce Minister Piyush Goyal said. The joint statement issued at the time did not mention a dollar figure. The agreement is not yet in force and still faces legal review and parliamentary scrutiny in Canada.",
+    "The clause follows the model of India's pact with the European Free Trade Association, Business Standard reports. If the target is missed, India can take remedial steps, including on tariff concessions, after a three-year grace period. Disagreements would go through three levels of consultation, the last between ministers."
+   ],
+   "points": [
+    "$250 billion over 15 years, according to Mr Goyal",
+    "The EFTA pact carries a $100 billion commitment",
+    "New Zealand pledged $20 billion over 15 years"
+   ],
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/economy/news/india-secures-250-billion-investment-pledge-from-canada-under-fta-goyal-126121801098_1.html"
+  },
+  {
+   "id": "tech-crypto-theft-record",
+   "cat": "tech",
+   "title": "The $9 Billion Hole",
+   "headline": "Crypto thefts pass a record $9 billion in 2026, most of it from a single attack on Binance",
+   "sub": "Researchers blame North Korea-linked hackers for nearly $8 billion; Pyongyang denies it",
+   "dek": "One October break-in accounts for most of the year's losses",
+   "body": [
+    "Thieves have stolen at least $9 billion in cryptocurrency this year, more than double the 2025 total, according to the research firms Chainalysis and TRM. An October attack on the Binance exchange accounts for up to $6.3 billion of that and is believed to be the largest crypto theft on record.",
+    "Chainalysis says hackers linked to North Korea took nearly $8 billion in more than 40 attacks. North Korea denies involvement and says the United States is trying to damage its image. TRM says the number of reported attacks almost tripled in a year, and that artificial intelligence is helping criminals build more convincing scams."
+   ],
+   "points": [
+    "At least $9 billion stolen in 2026",
+    "Up to $6.3 billion was lost in the Binance attack",
+    "TRM puts the rise in losses from cyberattacks at 210%"
+   ],
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/cryptocurrency-thefts-exceed-9-billion-110557759.html"
+  },
+  {
+   "id": "tech-gemini-helium",
+   "cat": "tech",
+   "title": "Hydrogen to Helium",
+   "headline": "Google launches Gemini Helium, replacing its month-old Hydrogen model at the same price",
+   "sub": "Google says the new model matches its predecessor while using over 40% fewer output tokens",
+   "dek": "A short life for one element, and on to the next",
+   "body": [
+    "Google has released Gemini Helium, an AI model that replaces Gemini 4 Hydrogen about a month after that one appeared. The company calls it a faster and more efficient replacement. It says Helium matches Hydrogen's best score on an intelligence benchmark while using over 40% fewer output tokens, and finishes some coding tasks up to twice as fast.",
+    "The price for developers is unchanged at $1.50 per million input tokens and $7.50 per million output tokens. The model is reaching paying subscribers of the Gemini app worldwide, and free users can get it through automatic model selection. The performance figures are Google's own."
+   ],
+   "points": [
+    "Replaces Hydrogen after about a month",
+    "Developer prices stay the same",
+    "Also coming to AI Mode and Workspace for subscribers"
+   ],
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+  },
+  {
+   "id": "science-pristine-galaxy",
+   "cat": "science",
+   "title": "Almost Untouched",
+   "headline": "Astronomers find the most chemically pristine galaxy yet, as it was in the early universe",
+   "sub": "UMP-DLA-1 holds almost nothing but hydrogen and helium left over from the Big Bang",
+   "dek": "Found by accident, and barely touched by stars",
+   "body": [
+    "Astronomers have identified a galaxy, named UMP-DLA-1, with the lowest concentration of heavy elements ever measured in one. Its gas is almost entirely hydrogen and helium from the Big Bang, and carbon is about 11,000 times scarcer than in the Solar System. We see it as it was when the universe was 1.1 billion years old.",
+    "The find was accidental. It came from observations with the GHOST spectrograph on the Gemini South telescope in Chile, and the galaxy probably has fewer than 10,000 stars. Sarah Bosman of the University of Heidelberg and Frederick Davies of the Max Planck Institute for Astronomy led the work, which is published in Nature."
+   ],
+   "points": [
+    "Lowest share of heavy elements measured in a galaxy",
+    "Probably home to fewer than 10,000 stars",
+    "Spotted by chance with Gemini South in Chile"
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
+  },
+  {
+   "id": "science-land-overshoot",
+   "cat": "science",
+   "title": "What the Land Can Do",
+   "headline": "Changing how land is used could halve the years spent above 1.5°C of warming, study finds",
+   "sub": "The overshoot would last 32 years instead of 68, with peak warming slightly lower",
+   "dek": "Forests, fields and food waste, added up",
+   "body": [
+    "Protecting ecosystems, farming differently and restoring land could cut the time the world spends above 1.5°C of warming from 68 years to 32, according to a study in Nature Communications. Peak warming would be 0.06-0.13°C lower. Agriculture, forestry and other land uses currently release about 10.5 billion tonnes of greenhouse gases a year.",
+    "To get there, land would have to absorb more than it emits by 2035. That would mean halving deforestation and the loss of peatlands and mangroves within a decade, and cutting food loss and waste by a quarter. Land-based solutions receive about 3% of global climate finance today, the authors say."
+   ],
+   "points": [
+    "Overshoot cut from 68 years to 32",
+    "Land would need to become a net sink by 2035",
+    "Natural regeneration costs about $25 per tonne of CO2"
+   ],
+   "source": "EurekAlert!",
+   "url": "https://www.eurekalert.org/news-releases/1156176"
+  },
+  {
+   "id": "health-ebola-beni-arson",
+   "cat": "health",
+   "title": "Fire at the Clinic",
+   "headline": "Ebola treatment centre in Beni hit by two arson attacks as WHO chief presses for a truce",
+   "sub": "More than 130 attacks on health facilities have been reported in DR Congo since May",
+   "dek": "The medics need a pause in the fighting",
+   "body": [
+    "WHO chief Tedros Adhanom Ghebreyesus met senior officials in Kinshasa on Friday and called again for fighting to pause wherever Ebola is spreading. Two days earlier, a treatment centre run by Médecins Sans Frontières in Beni was hit by two arson attacks. The outbreak has killed more than 6,600 people and infected over 13,300.",
+    "More than 130 attacks on health facilities have been reported since May. In a survey of 334 households in Beni by the International Rescue Committee, nearly 45% had delayed or avoided medical care for fear of Ebola. Four of the eight affected provinces are seeing violence. Dr Tedros is expected in Bunia and Beni this weekend."
+   ],
+   "points": [
+    "Over 6,600 deaths and 13,300 infections",
+    "Two arson attacks on the Beni centre on Wednesday",
+    "At least 34,000 people displaced by violence in November"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola"
+  },
+  {
+   "id": "health-us-measles-count",
+   "cat": "health",
+   "title": "The Measles Count",
+   "headline": "US raises its 2026 measles death count to 22 in the worst outbreak for about 35 years",
+   "sub": "The CDC had confirmed 9,210 cases by December 17; half of the deaths were in Pennsylvania",
+   "dek": "An old disease, and a count that keeps being revised",
+   "body": [
+    "The US Centers for Disease Control and Prevention on Friday raised its count of measles-related deaths this year to 22, from 17 a week earlier, as it brings its figures into line with state reports. Pennsylvania accounts for 11. The agency had confirmed 9,210 cases by December 17, in the country's worst outbreak in about 35 years.",
+    "In 97% of cases the patient was unvaccinated or their vaccination status was unknown. Some 930 people, about 10% of patients, were admitted to hospital, and the rate was highest, at 17%, among children under five. The Pan American Health Organization withdrew the country's measles-elimination status last month."
+   ],
+   "points": [
+    "22 deaths in 2026, against three last year",
+    "9,210 confirmed cases across 47 jurisdictions",
+    "44 separate outbreaks recorded this year"
+   ],
+   "source": "SRN News",
+   "url": "https://srnnews.com/us-cdc-reports-22-measles-deaths-in-2026/"
+  },
+  {
+   "id": "sports-squash-bronze",
+   "cat": "sports",
+   "title": "Bronze in Cheongju",
+   "headline": "India's men win their first World Squash Team Championships medal after a 2-1 loss to France",
+   "sub": "Velavan Senthilkumar won the opener before France took the next two matches",
+   "dek": "A narrow defeat, and a first medal all the same",
+   "body": [
+    "India's men lost 2-1 to France in the semi-finals of the World Squash Team Championships in Cheongju, South Korea, on Friday, but take home bronze, their first medal at the event. Velavan Senthilkumar gave them the lead by beating world No. 17 Baptiste Masotti 8-11, 11-9, 11-6, 11-4.",
+    "World No. 6 Victor Crouin levelled the tie with an 11-2, 11-8, 11-2 win over Abhay Singh. In the decider, Ramit Tandon lost in four games to Melvil Scianimanico, ranked 22nd. India's men finished fifth at the 2024 edition. The women lost 2-0 to Ireland in the classification round for places nine to twelve."
+   ],
+   "points": [
+    "A first medal for India's men at the championships",
+    "It was also their first semi-final",
+    "28 nations took part in Cheongju"
+   ],
+   "source": "IANS",
+   "url": "https://ianslive.in/india-men-go-down-to-france-in-world-squash-team-championship-semis--20261218194026"
+  },
+  {
+   "id": "sports-india-sri-lanka-decider",
+   "cat": "sports",
+   "title": "Decider in Ahmedabad",
+   "headline": "India and Sri Lanka play for the ODI series in Ahmedabad today, level at 1-1",
+   "sub": "Play starts at 2 pm at the Narendra Modi Stadium, and evening dew could play a part",
+   "dek": "One match left, and everything still to play for",
+   "body": [
+    "India and Sri Lanka meet at the Narendra Modi Stadium in Ahmedabad at 2 pm today, with their three-match ODI series tied at 1-1. Sri Lanka won the opener in Visakhapatnam. India levelled the series in Bengaluru with a 96-run win, in which Rohit Sharma made 179.",
+    "Shubman Gill leads India and Kusal Mendis captains Sri Lanka. Teams batting second have had a slight edge at this ground, and evening dew could help them again. Clear weather is expected. For India, Shreyas Iyer and Ishan Kishan are seen as competing for one place."
+   ],
+   "points": [
+    "The series is level at 1-1",
+    "Start: 2 pm IST, Ahmedabad",
+    "Rohit Sharma made 179 in the second match"
+   ],
+   "source": "CricTracker",
+   "url": "https://www.crictracker.com/cricket-previews/india-vs-sri-lanka-2026-3rd-odi-preview/"
+  },
+  {
+   "id": "sports-adelaide-day-two",
+   "cat": "sports",
+   "title": "Head Digs In",
+   "headline": "Travis Head's unbeaten 65 takes Australia to 108 for 2 after New Zealand make 384",
+   "sub": "Jacob Duffy's 63 stretched New Zealand's innings on day two of the Adelaide Test",
+   "dek": "Runs from the tail, then a steadying hand",
+   "body": [
+    "New Zealand were all out for 384 before tea on the second day in Adelaide, having resumed at 240 for 4. Jacob Duffy made 63 from 102 balls and put on 83 for the eighth wicket with Nathan Smith, who scored 47. Mitchell Starc, who had limped through the first evening, finished with three for 73.",
+    "Australia lost two early wickets in reply but closed on 108 for 2, still 276 runs behind. Travis Head was unbeaten on 65 and Steve Smith on 23. Mitch Swepson also took three wickets, for 93 runs. The first Test in Perth was drawn, so the series remains level."
+   ],
+   "points": [
+    "New Zealand 384; Australia 108 for 2",
+    "Australia trail by 276 runs",
+    "Duffy and Smith added 83 for the eighth wicket"
+   ],
+   "source": "Newser",
+   "url": "https://www.newser.com/article/61a1b142a8ea607b7e81c15f1f74df69/heads-unbeaten-65-steadies-australia-at-108-2-after-new-zealand-posts-384-in-2nd-cricket-test.html"
+  },
+  {
+   "id": "sports-england-johannesburg",
+   "cat": "sports",
+   "title": "Baker's Three",
+   "headline": "England lead South Africa by 310 after bowling them out for 150 in Johannesburg",
+   "sub": "Sonny Baker took three for 18 as the visitors took control of the first Test",
+   "dek": "Two days in, and one side is well ahead",
+   "body": [
+    "England took control of the first Test in Johannesburg on Friday, bowling South Africa out for 150 in reply to their own 372. Sonny Baker took three for 18, with two wickets each for Ollie Robinson and Gus Atkinson. Ryan Rickelton top-scored for the hosts with 40, and Kagiso Rabada was left unbeaten on 25.",
+    "England led by 222 but chose to bat again, and closed on 88 for 2, ahead by 310. Debutant Asa Tribe was 35 not out and Joe Root 20 not out. In the first innings, Ben Duckett had made 94 and Emilio Gay 84, while Anrich Nortje took six for 96."
+   ],
+   "points": [
+    "England 372 and 88 for 2; South Africa 150",
+    "England's lead is 310, with eight wickets in hand",
+    "The second Test starts in Centurion on December 26"
+   ],
+   "source": "Sky Sports",
+   "url": "https://www.skysports.com/cricket/news/13625317/england-build-massive-lead-over-south-africa-as-pace-attack-fires-on-day-two-of-first-test-in-johannesburg"
+  },
+  {
+   "id": "culture-filmfare-ott-satluj",
+   "cat": "culture",
+   "title": "Satluj Takes Ten",
+   "headline": "Satluj wins ten Filmfare OTT Awards, including best film, director and actor",
+   "sub": "Kohrra's second season took eight prizes, and Aryan Khan won for his debut series",
+   "dek": "A big night in Mumbai for the small screen",
+   "body": [
+    "Satluj was the big winner at the seventh Filmfare OTT Awards in Mumbai on Thursday, taking ten prizes. They included best film, best director for Honey Trehan and best actor for Diljit Dosanjh. The second season of Kohrra won eight awards, among them best series and best actress in a drama series for Mona Singh.",
+    "Aryan Khan was named best debut director of a series for The Bads of Bollywood and also won for its dialogue. Jim Sarbh took best actor in a drama series for Made in India: A Titan Story, and Ravi Kishan won the comedy equivalent for Maamla Legal Hai."
+   ],
+   "points": [
+    "Satluj: ten awards, the most of the night",
+    "Kohrra Season 2: eight awards",
+    "Rasika Dugal won for Delhi Crime Season 3"
+   ],
+   "source": "ThePrint",
+   "url": "https://theprint.in/entertainment/filmfare-ott-awards-satluj-aryan-khan/3130071"
+  },
+  {
+   "id": "culture-golmaal-5-trailer",
+   "cat": "culture",
+   "title": "The Gang Returns",
+   "headline": "Golmaal 5 trailer arrives, with Akshay Kumar joining Ajay Devgn's old crew",
+   "sub": "Rohit Shetty's comedy opens in cinemas on January 8, 2027",
+   "dek": "Familiar faces, one newcomer and a hint of magic",
+   "body": [
+    "The trailer for Golmaal 5 was released on Friday, three weeks before the film opens in cinemas on January 8. Rohit Shetty directs again, and Ajay Devgn returns with Arshad Warsi, Tusshar Kapoor, Shreyas Talpade, Kunal Kemmu and Sharman Joshi. Akshay Kumar is the new addition to the long-running comedy series.",
+    "The makers have kept the plot to themselves. The trailer does introduce a schoolgirl from the Jamunadas Boarding School in Ooty who appears to have almost magical abilities, and India TV describes the tone as a horror-comedy."
+   ],
+   "points": [
+    "Release date: January 8, 2027",
+    "Akshay Kumar is new to the series",
+    "Directed by Rohit Shetty"
+   ],
+   "source": "India TV News",
+   "url": "https://www.indiatvnews.com/entertainment/news/golmaal-5-trailer-out-ajay-devgn-akshay-kumar-and-gang-bring-horror-comedy-madness-with-a-magical-twist-2026-12-18-1062216"
+  }
+ ],
+ "briefs": [
+  {
+   "cat": "world",
+   "text": "Israel's new prime minister, Gadi Eisenkot, is due to meet President Trump at Mar-a-Lago on December 22.",
+   "url": "https://www.newarab.com/news/iran-says-no-negotiations-ongoing-us-attacks-gulf-tankers"
+  },
+  {
+   "cat": "world",
+   "text": "Sudan tops the International Rescue Committee's Emergency Watchlist for 2027, its fourth year in first place.",
+   "url": "https://www.newarab.com/news/iran-says-no-negotiations-ongoing-us-attacks-gulf-tankers"
+  },
+  {
+   "cat": "india",
+   "text": "The Supreme Court Collegium has recommended Additional Solicitor General K M Nataraj for appointment as a judge of the court.",
+   "url": "https://www.barandbench.com/news/law-policy/collegium-recommends-appointment-of-asg-km-nataraj-as-supreme-court-judge"
+  },
+  {
+   "cat": "india",
+   "text": "Jharkhand minister Deepak Birua has died in a Mumbai hospital; the state will observe two days of mourning from today.",
+   "url": "https://indianopinion.org/today-in-india-18-december-2026"
+  },
+  {
+   "cat": "india",
+   "text": "Indian and US navies have signed a pact in Washington to help each other rescue submarines in distress.",
+   "url": "https://indianopinion.org/today-in-india-18-december-2026"
+  },
+  {
+   "cat": "business",
+   "text": "The Sensex rose 68 points to 83,654.40 on Friday and the Nifty closed at 25,728.55, but a seven-week rally ended.",
+   "url": "https://www.newsdrum.in/business/sensex-nifty-stock-market-closing-december-18-2026-12921959"
+  },
+  {
+   "cat": "business",
+   "text": "Brent crude rose about 5.1% over the week to nearly $89 a barrel after the attacks on tankers.",
+   "url": "https://www.newsdrum.in/business/sensex-nifty-stock-market-closing-december-18-2026-12921959"
+  },
+  {
+   "cat": "science",
+   "text": "NASA has ended science operations of its NICER X-ray telescope after some six and a half years of extra service.",
+   "url": "https://starlust.org/space-weekly-recap-december-12-december-18-2026-key-stories-you-may-have-missed/"
+  },
+  {
+   "cat": "sports",
+   "text": "India finished the Track Asia Cup cycling meet in New Delhi with 40 medals; Malaysia led the table with 11 golds.",
+   "url": "https://www.wol.com/2026/12/18/indian-sports-wrap-december-18-puducherry-thrash-gujarat-10-2-at-senior-women-national-hockey-championship/"
+  },
+  {
+   "cat": "sports",
+   "text": "Gerwyn Price is out of the World Darts Championship after a 3-2 first-round defeat by Raymond Smith.",
+   "url": "https://dave.sport/news/the-daily-2026-12-18/"
+  }
+ ]
+}
