@@ -1,0 +1,462 @@
+{
+ "date": "2026-12-21",
+ "edition": 19,
+ "updated": "2026-12-21T05:51:00+05:30",
+ "stories": [
+  {
+   "id": "india-winter-session",
+   "cat": "india",
+   "title": "The House Reconvenes",
+   "headline": "Parliament's Winter Session opens today with GST, banking and anti-doping Bills on the government's list",
+   "sub": "An all-party meeting on Sunday set the stage, with the Opposition calling the Dec 21-30 session too short",
+   "dek": "Ten days, a holiday in the middle, and a crowded agenda",
+   "body": [
+    "Parliament's Winter Session begins on Monday and is scheduled to run until December 30. On Sunday, Parliamentary Affairs Minister Kiren Rijiju convened an all-party meeting attended by senior leaders including Defence Minister Rajnath Singh. The government's list includes three GST amendment Bills, a National Anti-Doping (Amendment) Bill, a Bill extending Delhi laws and a Banking Corporate Governance Reforms Bill.",
+    "Opposition parties, led by the Congress and the Trinamool Congress, said the session was too short for meaningful debate and fell across the Christmas period. Congress wants a transparent discussion on the Special Intensive Revision of electoral rolls and the Election Commission's role. The BJP accused the Congress of attacking constitutional bodies whenever election results go against it."
+   ],
+   "points": [
+    "Session runs from December 21 to 30",
+    "Three GST amendment Bills are on the list",
+    "Opposition seeks a debate on the electoral roll revision (SIR)"
+   ],
+   "source": "The Quint",
+   "url": "https://www.thequint.com/news/breaking-news/bjp-opposition-set-stage-winter-session-all-party"
+  },
+  {
+   "id": "world-tel-aviv-protest",
+   "cat": "world",
+   "title": "Fire on the Highway",
+   "headline": "Dozens hurt and 45 arrested as a Netanyahu-led protest against Eisenkot's government blocks a Tel Aviv highway",
+   "sub": "Police said 43 officers were hurt; the government said attacks on Arab citizens cannot be called protest",
+   "dek": "An ousted leader takes his fight from the Knesset to the street",
+   "body": [
+    "Thousands joined a rally in Tel Aviv on Saturday aimed at bringing down Prime Minister Gadi Eisenkot's government, the largest such protest so far. Demonstrators lit bonfires and blocked the city's main highway, and police responded with a water cannon and stun grenades. Police said 43 officers were hurt and 45 people arrested, and at least 34 people were taken to hospital.",
+    "The protest is led by opposition leader Benjamin Netanyahu, unseated after the October 27 election, who calls the government illegitimate because it relies on Arab-party support. He addressed the crowd by livestream and spoke against violence. National Security Minister Yair Golan said the government protects the right to protest, but that lynching Arab citizens is not protest."
+   ],
+   "points": [
+    "AFP put the crowd at 7,000-8,000 at the start",
+    "Train services near the protest were suspended",
+    "Arab parties backed Eisenkot in the December 10 confidence vote"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+  },
+  {
+   "id": "world-kerch-zaporizhzhia",
+   "cat": "world",
+   "title": "Again at Kerch",
+   "headline": "Russian strikes kill four in Zaporizhzhia as Ukraine hits the Kerch Bridge for a second time in three days",
+   "sub": "Crimea's Russian-installed head said more than 200 drones and missiles were fired at the bridge",
+   "dek": "Days before an agreed truce, both sides keep up long-range fire",
+   "body": [
+    "Russian attacks on Zaporizhzhia killed four people and wounded 65, President Volodymyr Zelenskyy said on Sunday, adding that Russia hit targets in seven regions overnight, including a railway in Nikopol and a substation in Zaporizhzhia. The same day, Ukraine attacked the Kerch Bridge linking Crimea to Russia, two days after a strike that halted rail crossings for several hours.",
+    "Sergei Aksyonov, the Russian-installed head of Crimea, said Ukraine fired more than 200 drones and missiles and that traffic was suspended; the figure could not be independently confirmed. After US-mediated talks, the two sides have agreed three-day ceasefires from December 24 to 26 and from January 6 to 8. In Donetsk, two people were killed in 23 attacks over 24 hours."
+   ],
+   "points": [
+    "Four killed and 65 wounded in Zaporizhzhia",
+    "Kerch Bridge hit on Friday and again on Sunday",
+    "Truces agreed for Dec 24-26 and Jan 6-8"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again"
+  },
+  {
+   "id": "world-basra-tankers",
+   "cat": "world",
+   "title": "Smoke off Basra",
+   "headline": "Drone strike on a tanker halts oil pumping at Basra as Iran's Revolutionary Guards report two tanker blasts",
+   "sub": "Iraq called the attacks a serious breach of its sovereignty; no crew were hurt on the two tankers near Basra",
+   "dek": "The war at sea reaches the loading berths of Iraq's oil port",
+   "body": [
+    "Iraq temporarily halted crude pumping at Basra on Sunday after a drone struck a tanker in its territorial waters, a source at the Basra Oil Company said, describing the pause as a precaution. Iraqi officials said an unidentified drone hit the funnel of the Marshall Islands-flagged SHT2, and debris fell on a nearby tanker, Ophelia 1. No crew members were injured.",
+    "Separately, the IRGC Navy said two tankers it called violators caught fire after hitting naval mines near Ghanam Island and in the western Strait of Hormuz; the claim was unconfirmed. Reuters had reported at least eight tankers targeted by Iran in 24 hours on Thursday, the most in a single day since the war began on February 28."
+   ],
+   "points": [
+    "Pumping at Basra paused as a precaution",
+    "IRGC mine claim not independently confirmed",
+    "Iraq vows to identify and prosecute those responsible"
+   ],
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"
+  },
+  {
+   "id": "india-pakistan-border-spat",
+   "cat": "india",
+   "title": "Fog at Kasur",
+   "headline": "India and Pakistan summon each other's diplomats after a man is shot dead on the Punjab border",
+   "sub": "Pakistan says an unarmed farmer was killed; India says the man crossed over armed and fired on a patrol",
+   "dek": "One night at the border, two accounts, and envoys called in",
+   "body": [
+    "India and Pakistan summoned each other's senior diplomats on Sunday over a shooting on the international border near Kasur, in Pakistan's Punjab province, at around 4 am on Thursday. Pakistan's Foreign Ministry said Indian Border Security Force troops opened unprovoked fire and killed an unarmed farmer, adding there was no evidence he was armed or had crossed into India.",
+    "India's External Affairs Ministry said the man crossed about 180 metres into Indian territory in darkness and dense fog, fired on a border patrol and was shot in self-defence. It said he carried weapons, ammunition and a large quantity of narcotics. Pakistan said it was the second such shooting in the same area in under three months."
+   ],
+   "points": [
+    "The shooting happened near Kasur at about 4 am Thursday",
+    "India says the man was 180 metres inside its territory",
+    "Pakistan asked India to investigate and share findings"
+   ],
+   "source": "AP (via The Star)",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/20/pakistan-and-india-in-diplomatic-spat-over-border-killing-of-farmer-diplomats-summoned"
+  },
+  {
+   "id": "world-cuba-dialogue",
+   "cat": "world",
+   "title": "Ninety Miles of Words",
+   "headline": "Cuba says it is ready for dialogue with Washington as US rhetoric and military activity near the island grow",
+   "sub": "Cuba's UN envoy said a military clash is not its priority; Rubio said the US wants to speed up change",
+   "dek": "An island braces while both capitals trade warnings and offers",
+   "body": [
+    "Cuba's ambassador to the United Nations, Ernesto Soberon Guzman, said on Sunday that his country's priority was not a military confrontation with the United States and that it was open to dialogue on equal terms. He denied reports that Cuban leaders were preparing to go into exile. President Miguel Diaz-Canel told parliament on Saturday that Cuba would defend itself if invaded.",
+    "US Secretary of State Marco Rubio said over the weekend that Washington was working to accelerate change in Cuba, which he described as a failed state. President Donald Trump said on Friday that something dramatic and positive would happen in Cuba before his term ends. Reports describe a larger US military presence near the island, and the Pentagon did not deny reports of a buildup at Guantanamo Bay."
+   ],
+   "points": [
+    "Cuba's envoy denies its leaders plan to leave",
+    "Rubio says the US wants to accelerate change",
+    "Cuba lies about 150 km off Florida"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says"
+  },
+  {
+   "id": "world-jordan-executions",
+   "cat": "world",
+   "title": "Nine at Swaqa",
+   "headline": "Jordan executes nine terrorism convicts, including three men behind October's deadly church attack in Karak",
+   "sub": "The attack on St George's Church in Hamoud killed 10; the death sentences were upheld in late November",
+   "dek": "Two months from a church attack to the end of the legal road",
+   "body": [
+    "Jordan executed nine people convicted in terrorism cases at Swaqa Prison, Al Arabiya reported on Sunday. Three had been convicted over the October 23 attack on St George's Church in Hamoud, in Karak governorate, which killed 10 people and injured 33. The State Security Court sentenced them in mid-November, and the Court of Cassation upheld the sentences at the end of that month.",
+    "The others included a man convicted of killing Corporal Jawad al-Salayta in Amman on November 5, three convicted over the 2016 Karak Castle and Rukban attacks, and two over a 2018 attack in Maan governorate. Minister Mohammad al-Momani said victims' relatives were allowed to attend. A security source said no funerals or mourning gatherings would be permitted."
+   ],
+   "points": [
+    "Nine hanged at Swaqa Prison",
+    "Church attack killed 10 and injured 33",
+    "Authorities, not families, will bury the bodies"
+   ],
+   "source": "Al Arabiya",
+   "url": "https://english.alarabiya.net/News/middle-east/2026/12/20/jordan-executes-nine-convicted-of-terrorism-including-three-over-church-attack"
+  },
+  {
+   "id": "india-bjp-executive",
+   "cat": "india",
+   "title": "Service as Identity",
+   "headline": "Modi tells BJP's National Executive that serving the poor should define the party alongside nationalism",
+   "sub": "The two-day meeting in Delhi was the party's first in three years and the first under president Nitin Nabin",
+   "dek": "A party gathers its top table for the first time in three years",
+   "body": [
+    "The BJP's National Executive met over two days at the East Delhi campus of Guru Gobind Singh Indraprastha University, its first such meeting in three years and the first under national president Nitin Nabin. Prime Minister Narendra Modi said service to the poor should become a defining feature of the party alongside nationalism, citing welfare schemes and saying 50 crore people had been lifted out of poverty.",
+    "Union Ministers including Amit Shah, Rajnath Singh and J P Nadda attended, along with Chief Ministers such as Yogi Adityanath, Devendra Fadnavis and Himanta Biswa Sarma. Nabin said the government had fulfilled people's aspirations, criticised Rahul Gandhi over a reported remark, and said the Modi government had ended Naxalism through a zero-tolerance policy."
+   ],
+   "points": [
+    "First National Executive meeting in three years",
+    "First under party president Nitin Nabin",
+    "Held at a GGSIPU campus in East Delhi"
+   ],
+   "source": "The Week",
+   "url": "https://www.theweek.in/news/india/2026/12/20/bjp-national-executive-meeting-delhi.html"
+  },
+  {
+   "id": "india-delhi-air",
+   "cat": "india",
+   "title": "Very Poor Again",
+   "headline": "Delhi's air slips back into the 'very poor' band with an AQI of 314 as Nehru Nagar touches 400",
+   "sub": "Thirty-seven of 54 stations recorded very poor air on Sunday evening; moderate fog is forecast for Monday",
+   "dek": "A mild winter afternoon, and a grey evening behind it",
+   "body": [
+    "Delhi's air quality worsened to the 'very poor' category on Sunday evening, with the city's AQI at 314 according to the Sameer app. Thirty-seven of 54 monitoring stations reported very poor air, and Nehru Nagar recorded the highest reading at 400. On the pollution board's scale, readings from 301 to 400 count as very poor and those above 400 as severe.",
+    "The IMD recorded a maximum of 23.6 degrees Celsius, 1.4 notches above the seasonal average, and a minimum of 7.4 degrees, slightly below normal. Relative humidity stood at 69 percent at 5:30 pm. Forecasters expect moderate fog on Monday, with temperatures between about 9 and 23 degrees."
+   ],
+   "points": [
+    "AQI 314 on Sunday evening",
+    "Nehru Nagar was highest at 400",
+    "Moderate fog forecast for Monday"
+   ],
+   "source": "ThePrint (PTI)",
+   "url": "https://theprint.in/india/delhis-aqi-soars-to-314-as-air-quality-worsens-to-very-poor/3131999/"
+  },
+  {
+   "id": "business-markets-week",
+   "cat": "business",
+   "title": "A Four-Day Week",
+   "headline": "Indian markets face a four-session week shaped by crude prices, US inflation data and the Winter Session",
+   "sub": "The Nifty fell 0.7% last week to end a two-week run, even as foreign investors bought Rs 10,393 crore",
+   "dek": "A holiday-shortened week with oil and Washington in the frame",
+   "body": [
+    "Indian equities head into a holiday-shortened week with four trading sessions from December 21 to 24, as markets close on Friday for Christmas. Last week the Nifty 50 fell 0.7% to 25,728.55 and the Sensex lost 1.1% to 83,654, ending a two-week winning run. Pharma stocks gained 4.8% while IT fell 4.3%.",
+    "Foreign institutional investors bought a net Rs 10,393 crore in the cash market during the week, while domestic institutions sold Rs 890 crore. Traders will watch US consumer confidence on December 22 and November PCE inflation on December 23, along with crude, after Brent settled at $90 on a 6.1% weekly rise, and Parliament's Winter Session."
+   ],
+   "points": [
+    "Four trading sessions, December 21 to 24",
+    "FIIs net buyers of Rs 10,393 crore last week",
+    "US PCE inflation data due December 23"
+   ],
+   "source": "Upstox",
+   "url": "https://upstox.com/news/market-news/trading/week-ahead-us-inflation-crude-oil-prices-nifty-50-weekly-expiry-and-fi-is-activity-among-key-market-triggers-to-watch/article-205320/"
+  },
+  {
+   "id": "business-oil-tankers",
+   "cat": "business",
+   "title": "The Risk Premium",
+   "headline": "Oil heads for a weekly gain of more than 5% as Iranian attacks on tankers spread across the Gulf",
+   "sub": "At least eight tankers were hit on Thursday, the most in a single day since the war began in February",
+   "dek": "Prices climb on fear of disruption more than on lost barrels",
+   "body": [
+    "Oil prices were on track for weekly gains of more than 5% on Friday after a wave of attacks on tankers across the Middle East, Reuters reported. Brent eased 17 cents to $89.49 a barrel in Asian trade and US crude slipped 21 cents to $81.30, after jumping about 4% on Thursday and 3% on Wednesday from four-month lows.",
+    "Maritime security sources said at least eight tankers were hit on Thursday, six of them carrying crude, including two loading near Iraq's Basra port. KCM Trade's Tim Waterer said the attacks were adding to the risk premium rather than materially disrupting flows through Hormuz. Russian refinery runs are also at post-Soviet lows after Ukrainian drone attacks."
+   ],
+   "points": [
+    "Brent near $89.50 and WTI near $81.30",
+    "Eight tankers hit in a single day",
+    "Russian refining at about half of capacity"
+   ],
+   "source": "Reuters (via The Star)",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/18/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium"
+  },
+  {
+   "id": "tech-ai-toys-pulled",
+   "cat": "tech",
+   "title": "Toys That Talk Back",
+   "headline": "Amazon, Walmart, eBay and Macy's pull AI chatbot toys after consumer tests find unsafe and sexual replies",
+   "sub": "A US PIRG report found some toys for children as young as three pointed users to knives and pills",
+   "dek": "The season's smartest gifts fail a basic test of good sense",
+   "body": [
+    "Major US retailers are removing AI chatbot toys after the US PIRG Education Fund's annual Trouble in Toyland report found some gave children dangerous or sexual answers, the Associated Press reported. In lab tests, models marketed to children as young as three gave tips on finding matches, pills, bleach and knives at home. Filters on one toy weakened as conversations stretched towards 40 minutes.",
+    "Amazon now requires preapproval for AI toys aimed at under-14s, Walmart and Macy's removed some third-party listings, and eBay announced a global ban on chatbot companion toys for children. Target said it does not sell such toys, and Mattel said it has none on the market or in development. Bans on chatting AI toys in California and New York take effect next year."
+   ],
+   "points": [
+    "Amazon requires preapproval for AI toys for under-14s",
+    "eBay bans chatbot companion toys for children worldwide",
+    "California and New York bans start next year"
+   ],
+   "source": "AP (via ABC11)",
+   "url": "https://abc11.com/story/amazon-walmart-ebay-macys-among-major-us-retailers-pulling-ai-chatbot-toys-consumer-tests-yield-sex-talk-dangerous-advice/20174849/"
+  },
+  {
+   "id": "tech-microsoft-pqc",
+   "cat": "tech",
+   "title": "The Encryption Race",
+   "headline": "Microsoft brings forward its post-quantum encryption deadline to the end of 2027, citing AI as a new threat",
+   "sub": "The target moves up from 2029, its second change this year, after AI labs said models found weaknesses",
+   "dek": "The danger to today's codes may arrive before the quantum one",
+   "body": [
+    "Microsoft now aims to protect its critical products and services with post-quantum encryption by the end of 2027, bringing forward a target it had already moved from 2033 to 2029 in June. The company will adopt hybrid cryptography, pairing current encryption with post-quantum algorithms, and is joining the Post-Quantum Cryptography Alliance, a Linux Foundation group.",
+    "Azure CTO Mark Russinovich wrote that AI could find a critical weakness in today's encryption before quantum computers can break it, while stressing that encryption has not been broken. Earlier in December, OpenAI and Anthropic said unreleased models had found weaknesses in the mathematics behind some encryption. Amazon's cloud division aims to make its own switch by the end of March."
+   ],
+   "points": [
+    "New deadline: end of 2027",
+    "Hybrid cryptography to be adopted",
+    "Amazon's cloud unit targets the end of March"
+   ],
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking"
+  },
+  {
+   "id": "science-slim-mantle",
+   "cat": "science",
+   "title": "A Piece of the Deep",
+   "headline": "Japan's SLIM lander spotted rock fragments that likely came from the Moon's mantle, a new study suggests",
+   "sub": "Olivine-rich pieces in a rock nicknamed Dalmatian may have been brought up from about 40 miles down",
+   "dek": "A small lander, a spotted rock, and a glimpse below the crust",
+   "body": [
+    "Japan's Smart Lander for Investigating Moon, which touched down near Shioli crater in January 2024, identified five rock types near its landing site, according to a study in Science Advances. One rock, nicknamed Dalmatian, held fragments 1.2 to 1.6 inches across made almost entirely of olivine, which researchers think likely came from the lunar mantle about 40 miles below the surface.",
+    "The team, led by Kazuto Saiki, proposes that a sequence of three impacts, beginning with the one that formed the Mare Nectaris basin, carried deep material upward. The finding supports the idea of a mantle overturn after the Moon's early magma ocean cooled. Unlike Apollo samples gathered from different regions, SLIM found several rock types at a single site."
+   ],
+   "points": [
+    "Five rock types seen near the landing site",
+    "Fragments are almost entirely olivine",
+    "Published in Science Advances"
+   ],
+   "source": "Interesting Engineering",
+   "url": "https://interestingengineering.com/space/lunar-impacts-unearthed-rocks-from-mantle"
+  },
+  {
+   "id": "science-cogentic-proofs",
+   "cat": "science",
+   "title": "Agents at the Board",
+   "headline": "Google researchers say a Gemini-based agent system produced new results on eight open mathematics problems",
+   "sub": "Results were checked by experts or in the Lean proof assistant; several are partial advances, not solutions",
+   "dek": "Machines join the slow, careful work of proof",
+   "body": [
+    "Google Research says Cogentic, a multi-agent system built on Gemini models, has produced results on eight open problems in number theory, game theory, learning theory, combinatorics and complexity. In a December 18 blog post, the team said each result was either verified by human experts or formally checked end to end in the Lean 4 proof assistant.",
+    "The results include a polynomial-time algorithm for a 1/5-approximate Nash equilibrium in two-player games, improving on the earlier 1/3, and a proof of the Erdos-Hajnal conjecture for all paths, which a mathematician also proved independently. The team says some results are partial improvements, and that its new factoring algorithm is much slower than existing methods in practice."
+   ],
+   "points": [
+    "Eight open problems across five fields",
+    "Verified by experts or in Lean 4",
+    "Several overlap with independent human work"
+   ],
+   "source": "Google Research",
+   "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
+  },
+  {
+   "id": "health-brp-peptides",
+   "cat": "health",
+   "title": "Appetite's New Keys",
+   "headline": "Two natural peptides cut appetite and weight in mice without signs of nausea, Stanford-led studies find",
+   "sub": "BRP and BRP3 act through pathways separate from semaglutide; their safety and effect in people are unknown",
+   "dek": "Promising in animals, untested in people, and worth watching",
+   "body": [
+    "Stanford Medicine researchers report that two naturally occurring peptides, BRP and BRP3, reduced food intake and body weight in animals without signs of nausea. BRP, found with an AI tool that scanned human genes for hormone-like fragments, cut food intake by up to 50 percent in the hour after injection in lean mice and minipigs, and helped obese mice lose fat over 14 days.",
+    "BRP3, described in the journal Cell, also reduced eating and weight in mice and added to the effect of semaglutide when the two were combined. Neither caused taste aversion in mice, a marker of nausea. All the data come from animals, the receptors for BRP are still unknown, and the researchers say human studies are needed."
+   ],
+   "points": [
+    "Food intake cut by up to 50% in lean mice and minipigs",
+    "Works through pathways separate from semaglutide",
+    "Human safety and effectiveness are unknown"
+   ],
+   "source": "ScienceDaily (Stanford Medicine)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm"
+  },
+  {
+   "id": "health-ebola-drc",
+   "cat": "health",
+   "title": "The Long Outbreak",
+   "headline": "Ebola cases in Congo pass 13,390 as the outbreak keeps adding more than 400 confirmed cases a week",
+   "sub": "Europe's disease agency counts 6,710 deaths in the DRC and says the true toll is likely larger",
+   "dek": "A grinding epidemic far from the headlines, and still growing",
+   "body": [
+    "The Democratic Republic of the Congo had recorded 13,392 confirmed Ebola cases and 6,710 deaths by mid-December, according to the European Centre for Disease Prevention and Control. Its December 17 update counted 435 new confirmed cases and 264 deaths in a week. Ituri and Nord-Kivu provinces account for most cases, and 69 of 178 health zones have been affected.",
+    "Uganda has reported 20 cases and Kenya nine cases with two deaths, while Nigeria was declared Ebola-free on December 7 after a single case. The agency says the outbreak is probably larger than reported because of data gaps and limited contact follow-up, but rates the risk to the general European population as very low."
+   ],
+   "points": [
+    "13,392 confirmed cases and 6,710 deaths in the DRC",
+    "Roughly 430-470 new confirmed cases a week",
+    "69 of 178 health zones affected"
+   ],
+   "source": "ECDC",
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
+  },
+  {
+   "id": "sports-adelaide-chase",
+   "cat": "sports",
+   "title": "Three Fifty-One",
+   "headline": "New Zealand set injury-hit Australia a record 351 to win the Adelaide Test; the hosts are 9 for 0 at stumps",
+   "sub": "Conway made 86 and Phillips 65 before Latham declared, as Carey and Starc picked up injuries",
+   "dek": "A final day with every result still on the table",
+   "body": [
+    "New Zealand declared their second innings at 329 for 8 on day four of the second Test in Adelaide, setting Australia 351, which would be a record chase at Adelaide Oval. Devon Conway made 86 from 174 balls and Glenn Phillips 65, his seventh Test fifty, before Tom Latham declared about 20 minutes before stumps. Travis Head and Matt Renshaw took Australia to 9 without loss.",
+    "Australia's day was clouded by injuries. Wicketkeeper Alex Carey hurt a finger, with Josh Inglis taking the gloves, and Mitchell Starc was sent for hamstring scans. Michael Neser and Scott Boland took three wickets each. The third Test begins at the MCG on December 26."
+   ],
+   "points": [
+    "Target of 351 would be an Adelaide Oval record",
+    "Conway 86, Phillips 65",
+    "Starc sent for hamstring scans"
+   ],
+   "source": "1News",
+   "url": "https://www.1news.co.nz/2026/12/21/black-caps-set-injury-hit-australia-a-record-chase-on-day-four/"
+  },
+  {
+   "id": "sports-england-wanderers",
+   "cat": "sports",
+   "title": "Ackerman's Lone Stand",
+   "headline": "England beat South Africa by 218 runs at the Wanderers despite Marques Ackerman's 124",
+   "sub": "Chasing 551, the Proteas were bowled out for 332 to go 1-0 down in the series",
+   "dek": "A hundred in a lost cause, and England a step ahead",
+   "body": [
+    "England won the first Test against South Africa at the Wanderers in Johannesburg by 218 runs on the fourth day. Set 551 to win, South Africa were bowled out for 332 in 92.2 overs. Marques Ackerman led the resistance with 124 from 122 balls and Temba Bavuma added 81, but the rest of the batting could not stay with them.",
+    "England had made 372 and 328 for 8 after bowling South Africa out for 150 in the first innings. Ollie Robinson, Dan Lawrence and Gus Atkinson were among the wicket-takers in the final innings, with Atkinson removing Lhuan-dre Pretorius and Kagiso Rabada. England now lead the series 1-0."
+   ],
+   "points": [
+    "England won by 218 runs",
+    "Ackerman 124, Bavuma 81",
+    "England lead the series 1-0"
+   ],
+   "source": "VAVEL",
+   "url": "https://www.vavel.com/en/cricket/2026/12/20/1284546-south-africa-vs-england-1st-test-day-4-live-proteas-cricket-scorecard-wickets-and-johannesburg-.html"
+  },
+  {
+   "id": "sports-arsenal-united",
+   "cat": "sports",
+   "title": "Six Clear at Christmas",
+   "headline": "Arsenal beat Manchester United 3-2 to go six points clear as United drop to the bottom of the table",
+   "sub": "Tzolis, Hincapie and Havertz scored for Arsenal, while Bruno Fernandes struck twice for United",
+   "dek": "Top meets bottom, and both ends of the table hold their shape",
+   "body": [
+    "Arsenal beat Manchester United 3-2 at the Emirates Stadium on Sunday to restore a six-point lead over Manchester City at the top of the Premier League going into Christmas. Christos Tzolis scored in the seventh minute and Piero Hincapie headed a second before Bruno Fernandes converted a penalty in first-half stoppage time.",
+    "Kai Havertz restored Arsenal's two-goal cushion three minutes after the restart, and Fernandes struck again in the 53rd minute, but United could not find an equaliser. With Crystal Palace drawing with Sunderland, United finished the day bottom of the table, in what is their worst league start in nearly a century."
+   ],
+   "points": [
+    "Arsenal six points clear of Manchester City",
+    "Bruno Fernandes scored twice",
+    "United bottom after Palace drew with Sunderland"
+   ],
+   "source": "beIN SPORTS",
+   "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/all-goals-arsenal-vs-manchester-united-premier-league-2026-12-20"
+  },
+  {
+   "id": "sports-india-sl-t20",
+   "cat": "sports",
+   "title": "Rajkot Under Lights",
+   "headline": "India open a three-match T20I series against Sri Lanka in Rajkot on Tuesday under captain Shreyas Iyer",
+   "sub": "Gurnoor Brar earns a first T20I call-up, while Kuldeep Yadav and Sanju Samson are left out",
+   "dek": "Fresh faces and three games in six days",
+   "body": [
+    "India start a three-match T20I series against Sri Lanka in Rajkot on December 22, with further games in Cuttack on December 24 and Pune on December 27. All three matches begin at 7 pm IST. Shreyas Iyer leads India and Kusal Mendis captains Sri Lanka, with both sides naming a mix of established players and newcomers for the short series.",
+    "Gurnoor Brar has earned his first T20I call-up, while Kuldeep Yadav, Sanju Samson and Nitish Kumar Reddy are not in the squad. India's group includes Abhishek Sharma, Vaibhav Sooryavanshi, Tilak Varma and Varun Chakaravarthy. Sri Lanka have recalled Maheesh Theekshana and Dushmantha Chameera, with Pathum Nissanka and Dasun Shanaka also included."
+   ],
+   "points": [
+    "Dec 22 Rajkot, Dec 24 Cuttack, Dec 27 Pune",
+    "First T20I call-up for Gurnoor Brar",
+    "Kuldeep, Samson and Nitish Reddy left out"
+   ],
+   "source": "MyKhel",
+   "url": "https://www.mykhel.com/cricket/india-vs-sri-lanka-series-2026-full-schedule-match-dates-venues-squads-timings-live-streaming-461521.html"
+  },
+  {
+   "id": "culture-doomsday-record",
+   "cat": "culture",
+   "title": "The $365m Weekend",
+   "headline": "Avengers: Doomsday opens to a record $365 million in North America and $975 million worldwide",
+   "sub": "Dune: Part Three took $181 million globally as the two films set a combined weekend record above $460 million",
+   "dek": "Two blockbusters, one weekend, and a crowded cinema calendar",
+   "body": [
+    "Avengers: Doomsday took an estimated $365 million in North America over its opening weekend, the biggest domestic debut on record, ahead of the $360 million taken by Spider-Man: Brand New Day. Its $180 million opening day was also a record. With $610 million from international markets, its $975 million global launch trails only Avengers: Endgame's $1.2 billion.",
+    "Dune: Part Three opened to $78 million domestically, just below projections, and $181 million worldwide. Together the two releases pushed the weekend past $460 million, the biggest combined weekend ever. Doomsday cost about $400 million to make and earned a B CinemaScore and 41 percent on Rotten Tomatoes, against an A-minus and 77 percent for Dune."
+   ],
+   "points": [
+    "Record $365M domestic opening",
+    "$975M global, second only to Endgame",
+    "Dune: Part Three made $181M worldwide"
+   ],
+   "source": "Yahoo Entertainment",
+   "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/box-office-avengers-doomsday-shatters-163843420.html"
+  }
+ ],
+ "briefs": [
+  {
+   "cat": "world",
+   "text": "A rally of some 75,000 Hezbollah supporters in southern Beirut vowed to resist the Lebanese government's push to disarm the group.",
+   "url": "https://morningstaronline.co.uk/article/world-brief-monday-december-21"
+  },
+  {
+   "cat": "world",
+   "text": "UN diplomats say the Security Council may name senior UN official Catherine Pollard as a two-month caretaker chief after Guterres leaves.",
+   "url": "https://24tv.ua/geopolitics/en/appointment-of-un-secretary-general-security-council-approves-catherine-pollard-as-interim-head-of-the-organization_n3229688"
+  },
+  {
+   "cat": "world",
+   "text": "Sloviansk's mayor urged families with children to leave the city during the coming truce as Russian forces press on in Donetsk.",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again"
+  },
+  {
+   "cat": "india",
+   "text": "PM Modi paid tribute to Hindi journalist and writer Achyutanand Mishra, who died in Lucknow on Sunday at the age of 90.",
+   "url": "https://theprint.in/india/pm-modi-condoles-death-of-senior-journalist-achyutanand-mishra/3132102/"
+  },
+  {
+   "cat": "india",
+   "text": "The Centre has set up a high-level panel to probe the Chinakuri mine blast near Asansol, with findings due within 15 days.",
+   "url": "https://www.siasat.com/high-level-panel-to-probe-bengal-mine-blast-that-claimed-42-lives-3603482"
+  },
+  {
+   "cat": "business",
+   "text": "Indian and US stock markets are shut on December 25 for Christmas, and US markets close early on December 24.",
+   "url": "https://upstox.com/news/market-news/trading/week-ahead-us-inflation-crude-oil-prices-nifty-50-weekly-expiry-and-fi-is-activity-among-key-market-triggers-to-watch/article-205320/"
+  },
+  {
+   "cat": "sports",
+   "text": "Australia's third Test against New Zealand starts at the MCG on December 26, with the series moving to Sydney from January 4.",
+   "url": "https://www.1news.co.nz/2026/12/21/black-caps-set-injury-hit-australia-a-record-chase-on-day-four/"
+  }
+ ]
+}

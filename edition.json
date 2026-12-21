@@ -1,510 +1,462 @@
 {
- "date": "2026-12-20",
- "edition": 18,
- "updated": "2026-12-20T05:47:00+05:30",
+ "date": "2026-12-21",
+ "edition": 19,
+ "updated": "2026-12-21T05:51:00+05:30",
  "stories": [
   {
-   "id": "world-un-caretaker",
-   "cat": "world",
-   "title": "The Caretaker",
-   "headline": "UN Security Council to name a caretaker chief after 11 failed votes on Antonio Guterres's successor",
-   "sub": "The council meets again on Monday; the interim leader would serve two months at first, diplomats say",
-   "dek": "Eleven days before the term ends, the UN's top desk has no new name",
+   "id": "india-winter-session",
+   "cat": "india",
+   "title": "The House Reconvenes",
+   "headline": "Parliament's Winter Session opens today with GST, banking and anti-doping Bills on the government's list",
+   "sub": "An all-party meeting on Sunday set the stage, with the Opposition calling the Dec 21-30 session too short",
+   "dek": "Ten days, a holiday in the middle, and a crowded agenda",
    "body": [
-    "The UN Security Council plans to appoint a temporary head of the organisation because it cannot agree on a new secretary-general, diplomats say. Antonio Guterres finishes his ten-year term on December 31. Panama's ambassador, Eloy Alfaro de Alba, said the 15 members would consult their governments over the weekend and meet again on Monday. The 193-member General Assembly would then take the final decision.",
-    "Diplomats told news agencies that Catherine Pollard of Guyana, 66, who runs the UN's management department, has been proposed. The caretaker would keep the administration going but would not be expected to make appointments or launch diplomatic initiatives. The two-month term could be extended. It is the first time since 1961 that the council has been unable to settle on a secretary-general."
+    "Parliament's Winter Session begins on Monday and is scheduled to run until December 30. On Sunday, Parliamentary Affairs Minister Kiren Rijiju convened an all-party meeting attended by senior leaders including Defence Minister Rajnath Singh. The government's list includes three GST amendment Bills, a National Anti-Doping (Amendment) Bill, a Bill extending Delhi laws and a Banking Corporate Governance Reforms Bill.",
+    "Opposition parties, led by the Congress and the Trinamool Congress, said the session was too short for meaningful debate and fell across the Christmas period. Congress wants a transparent discussion on the Special Intensive Revision of electoral rolls and the Election Commission's role. The BJP accused the Congress of attacking constitutional bodies whenever election results go against it."
    ],
    "points": [
-    "Guterres's term ends on December 31",
-    "The council has failed in 11 votes since July",
-    "Catherine Pollard of Guyana has been proposed as caretaker"
+    "Session runs from December 21 to 30",
+    "Three GST amendment Bills are on the list",
+    "Opposition seeks a debate on the electoral roll revision (SIR)"
+   ],
+   "source": "The Quint",
+   "url": "https://www.thequint.com/news/breaking-news/bjp-opposition-set-stage-winter-session-all-party"
+  },
+  {
+   "id": "world-tel-aviv-protest",
+   "cat": "world",
+   "title": "Fire on the Highway",
+   "headline": "Dozens hurt and 45 arrested as a Netanyahu-led protest against Eisenkot's government blocks a Tel Aviv highway",
+   "sub": "Police said 43 officers were hurt; the government said attacks on Arab citizens cannot be called protest",
+   "dek": "An ousted leader takes his fight from the Knesset to the street",
+   "body": [
+    "Thousands joined a rally in Tel Aviv on Saturday aimed at bringing down Prime Minister Gadi Eisenkot's government, the largest such protest so far. Demonstrators lit bonfires and blocked the city's main highway, and police responded with a water cannon and stun grenades. Police said 43 officers were hurt and 45 people arrested, and at least 34 people were taken to hospital.",
+    "The protest is led by opposition leader Benjamin Netanyahu, unseated after the October 27 election, who calls the government illegitimate because it relies on Arab-party support. He addressed the crowd by livestream and spoke against violence. National Security Minister Yair Golan said the government protects the right to protest, but that lynching Arab citizens is not protest."
+   ],
+   "points": [
+    "AFP put the crowd at 7,000-8,000 at the start",
+    "Train services near the protest were suspended",
+    "Arab parties backed Eisenkot in the December 10 confidence vote"
    ],
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
+   "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
   },
   {
-   "id": "india-sonia-gandhi-fir",
-   "cat": "india",
-   "title": "The 1980 Roll",
-   "headline": "Delhi Police register FIR against Sonia Gandhi over 1980 voter list entry after court order",
-   "sub": "Congress calls the case political; the BJP says the country wants an answer",
-   "dek": "A 46-year-old voter list is opened again in a Delhi courtroom",
-   "body": [
-    "Delhi Police registered a case against Congress leader Sonia Gandhi on Saturday after the Rouse Avenue court ordered an investigation. Complainant Vikas Tripathi, an advocate, alleges that her name was on the New Delhi electoral roll in 1980, about three years before she became an Indian citizen in April 1983. Magistrate Vinod Joshi criticised the police for inaction and asked for a compliance report by December 22.",
-    "Congress says no documents support the allegations. Priyanka Gandhi Vadra said her mother did not vote in that election and described the case as completely political. BJP spokesperson Sambit Patra asked how she had become a voter. Tripathi denies any political motive. The complaint was dismissed in September 2025 and later sent back to the magistrate. An FIR starts an investigation; it is not a finding of guilt."
-   ],
-   "points": [
-    "FIR registered at Tughlak Road police station on Saturday",
-    "The court wants a compliance report by December 22",
-    "The complaint was first dismissed in September 2025"
-   ],
-   "source": "Pratidin Time",
-   "url": "https://www.pratidintime.com/national/sonia-gandhi-booked-over-1980-voter-list-entry-fir-names-eight-charges-12929111"
-  },
-  {
-   "id": "world-us-korea-troops",
+   "id": "world-kerch-zaporizhzhia",
    "cat": "world",
-   "title": "28,500 in the Balance",
-   "headline": "Trump tells South Korea's president US troops could leave without a deal on trade and military costs",
-   "sub": "President Lee Jae Myung says Seoul is raising defence spending towards 3.5% of GDP",
-   "dek": "An old alliance is asked to balance its books",
+   "title": "Again at Kerch",
+   "headline": "Russian strikes kill four in Zaporizhzhia as Ukraine hits the Kerch Bridge for a second time in three days",
+   "sub": "Crimea's Russian-installed head said more than 200 drones and missiles were fired at the bridge",
+   "dek": "Days before an agreed truce, both sides keep up long-range fire",
    "body": [
-    "President Donald Trump told South Korean President Lee Jae Myung at Mar-a-Lago on Friday that the United States may withdraw its forces from the Korean Peninsula unless the two countries settle their differences over trade and defence costs. He pointed to a US trade deficit of $90 billion with South Korea. About 28,500 American troops are based in the country.",
-    "Lee said Seoul was increasing its defence budget, with a long-term target of 3.5% of GDP, and would pay 1.52 trillion won this year towards the upkeep of US forces. His security adviser said no concrete measures had been agreed. The US Congress has placed limits on troop cuts. Trump also said he planned to meet North Korea's Kim Jong Un sometime next year."
+    "Russian attacks on Zaporizhzhia killed four people and wounded 65, President Volodymyr Zelenskyy said on Sunday, adding that Russia hit targets in seven regions overnight, including a railway in Nikopol and a substation in Zaporizhzhia. The same day, Ukraine attacked the Kerch Bridge linking Crimea to Russia, two days after a strike that halted rail crossings for several hours.",
+    "Sergei Aksyonov, the Russian-installed head of Crimea, said Ukraine fired more than 200 drones and missiles and that traffic was suspended; the figure could not be independently confirmed. After US-mediated talks, the two sides have agreed three-day ceasefires from December 24 to 26 and from January 6 to 8. In Donetsk, two people were killed in 23 attacks over 24 hours."
    ],
    "points": [
-    "About 28,500 US troops are stationed in South Korea",
-    "Trump cited a $90 billion trade deficit",
-    "Congress has restricted cuts to troop levels"
+    "Four killed and 65 wounded in Zaporizhzhia",
+    "Kerch Bridge hit on Friday and again on Sunday",
+    "Truces agreed for Dec 24-26 and Jan 6-8"
    ],
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+   "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again"
   },
   {
-   "id": "world-houthi-saudi-ports",
+   "id": "world-basra-tankers",
    "cat": "world",
-   "title": "Red Sea Warning",
-   "headline": "Houthis threaten Saudi Arabia's Red Sea ports after coalition acts against ships at Ras Isa",
-   "sub": "The Saudi-led coalition says three vessels were smuggling supplies to the Houthi-held port",
-   "dek": "Port workers and shipping firms are told to stay away",
+   "title": "Smoke off Basra",
+   "headline": "Drone strike on a tanker halts oil pumping at Basra as Iran's Revolutionary Guards report two tanker blasts",
+   "sub": "Iraq called the attacks a serious breach of its sovereignty; no crew were hurt on the two tankers near Basra",
+   "dek": "The war at sea reaches the loading berths of Iraq's oil port",
    "body": [
-    "Yemen's Houthis threatened on Saturday to attack Saudi Arabia's ports on the Red Sea. The warning came after the Saudi-led coalition moved against vessels at Ras Isa, a port the Houthis control. The group's military spokesperson, Yahya Saree, told workers and people nearby to leave the Saudi ports and urged shipping companies to move their ships out.",
-    "The coalition said it had acted against three vessels that entered Yemeni waters without permits and avoided a UN inspection system. It gave few other details. Fighting between Saudi Arabia and the Houthis has grown since September, when the group took strategic areas on Yemen's Red Sea coast. It has been pushing towards the Bab el-Mandeb Strait, a key route for Gulf oil."
+    "Iraq temporarily halted crude pumping at Basra on Sunday after a drone struck a tanker in its territorial waters, a source at the Basra Oil Company said, describing the pause as a precaution. Iraqi officials said an unidentified drone hit the funnel of the Marshall Islands-flagged SHT2, and debris fell on a nearby tanker, Ophelia 1. No crew members were injured.",
+    "Separately, the IRGC Navy said two tankers it called violators caught fire after hitting naval mines near Ghanam Island and in the western Strait of Hormuz; the claim was unconfirmed. Reuters had reported at least eight tankers targeted by Iran in 24 hours on Thursday, the most in a single day since the war began on February 28."
    ],
    "points": [
-    "The coalition says it acted against three vessels",
-    "The Houthis told shipping firms to leave Saudi Red Sea ports",
-    "Fighting has intensified since September"
+    "Pumping at Basra paused as a precaution",
+    "IRGC mine claim not independently confirmed",
+    "Iraq vows to identify and prosecute those responsible"
    ],
-   "source": "The Irish Times (Reuters)",
-   "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/"
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"
   },
   {
-   "id": "world-romania-ship-drones",
-   "cat": "world",
-   "title": "Three Ships off Sulina",
-   "headline": "Drones hit three merchant ships off Romania's Black Sea coast, leaving one captain missing",
-   "sub": "The tanker Oris Sofi caught fire; 13 of its 14 crew were rescued and taken to Sulina",
-   "dek": "Trouble again at the mouth of the Danube",
+   "id": "india-pakistan-border-spat",
+   "cat": "india",
+   "title": "Fog at Kasur",
+   "headline": "India and Pakistan summon each other's diplomats after a man is shot dead on the Punjab border",
+   "sub": "Pakistan says an unarmed farmer was killed; India says the man crossed over armed and fired on a patrol",
+   "dek": "One night at the border, two accounts, and envoys called in",
    "body": [
-    "Drones struck three merchant ships near the Romanian port of Sulina on Friday, in two waves, one in the afternoon and one in the early evening. The Panama-flagged tanker Oris Sofi, sailing empty from Turkey to Ukraine's port of Izmail, was set on fire about 13 kilometres from Sulina. Rescuers saved all of its crew except the captain, who is missing. A Togo-flagged cargo ship and a Cyprus-flagged container ship were also hit.",
-    "Romania sent rescue vessels, a Black Hawk helicopter and two F-16 jets. Officials giving details of the attack did not say where the drones had come from. The Sulina Canal connects the Danube with the Black Sea and has become the main route for Ukrainian exporters. More than a dozen merchant ships were struck off Romania and Bulgaria in October and November."
+    "India and Pakistan summoned each other's senior diplomats on Sunday over a shooting on the international border near Kasur, in Pakistan's Punjab province, at around 4 am on Thursday. Pakistan's Foreign Ministry said Indian Border Security Force troops opened unprovoked fire and killed an unarmed farmer, adding there was no evidence he was armed or had crossed into India.",
+    "India's External Affairs Ministry said the man crossed about 180 metres into Indian territory in darkness and dense fog, fired on a border patrol and was shot in self-defence. It said he carried weapons, ammunition and a large quantity of narcotics. Pakistan said it was the second such shooting in the same area in under three months."
    ],
    "points": [
-    "Three ships hit near Sulina on Friday",
-    "One captain is missing; 13 of his crew were rescued",
-    "Romania sent two F-16 jets to monitor the area"
+    "The shooting happened near Kasur at about 4 am Thursday",
+    "India says the man was 180 metres inside its territory",
+    "Pakistan asked India to investigate and share findings"
+   ],
+   "source": "AP (via The Star)",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/20/pakistan-and-india-in-diplomatic-spat-over-border-killing-of-farmer-diplomats-summoned"
+  },
+  {
+   "id": "world-cuba-dialogue",
+   "cat": "world",
+   "title": "Ninety Miles of Words",
+   "headline": "Cuba says it is ready for dialogue with Washington as US rhetoric and military activity near the island grow",
+   "sub": "Cuba's UN envoy said a military clash is not its priority; Rubio said the US wants to speed up change",
+   "dek": "An island braces while both capitals trade warnings and offers",
+   "body": [
+    "Cuba's ambassador to the United Nations, Ernesto Soberon Guzman, said on Sunday that his country's priority was not a military confrontation with the United States and that it was open to dialogue on equal terms. He denied reports that Cuban leaders were preparing to go into exile. President Miguel Diaz-Canel told parliament on Saturday that Cuba would defend itself if invaded.",
+    "US Secretary of State Marco Rubio said over the weekend that Washington was working to accelerate change in Cuba, which he described as a failed state. President Donald Trump said on Friday that something dramatic and positive would happen in Cuba before his term ends. Reports describe a larger US military presence near the island, and the Pentagon did not deny reports of a buildup at Guantanamo Bay."
+   ],
+   "points": [
+    "Cuba's envoy denies its leaders plan to leave",
+    "Rubio says the US wants to accelerate change",
+    "Cuba lies about 150 km off Florida"
    ],
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
+   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says"
   },
   {
-   "id": "world-ecuador-floods",
+   "id": "world-jordan-executions",
    "cat": "world",
-   "title": "Water in San Vicente",
-   "headline": "Floods kill at least 11 in western Ecuador, with 12 missing, as El Nino storms batter the coast",
-   "sub": "Nine bodies were found in San Vicente, a town of about 10,000, and two people died in Manta",
-   "dek": "The strongest El Nino on record reaches a small coastal town",
+   "title": "Nine at Swaqa",
+   "headline": "Jordan executes nine terrorism convicts, including three men behind October's deadly church attack in Karak",
+   "sub": "The attack on St George's Church in Hamoud killed 10; the death sentences were upheld in late November",
+   "dek": "Two months from a church attack to the end of the legal road",
    "body": [
-    "Heavy flooding has killed at least 11 people in the western Ecuadorian towns of San Vicente and Manta, and 12 more are missing, emergency services say. San Vicente's fire chief, Abad Leones, said on Friday that nine people had been found dead there. Two others died in the port city of Manta. Searches were due to resume on Saturday, weather permitting.",
-    "President Daniel Noboa had declared a state of emergency last Sunday because of the rain. Ecuador has recorded 74 deaths linked to El Nino since August 29. The climate pattern warms the tropical Pacific and brings drought to some places and floods to others. The World Meteorological Organization says this year's is the strongest since modern records began in 1950."
+    "Jordan executed nine people convicted in terrorism cases at Swaqa Prison, Al Arabiya reported on Sunday. Three had been convicted over the October 23 attack on St George's Church in Hamoud, in Karak governorate, which killed 10 people and injured 33. The State Security Court sentenced them in mid-November, and the Court of Cassation upheld the sentences at the end of that month.",
+    "The others included a man convicted of killing Corporal Jawad al-Salayta in Amman on November 5, three convicted over the 2016 Karak Castle and Rukban attacks, and two over a 2018 attack in Maan governorate. Minister Mohammad al-Momani said victims' relatives were allowed to attend. A security source said no funerals or mourning gatherings would be permitted."
    ],
    "points": [
-    "At least 11 dead and 12 missing",
-    "74 deaths in Ecuador linked to El Nino since August 29",
-    "WMO calls it the strongest El Nino since records began in 1950"
+    "Nine hanged at Swaqa Prison",
+    "Church attack killed 10 and injured 33",
+    "Authorities, not families, will bury the bodies"
    ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador"
+   "source": "Al Arabiya",
+   "url": "https://english.alarabiya.net/News/middle-east/2026/12/20/jordan-executes-nine-convicted-of-terrorism-including-three-over-church-attack"
   },
   {
-   "id": "india-chinakuri-search",
+   "id": "india-bjp-executive",
    "cat": "india",
-   "title": "Divers at the Pit",
-   "headline": "Chinakuri mine toll stays at 42 as rescuers reach suspected locations of missing workers",
-   "sub": "Eight bodies are still inside the mine near Asansol, and six people have now been arrested",
-   "dek": "Six days on, the search reaches its hardest corner",
+   "title": "Service as Identity",
+   "headline": "Modi tells BJP's National Executive that serving the poor should define the party alongside nationalism",
+   "sub": "The two-day meeting in Delhi was the party's first in three years and the first under president Nitin Nabin",
+   "dek": "A party gathers its top table for the first time in three years",
    "body": [
-    "Rescue teams at the Chinakuri coal mine near Asansol reached the places where the remaining workers were thought to be on Saturday, six days after the explosion of December 13. The toll stands at 42. Thirty-four bodies have been recovered and eight are still underground. Army divers have been called in because water is slowing the work, and power is being restored in phases, with pumps first.",
-    "Three more people surrendered before an Asansol court, among them a director of the company allegedly linked to the mine, taking arrests to six. A ventilation fault had stopped work for more than 12 hours on Friday, and relatives of the missing protested. The Centre has ordered a safety audit of mines across the country and set up an expert committee to examine the disaster."
+    "The BJP's National Executive met over two days at the East Delhi campus of Guru Gobind Singh Indraprastha University, its first such meeting in three years and the first under national president Nitin Nabin. Prime Minister Narendra Modi said service to the poor should become a defining feature of the party alongside nationalism, citing welfare schemes and saying 50 crore people had been lifted out of poverty.",
+    "Union Ministers including Amit Shah, Rajnath Singh and J P Nadda attended, along with Chief Ministers such as Yogi Adityanath, Devendra Fadnavis and Himanta Biswa Sarma. Nabin said the government had fulfilled people's aspirations, criticised Rahul Gandhi over a reported remark, and said the Modi government had ended Naxalism through a zero-tolerance policy."
    ],
    "points": [
-    "42 dead: 34 bodies recovered, eight still underground",
-    "Six arrests so far",
-    "The Centre has ordered a nationwide mine safety audit"
+    "First National Executive meeting in three years",
+    "First under party president Nitin Nabin",
+    "Held at a GGSIPU campus in East Delhi"
    ],
-   "source": "The Federal",
-   "url": "https://thefederal.com/category/states/east/west-bengal/chinakuri-coal-mine-blast-west-bengal-34-bodies-recovered-rescue-operation-266769"
+   "source": "The Week",
+   "url": "https://www.theweek.in/news/india/2026/12/20/bjp-national-executive-meeting-delhi.html"
   },
   {
-   "id": "india-winter-session-letter",
+   "id": "india-delhi-air",
    "cat": "india",
-   "title": "Seven Days to Talk",
-   "headline": "Kharge and Rahul Gandhi ask Modi for debates on tribal rights and voter rolls in Winter session",
-   "sub": "Parliament opens on Monday for seven sittings, which Congress calls the shortest winter session ever",
-   "dek": "A short calendar, and a long list of requests",
+   "title": "Very Poor Again",
+   "headline": "Delhi's air slips back into the 'very poor' band with an AQI of 314 as Nehru Nagar touches 400",
+   "sub": "Thirty-seven of 54 stations recorded very poor air on Sunday evening; moderate fog is forecast for Monday",
+   "dek": "A mild winter afternoon, and a grey evening behind it",
    "body": [
-    "Congress president Mallikarjun Kharge and Leader of the Opposition Rahul Gandhi wrote jointly to Prime Minister Narendra Modi on Saturday, asking for two debates in the Winter session that begins on Monday. One is on the rights of tribal communities. The other is on the Special Intensive Revision of voter lists, which they say has disenfranchised voters on a large scale.",
-    "Both Houses are due to sit for seven days, and the letter describes this as the shortest winter session in Parliament's history. It also says the Union Home Minister has stated that the government is ready to discuss the voter list revision in detail. The report carried no response from the government. The Forest Rights Act turns 20 this year and the PESA law turns 30."
+    "Delhi's air quality worsened to the 'very poor' category on Sunday evening, with the city's AQI at 314 according to the Sameer app. Thirty-seven of 54 monitoring stations reported very poor air, and Nehru Nagar recorded the highest reading at 400. On the pollution board's scale, readings from 301 to 400 count as very poor and those above 400 as severe.",
+    "The IMD recorded a maximum of 23.6 degrees Celsius, 1.4 notches above the seasonal average, and a minimum of 7.4 degrees, slightly below normal. Relative humidity stood at 69 percent at 5:30 pm. Forecasters expect moderate fog on Monday, with temperatures between about 9 and 23 degrees."
    ],
    "points": [
-    "The session opens on Monday, December 21",
-    "Both Houses are scheduled to sit for seven days",
-    "The letter seeks debates on tribal rights and voter list revision"
+    "AQI 314 on Sunday evening",
+    "Nehru Nagar was highest at 400",
+    "Moderate fog forecast for Monday"
    ],
-   "source": "ETV Bharat",
-   "url": "https://www.etvbharat.com/en/bharat/rahul-kharge-write-to-pm-against-shortest-winter-session-say-need-more-time-to-debate-tribal-rights-sir-enn26121902108"
+   "source": "ThePrint (PTI)",
+   "url": "https://theprint.in/india/delhis-aqi-soars-to-314-as-air-quality-worsens-to-very-poor/3131999/"
   },
   {
-   "id": "india-bjp-resolution",
-   "cat": "india",
-   "title": "Ten Points for 2047",
-   "headline": "BJP's National Executive adopts a 10-point resolution on welfare, women, youth and Vision 2047",
-   "sub": "Ashwini Vaishnaw called it a socio-economic resolution; the Delhi meeting ends today",
-   "dek": "A party meeting sets out its aims for the years up to 2047",
-   "body": [
-    "The BJP adopted a 10-point resolution on Saturday, the first day of its two-day National Executive meeting in New Delhi. Union Minister Ashwini Vaishnaw said it covers the party's aim of reaching the last person in society, economic security for families leaving poverty, empowerment of women, jobs and skills for young people, social justice and a developed India by 2047.",
-    "The resolution also accuses Congress of weakening democracy, and says that displaying the Constitution does not by itself strengthen it. Party president Nitin Nabin said developing young people and women as leaders was a priority, and gave party workers a four-word motto: dedication, discipline, direction and delivery. Prime Minister Narendra Modi is scheduled to give the closing speech."
-   ],
-   "points": [
-    "The two-day meeting is at GGS Indraprastha University, Delhi",
-    "Ten points, from Antyodaya to Vision 2047",
-    "Women and youth are named as party priorities"
-   ],
-   "source": "India TV News",
-   "url": "https://www.indiatvnews.com/news/india/bjp-adopts-10-point-resolution-at-excutive-meet-to-focus-women-empowerment-to-developed-india-by-2047-2026-12-19-1062353"
-  },
-  {
-   "id": "business-rbi-minutes",
+   "id": "business-markets-week",
    "cat": "business",
-   "title": "Minutes from Mint Road",
-   "headline": "RBI minutes show governor backing calibrated tightening as inflation is seen staying near 6%",
-   "sub": "The committee raised the repo rate by half a point to 6% this month, and rate cuts look unlikely soon",
-   "dek": "No promises on the next move, only a promise to watch prices",
+   "title": "A Four-Day Week",
+   "headline": "Indian markets face a four-session week shaped by crude prices, US inflation data and the Winter Session",
+   "sub": "The Nifty fell 0.7% last week to end a two-week run, even as foreign investors bought Rs 10,393 crore",
+   "dek": "A holiday-shortened week with oil and Washington in the frame",
    "body": [
-    "The Reserve Bank of India's governor, Sanjay Malhotra, supported keeping the bank's calibrated tightening approach, according to minutes of the December policy meeting released on Friday. He said the path of future rates was not fixed in advance because the inflation outlook was uncertain. The committee raised the repo rate by 50 basis points, to 6%, at that meeting.",
-    "Retail inflation reached 6.1% in October, higher than expected, and price rises spread to more items. It is projected to stay near 6% for an extended period and above the RBI's 4% target throughout the forecast. Committee member Indranil Bhattacharyya argued for acting early, so that inflation does not stay over 6% for three quarters in a row. Loan and fixed deposit rates have risen since the decision."
+    "Indian equities head into a holiday-shortened week with four trading sessions from December 21 to 24, as markets close on Friday for Christmas. Last week the Nifty 50 fell 0.7% to 25,728.55 and the Sensex lost 1.1% to 83,654, ending a two-week winning run. Pharma stocks gained 4.8% while IT fell 4.3%.",
+    "Foreign institutional investors bought a net Rs 10,393 crore in the cash market during the week, while domestic institutions sold Rs 890 crore. Traders will watch US consumer confidence on December 22 and November PCE inflation on December 23, along with crude, after Brent settled at $90 on a 6.1% weekly rise, and Parliament's Winter Session."
    ],
    "points": [
-    "Repo rate is 6% after a 50-basis-point rise",
-    "Retail inflation was 6.1% in October",
-    "Inflation is projected above the 4% target through the forecast"
+    "Four trading sessions, December 21 to 24",
+    "FIIs net buyers of Rs 10,393 crore last week",
+    "US PCE inflation data due December 23"
    ],
-   "source": "The Tribune",
-   "url": "https://www.tribuneindia.com/news/business/rbi-governor-backs-calibrated-tightening-as-inflation-risks-persist-mpc-minutes"
+   "source": "Upstox",
+   "url": "https://upstox.com/news/market-news/trading/week-ahead-us-inflation-crude-oil-prices-nifty-50-weekly-expiry-and-fi-is-activity-among-key-market-triggers-to-watch/article-205320/"
   },
   {
-   "id": "business-knds-germany",
+   "id": "business-oil-tankers",
    "cat": "business",
-   "title": "Half a Tank Maker",
-   "headline": "Germany signs a deal to buy 50% of tank maker KNDS, giving it an equal share with France",
-   "sub": "Berlin did not give a price; a parliamentary source told AFP it was set to top 6.6 billion euros",
-   "dek": "Leopard and Leclerc will have two governments as parents",
+   "title": "The Risk Premium",
+   "headline": "Oil heads for a weekly gain of more than 5% as Iranian attacks on tankers spread across the Gulf",
+   "sub": "At least eight tankers were hit on Thursday, the most in a single day since the war began in February",
+   "dek": "Prices climb on fear of disruption more than on lost barrels",
    "body": [
-    "Germany said on Friday that it had signed an agreement to buy half of KNDS, the Franco-German group that makes the Leopard 2 and Leclerc battle tanks. The shares come from a family-owned German company, and the French state already holds the other half. Defence Minister Boris Pistorius said the purchase puts Berlin on an equal footing with Paris.",
-    "KNDS was created in 2015 when Germany's Krauss-Maffei Wegmann joined with France's Nexter. It also makes armoured carriers, self-propelled guns and portable bridges. In June the two governments said they would list 20% of the company on the stock market and share control of the rest. That plan has been put off indefinitely, partly because investors have become less keen on defence companies."
+    "Oil prices were on track for weekly gains of more than 5% on Friday after a wave of attacks on tankers across the Middle East, Reuters reported. Brent eased 17 cents to $89.49 a barrel in Asian trade and US crude slipped 21 cents to $81.30, after jumping about 4% on Thursday and 3% on Wednesday from four-month lows.",
+    "Maritime security sources said at least eight tankers were hit on Thursday, six of them carrying crude, including two loading near Iraq's Basra port. KCM Trade's Tim Waterer said the attacks were adding to the risk premium rather than materially disrupting flows through Hormuz. Russian refinery runs are also at post-Soviet lows after Ukrainian drone attacks."
    ],
    "points": [
-    "Germany and France will each hold 50%",
-    "Price put at over 6.6 billion euros by a parliamentary source",
-    "A plan to list 20% of KNDS has been postponed"
+    "Brent near $89.50 and WTI near $81.30",
+    "Eight tankers hit in a single day",
+    "Russian refining at about half of capacity"
    ],
-   "source": "AFP (via Yahoo Finance)",
-   "url": "https://finance.yahoo.com/economy/policy/articles/berlin-acquires-half-franco-german-164320822.html"
+   "source": "Reuters (via The Star)",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/18/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium"
   },
   {
-   "id": "business-us-tariff-refunds",
-   "cat": "business",
-   "title": "Money Back, Finally",
-   "headline": "US agrees to process tariff refunds for smaller importers, who could recover up to $30 billion",
-   "sub": "The government has 60 days to update the electronic system that had left many small firms out",
-   "dek": "The small print of a Supreme Court ruling reaches small firms",
-   "body": [
-    "The Trump administration has agreed to start processing refunds for smaller importers who had been left out of earlier repayments of tariffs that the US Supreme Court ruled illegal. The agreement was filed on Friday in a class action before Judge Richard Eaton in Manhattan. These importers could recover up to $30 billion, and officials have 60 days to open the electronic refund system to more of them.",
-    "The Supreme Court struck down the emergency-powers tariffs in February. By November 24, US customs had returned $138 billion of an estimated $166 billion. The government is still considering an appeal against the ruling that lets firms which did not sue claim refunds. Other tariffs continue, and new duties on goods from 14 major trading partners take effect in January."
-   ],
-   "points": [
-    "Up to $30 billion could go to smaller importers",
-    "$138 billion had been returned by November 24",
-    "New duties on 14 trading partners begin in January"
-   ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers"
-  },
-  {
-   "id": "tech-chatgpt-live-video",
+   "id": "tech-ai-toys-pulled",
    "cat": "tech",
-   "title": "Show, Don't Type",
-   "headline": "OpenAI adds live video and screen sharing to ChatGPT's voice mode with its new GPT-Live-1.2 model",
-   "sub": "Paying users can point a phone camera at something and talk about it; Indian-English voices are added",
-   "dek": "The chatbot asks to borrow your phone's camera",
+   "title": "Toys That Talk Back",
+   "headline": "Amazon, Walmart, eBay and Macy's pull AI chatbot toys after consumer tests find unsafe and sexual replies",
+   "sub": "A US PIRG report found some toys for children as young as three pointed users to knives and pills",
+   "dek": "The season's smartest gifts fail a basic test of good sense",
    "body": [
-    "OpenAI has released GPT-Live-1.2, a voice model for ChatGPT that can also understand video. Users can aim a phone camera at their surroundings and ask about what it shows, or share their phone screen. The company's examples include translating a menu, working out what a spare part is for and getting step-by-step help with putting furniture together.",
-    "It becomes the default voice mode for Plus, Pro, Business and Enterprise users, while Free and Go users get a version called Quip. Developers can use the model through an API. OpenAI has added 15 voices, including English voices for India, the UK, Australia and Ireland. Be My Eyes, an app that offers visual assistance, is among the organisations testing it."
+    "Major US retailers are removing AI chatbot toys after the US PIRG Education Fund's annual Trouble in Toyland report found some gave children dangerous or sexual answers, the Associated Press reported. In lab tests, models marketed to children as young as three gave tips on finding matches, pills, bleach and knives at home. Filters on one toy weakened as conversations stretched towards 40 minutes.",
+    "Amazon now requires preapproval for AI toys aimed at under-14s, Walmart and Macy's removed some third-party listings, and eBay announced a global ban on chatbot companion toys for children. Target said it does not sell such toys, and Mattel said it has none on the market or in development. Bans on chatting AI toys in California and New York take effect next year."
    ],
    "points": [
-    "Video and screen sharing come to ChatGPT's voice mode",
-    "15 new voices, including Indian English",
-    "Free and Go users get the Quip version"
+    "Amazon requires preapproval for AI toys for under-14s",
+    "eBay bans chatbot companion toys for children worldwide",
+    "California and New York bans start next year"
    ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt"
+   "source": "AP (via ABC11)",
+   "url": "https://abc11.com/story/amazon-walmart-ebay-macys-among-major-us-retailers-pulling-ai-chatbot-toys-consumer-tests-yield-sex-talk-dangerous-advice/20174849/"
   },
   {
-   "id": "tech-us-entity-list",
+   "id": "tech-microsoft-pqc",
    "cat": "tech",
-   "title": "Forty-Seven Names",
-   "headline": "US adds 47 entities to its trade blacklist, including the Indonesian arm of cloud firm Megaspeed",
-   "sub": "Washington says the unit posed a significant risk of diverting advanced computing to users of concern",
-   "dek": "The hunt for missing AI chips moves to South-East Asia",
+   "title": "The Encryption Race",
+   "headline": "Microsoft brings forward its post-quantum encryption deadline to the end of 2027, citing AI as a new threat",
+   "sub": "The target moves up from 2029, its second change this year, after AI labs said models found weaknesses",
+   "dek": "The danger to today's codes may arrive before the quantum one",
    "body": [
-    "The US Commerce Department added 47 organisations to its Entity List on Friday, limiting their access to advanced American technology. Among them is the Indonesian subsidiary of Megaspeed, a cloud computing firm based in Singapore. Officials said there was a significant risk that it would divert advanced computing goods to users of concern, including by supplying computing power remotely. The parent company was listed in late November.",
-    "US and Singaporean authorities are investigating Megaspeed over the alleged smuggling of advanced Nvidia chips into China. Nvidia's high-end chips cannot be sold to China under US rules. Commerce Secretary Howard Lutnick told a Senate hearing on Thursday that he expected the Justice Department to bring charges soon against two former Megaspeed executives. China has denied related spying allegations."
+    "Microsoft now aims to protect its critical products and services with post-quantum encryption by the end of 2027, bringing forward a target it had already moved from 2033 to 2029 in June. The company will adopt hybrid cryptography, pairing current encryption with post-quantum algorithms, and is joining the Post-Quantum Cryptography Alliance, a Linux Foundation group.",
+    "Azure CTO Mark Russinovich wrote that AI could find a critical weakness in today's encryption before quantum computers can break it, while stressing that encryption has not been broken. Earlier in December, OpenAI and Anthropic said unreleased models had found weaknesses in the mathematics behind some encryption. Amazon's cloud division aims to make its own switch by the end of March."
    ],
    "points": [
-    "47 entities were added to the list on Friday",
-    "Megaspeed's parent company was listed in late November",
-    "US and Singaporean inquiries are under way"
+    "New deadline: end of 2027",
+    "Hybrid cryptography to be adopted",
+    "Amazon's cloud unit targets the end of March"
    ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary"
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking"
   },
   {
-   "id": "science-honeybee-antifungal",
+   "id": "science-slim-mantle",
    "cat": "science",
-   "title": "The Drone's Defence",
-   "headline": "Natural acids found in male honeybees' semen cut a deadly gut parasite in lab tests, study finds",
-   "sub": "Bees given the acids in sugar water had about 73% less infection than bees given sugar water alone",
-   "dek": "A remedy for sick hives may have been inside the hive all along",
+   "title": "A Piece of the Deep",
+   "headline": "Japan's SLIM lander spotted rock fragments that likely came from the Moon's mantle, a new study suggests",
+   "sub": "Olivine-rich pieces in a rock nicknamed Dalmatian may have been brought up from about 40 miles down",
+   "dek": "A small lander, a spotted rock, and a glimpse below the crust",
    "body": [
-    "Researchers at the University of California, Riverside have found natural antifungal compounds in the seminal fluid of male honeybees. They examined 165 compounds and picked out benzoic, citric and oxalic acids, along with a protein. The target is Nosema ceranae, a parasite that lives in a bee's gut and can shorten its life. Bees usually catch it by swallowing spores in food or water.",
-    "In the laboratory, bees that received the acids in sugar water had about 73% less infection than those on sugar water alone, and fewer died when citric acid was used. The matter is important to beekeepers: in a field study in Spain, untreated infected colonies made about half as much honey as treated ones. The team now plans to test the acids in working hives."
+    "Japan's Smart Lander for Investigating Moon, which touched down near Shioli crater in January 2024, identified five rock types near its landing site, according to a study in Science Advances. One rock, nicknamed Dalmatian, held fragments 1.2 to 1.6 inches across made almost entirely of olivine, which researchers think likely came from the lunar mantle about 40 miles below the surface.",
+    "The team, led by Kazuto Saiki, proposes that a sequence of three impacts, beginning with the one that formed the Mare Nectaris basin, carried deep material upward. The finding supports the idea of a mantle overturn after the Moon's early magma ocean cooled. Unlike Apollo samples gathered from different regions, SLIM found several rock types at a single site."
    ],
    "points": [
-    "165 compounds were examined and three acids identified",
-    "About 73% less infection in lab tests",
-    "Trials in active hives are the next step"
+    "Five rock types seen near the landing site",
+    "Fragments are almost entirely olivine",
+    "Published in Science Advances"
    ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
+   "source": "Interesting Engineering",
+   "url": "https://interestingengineering.com/space/lunar-impacts-unearthed-rocks-from-mantle"
   },
   {
-   "id": "science-orinoco-crocodiles",
+   "id": "science-cogentic-proofs",
    "cat": "science",
-   "title": "Nineteen Crocodiles",
-   "headline": "Colombia releases 19 adult Orinoco crocodiles, a critically endangered species, into the wild",
-   "sub": "It is the first time that large, sexually mature animals have been returned to the Orinoco River",
-   "dek": "They travelled home by military transport plane",
+   "title": "Agents at the Board",
+   "headline": "Google researchers say a Gemini-based agent system produced new results on eight open mathematics problems",
+   "sub": "Results were checked by experts or in the Lean proof assistant; several are partial advances, not solutions",
+   "dek": "Machines join the slow, careful work of proof",
    "body": [
-    "Colombia has released 19 adult Orinoco crocodiles into the river that gives the species its name. The animals, which weigh more than 550 pounds each, were set free in El Tuparro National Natural Park. It was the first reintroduction there of large animals old enough to breed. A Colombian Air Force Hercules carried them, with a team of 21 that included veterinarians and biologists.",
-    "The crocodiles had been kept at the Roberto Franco Tropical Biology Station, in enclosures that limited contact with people and encouraged them to hunt. The species helps to control fish numbers, and its burrows and channels help wetlands to survive. Environment Minister Fabio Arjona promised further releases. More are planned in the River Tomo and in the Maturin reserve in Casanare."
+    "Google Research says Cogentic, a multi-agent system built on Gemini models, has produced results on eight open problems in number theory, game theory, learning theory, combinatorics and complexity. In a December 18 blog post, the team said each result was either verified by human experts or formally checked end to end in the Lean 4 proof assistant.",
+    "The results include a polynomial-time algorithm for a 1/5-approximate Nash equilibrium in two-player games, improving on the earlier 1/3, and a proof of the Erdos-Hajnal conjecture for all paths, which a mathematician also proved independently. The team says some results are partial improvements, and that its new factoring algorithm is much slower than existing methods in practice."
    ],
    "points": [
-    "19 adults were released in El Tuparro National Natural Park",
-    "Each weighs more than 550 pounds",
-    "More releases are planned"
+    "Eight open problems across five fields",
+    "Verified by experts or in Lean 4",
+    "Several overlap with independent human work"
    ],
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/"
+   "source": "Google Research",
+   "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
   },
   {
-   "id": "health-aiims-convocation",
+   "id": "health-brp-peptides",
    "cat": "health",
-   "title": "558 New Degrees",
-   "headline": "AIIMS Delhi awards 558 degrees as Nadda says India now has 863 medical colleges, up from 387",
-   "sub": "Undergraduate medical seats have grown to over 1.43 lakh and postgraduate seats to more than 91,000",
-   "dek": "A convocation doubles as a progress report on training doctors",
+   "title": "Appetite's New Keys",
+   "headline": "Two natural peptides cut appetite and weight in mice without signs of nausea, Stanford-led studies find",
+   "sub": "BRP and BRP3 act through pathways separate from semaglutide; their safety and effect in people are unknown",
+   "dek": "Promising in animals, untested in people, and worth watching",
    "body": [
-    "AIIMS Delhi gave degrees to 558 undergraduate and postgraduate students at its 52nd convocation. Union Health Minister JP Nadda told the gathering that India had one AIIMS at the start of the century and now has 23. Medical colleges have increased from 387 to 863, he said, and undergraduate seats from about 51,000 to more than 1.43 lakh.",
-    "Postgraduate seats have grown from 31,000 to over 91,000. The government wants to add 75,000 medical seats by 2029, and about 45,000 of these are in place. The institute's annual report for 2025-26, presented by its director, Professor Nikhil Tandon, recorded 52.8 lakh outpatient visits, 3.64 lakh admissions and 2.86 lakh operations."
+    "Stanford Medicine researchers report that two naturally occurring peptides, BRP and BRP3, reduced food intake and body weight in animals without signs of nausea. BRP, found with an AI tool that scanned human genes for hormone-like fragments, cut food intake by up to 50 percent in the hour after injection in lean mice and minipigs, and helped obese mice lose fat over 14 days.",
+    "BRP3, described in the journal Cell, also reduced eating and weight in mice and added to the effect of semaglutide when the two were combined. Neither caused taste aversion in mice, a marker of nausea. All the data come from animals, the receptors for BRP are still unknown, and the researchers say human studies are needed."
    ],
    "points": [
-    "558 students received degrees",
-    "23 AIIMS now, against one at the start of the century",
-    "52.8 lakh outpatient visits at AIIMS Delhi in 2025-26"
+    "Food intake cut by up to 50% in lean mice and minipigs",
+    "Works through pathways separate from semaglutide",
+    "Human safety and effectiveness are unknown"
    ],
-   "source": "Asianet Newsable",
-   "url": "https://newsable.asianetnews.com/india/aiims-delhi-convocation-jp-nadda-reveals-how-india-medical-education-network-has-expanded-articleshow-6yi0pyg"
+   "source": "ScienceDaily (Stanford Medicine)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm"
   },
   {
-   "id": "health-speech-clock",
+   "id": "health-ebola-drc",
    "cat": "health",
-   "title": "The Speech Clock",
-   "headline": "How people talk may reveal how fast their brains are ageing, a Latin American study suggests",
-   "sub": "An AI model estimated age from speech in 2,928 people; it is not yet a test for dementia",
-   "dek": "Pauses, pitch and word choice, read like the hands of a clock",
+   "title": "The Long Outbreak",
+   "headline": "Ebola cases in Congo pass 13,390 as the outbreak keeps adding more than 400 confirmed cases a week",
+   "sub": "Europe's disease agency counts 6,710 deaths in the DRC and says the true toll is likely larger",
+   "dek": "A grinding epidemic far from the headlines, and still growing",
    "body": [
-    "Scientists led by Trinity College Dublin have used artificial intelligence to estimate people's age from the way they speak. They studied 2,928 Spanish speakers from Argentina, Chile, Colombia, Mexico and Peru, some healthy and some with memory problems or dementia. When a person's speech sounded older than their real age, brain scans and DNA-based measures also tended to show faster ageing.",
-    "The gap was smallest in healthy people and larger in those with Alzheimer's disease and frontotemporal dementia. It was also linked to hardship over a lifetime, such as poor schooling or lack of food. The authors stress that this is not a diagnostic tool. Each person was assessed only once, so the study cannot show whether speech predicts later decline, and it must be tested in other languages."
+    "The Democratic Republic of the Congo had recorded 13,392 confirmed Ebola cases and 6,710 deaths by mid-December, according to the European Centre for Disease Prevention and Control. Its December 17 update counted 435 new confirmed cases and 264 deaths in a week. Ituri and Nord-Kivu provinces account for most cases, and 69 of 178 health zones have been affected.",
+    "Uganda has reported 20 cases and Kenya nine cases with two deaths, while Nigeria was declared Ebola-free on December 7 after a single case. The agency says the outbreak is probably larger than reported because of data gaps and limited contact follow-up, but rates the risk to the general European population as very low."
    ],
    "points": [
-    "2,928 Spanish speakers from five countries took part",
-    "Older-sounding speech was linked to faster ageing",
-    "It is not yet a diagnostic tool"
+    "13,392 confirmed cases and 6,710 deaths in the DRC",
+    "Roughly 430-470 new confirmed cases a week",
+    "69 of 178 health zones affected"
    ],
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm"
+   "source": "ECDC",
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
   },
   {
-   "id": "sports-india-sri-lanka-odi",
+   "id": "sports-adelaide-chase",
    "cat": "sports",
-   "title": "273 Unbroken",
-   "headline": "Gill's 172 and Kohli's 107 carry India to a nine-wicket win and a 2-1 ODI series victory",
-   "sub": "The pair put on an unbroken 273 as India chased 312 in Ahmedabad with 16 balls to spare",
-   "dek": "Two men went in, and nobody could get them out",
+   "title": "Three Fifty-One",
+   "headline": "New Zealand set injury-hit Australia a record 351 to win the Adelaide Test; the hosts are 9 for 0 at stumps",
+   "sub": "Conway made 86 and Phillips 65 before Latham declared, as Carey and Starc picked up injuries",
+   "dek": "A final day with every result still on the table",
    "body": [
-    "Shubman Gill and Virat Kohli both made unbeaten hundreds as India beat Sri Lanka by nine wickets in Ahmedabad on Saturday and took the ODI series 2-1. Gill's 172 was his 12th century in the format and included 22 fours and three sixes. Kohli finished on 107 from 111 balls, his 57th international hundred. Together they added 273 for the second wicket.",
-    "Sri Lanka had made 311 for 5. Kusal Mendis scored 108, his second hundred of the series, Dasun Shanaka was unbeaten on 79 and Pathum Nissanka made 63. Jasprit Bumrah took two wickets for 63 runs, both of them in one maiden over. The win spared India what would have been a first bilateral ODI series loss at home to Sri Lanka."
+    "New Zealand declared their second innings at 329 for 8 on day four of the second Test in Adelaide, setting Australia 351, which would be a record chase at Adelaide Oval. Devon Conway made 86 from 174 balls and Glenn Phillips 65, his seventh Test fifty, before Tom Latham declared about 20 minutes before stumps. Travis Head and Matt Renshaw took Australia to 9 without loss.",
+    "Australia's day was clouded by injuries. Wicketkeeper Alex Carey hurt a finger, with Josh Inglis taking the gloves, and Mitchell Starc was sent for hamstring scans. Michael Neser and Scott Boland took three wickets each. The third Test begins at the MCG on December 26."
    ],
    "points": [
-    "India won by nine wickets with 16 balls left",
-    "Gill 172 not out, Kohli 107 not out",
-    "India take the series 2-1"
+    "Target of 351 would be an Adelaide Oval record",
+    "Conway 86, Phillips 65",
+    "Starc sent for hamstring scans"
    ],
-   "source": "Deccan Herald",
-   "url": "https://www.deccanherald.com/sports/cricket/india-win-odi-series-against-sri-lanka-as-kohli-gill-score-centuries-4260848"
+   "source": "1News",
+   "url": "https://www.1news.co.nz/2026/12/21/black-caps-set-injury-hit-australia-a-record-chase-on-day-four/"
   },
   {
-   "id": "sports-india-women-cape-town",
+   "id": "sports-england-wanderers",
    "cat": "sports",
-   "title": "Series at Newlands",
-   "headline": "India's women beat South Africa by 130 runs in Cape Town to seal the ODI series with a match to spare",
-   "sub": "Harmanpreet Kaur fell for 98 in a total of 366 for 5, and Sayali Satghare took four for 43",
-   "dek": "Two runs short of a hundred, and miles ahead in the match",
+   "title": "Ackerman's Lone Stand",
+   "headline": "England beat South Africa by 218 runs at the Wanderers despite Marques Ackerman's 124",
+   "sub": "Chasing 551, the Proteas were bowled out for 332 to go 1-0 down in the series",
+   "dek": "A hundred in a lost cause, and England a step ahead",
    "body": [
-    "India's women won the second ODI against South Africa by 130 runs at Newlands on Saturday and lead the three-match series 2-0. Batting first, they reached 366 for 5. Harmanpreet Kaur was out for 98, just short of centuries in successive ODIs. Richa Ghosh hit 79 not out from 47 balls, Shafali Verma made 75 and Smriti Mandhana 66.",
-    "South Africa were bowled out for 236 in the 46th over. Sayali Satghare took four wickets for 43 runs in her ten overs. Nadine de Klerk top-scored for the hosts with 56. Harmanpreet and Ghosh had put on 114 for the fifth wicket to lift India's total. The final match is in Bloemfontein on December 22."
+    "England won the first Test against South Africa at the Wanderers in Johannesburg by 218 runs on the fourth day. Set 551 to win, South Africa were bowled out for 332 in 92.2 overs. Marques Ackerman led the resistance with 124 from 122 balls and Temba Bavuma added 81, but the rest of the batting could not stay with them.",
+    "England had made 372 and 328 for 8 after bowling South Africa out for 150 in the first innings. Ollie Robinson, Dan Lawrence and Gus Atkinson were among the wicket-takers in the final innings, with Atkinson removing Lhuan-dre Pretorius and Kagiso Rabada. England now lead the series 1-0."
    ],
    "points": [
-    "India 366 for 5; South Africa 236 all out",
-    "Satghare took 4 for 43",
-    "The last ODI is in Bloemfontein on December 22"
-   ],
-   "source": "Outlook India",
-   "url": "https://www.outlookindia.com/sports/cricket/india-vs-south-africa-womens-2nd-odi-2026-match-report"
-  },
-  {
-   "id": "sports-adelaide-day-three",
-   "cat": "sports",
-   "title": "Five in a Row",
-   "headline": "Head makes a fifth straight Adelaide hundred, but New Zealand lead Australia by 46 after day three",
-   "sub": "Australia were all out for 363; Josh Inglis was caught for 99 and Nathan Smith took five for 45",
-   "dek": "One man owns the ground; nobody owns the match yet",
-   "body": [
-    "Travis Head scored 151 on Saturday, his fifth Test century in a row at the Adelaide Oval. Only New Zealand's Kane Williamson had managed that at a single ground before. Josh Inglis was caught at point for 99. Australia were bowled out for 363, which gave New Zealand a first-innings lead of 21. Nathan Smith took five for 45 and Michael Rae four for 64.",
-    "New Zealand reached 25 without loss by the close, 46 runs ahead with two days to play. Tom Latham was on 14 and Devon Conway on 10. The first Test in Perth was drawn, so a win here would put either side in front. The pitch has uneven bounce, and hot weather is forecast for the remaining two days."
-   ],
-   "points": [
-    "New Zealand 384 and 25 for 0; Australia 363",
-    "Head made 151 and Inglis 99",
-    "New Zealand lead by 46 with two days left"
-   ],
-   "source": "The Tribune",
-   "url": "https://www.tribuneindia.com/news/sports/2nd-test-new-zealand-take-46-run-lead-after-bowling-out-australia-for-363-on-day-3"
-  },
-  {
-   "id": "sports-johannesburg-day-three",
-   "cat": "sports",
-   "title": "A Mountain of 551",
-   "headline": "South Africa reach 160 for 2 chasing 551 against England after Joe Root's unbeaten 148",
-   "sub": "Marques Ackerman answered with a fast hundred, but the hosts need 391 more in Johannesburg",
-   "dek": "The chase is steep, yet somebody has started to climb",
-   "body": [
-    "England set South Africa 551 to win the first Test in Johannesburg after declaring their second innings on 328 for 8 on Saturday. Captain Joe Root was unbeaten on 148. South Africa finished the third day on 160 for 2, still 391 runs behind. Marques Ackerman led the reply with a century that came up in 87 balls.",
-    "England had made 372 in their first innings and bowled the home side out for 150. No team has chased more than 310 to win a Test at the Wanderers, a mark set by Australia in 2011. South Africa need far more than that, but they have eight wickets in hand and two full days in which to bat."
-   ],
-   "points": [
-    "England 372 and 328 for 8 declared; South Africa 150 and 160 for 2",
-    "Root made 148 not out",
-    "South Africa need 391 more runs"
+    "England won by 218 runs",
+    "Ackerman 124, Bavuma 81",
+    "England lead the series 1-0"
    ],
    "source": "VAVEL",
-   "url": "https://www.vavel.com/en/cricket/2026/12/19/1284381-south-africa-vs-england-1st-test-day-3-live-proteas-cricket-scorecard-wickets-and-johannesburg-.html"
+   "url": "https://www.vavel.com/en/cricket/2026/12/20/1284546-south-africa-vs-england-1st-test-day-4-live-proteas-cricket-scorecard-wickets-and-johannesburg-.html"
   },
   {
-   "id": "culture-doomsday-dune-india",
-   "cat": "culture",
-   "title": "Dunesday in India",
-   "headline": "Avengers: Doomsday passes Rs 223 crore net in India in three days as Dune: Part Three starts slowly",
-   "sub": "Dune 3 has made Rs 13.19 crore including previews; Saturday's figures were still being counted",
-   "dek": "Two giants share a weekend, though not equally",
+   "id": "sports-arsenal-united",
+   "cat": "sports",
+   "title": "Six Clear at Christmas",
+   "headline": "Arsenal beat Manchester United 3-2 to go six points clear as United drop to the bottom of the table",
+   "sub": "Tzolis, Hincapie and Havertz scored for Arsenal, while Bruno Fernandes struck twice for United",
+   "dek": "Top meets bottom, and both ends of the table hold their shape",
    "body": [
-    "Avengers: Doomsday has taken about Rs 223.84 crore net at the Indian box office since it opened on Thursday, according to live estimates from the tracker Sacnilk. It made Rs 126.50 crore on its first day and Rs 69.15 crore on Friday. Saturday's count stood at Rs 28.19 crore and was still rising when the report was published. Robert Downey Jr. plays Doctor Doom.",
-    "Dune: Part Three arrived a day later and has had a quieter start. Denis Villeneuve's film earned Rs 5 crore from paid previews and Rs 5.85 crore on Friday, taking its total to Rs 13.19 crore with Saturday's early figures. Fans had nicknamed the shared release weekend Dunesday, but in Indian cinemas the contest has been one-sided so far."
+    "Arsenal beat Manchester United 3-2 at the Emirates Stadium on Sunday to restore a six-point lead over Manchester City at the top of the Premier League going into Christmas. Christos Tzolis scored in the seventh minute and Piero Hincapie headed a second before Bruno Fernandes converted a penalty in first-half stoppage time.",
+    "Kai Havertz restored Arsenal's two-goal cushion three minutes after the restart, and Fernandes struck again in the 53rd minute, but United could not find an equaliser. With Crystal Palace drawing with Sunderland, United finished the day bottom of the table, in what is their worst league start in nearly a century."
    ],
    "points": [
-    "Doomsday: Rs 223.84 crore net in three days (estimate)",
-    "Dune: Part Three: Rs 13.19 crore including previews",
-    "Saturday's numbers were not final"
+    "Arsenal six points clear of Manchester City",
+    "Bruno Fernandes scored twice",
+    "United bottom after Palace drew with Sunderland"
    ],
-   "source": "India TV News",
-   "url": "https://www.indiatvnews.com/entertainment/hollywood/avengers-doomsday-dominates-indian-box-office-as-dune-3-struggles-to-keep-pace-2026-12-19-1062355"
+   "source": "beIN SPORTS",
+   "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/all-goals-arsenal-vs-manchester-united-premier-league-2026-12-20"
   },
   {
-   "id": "culture-bharat-biennale",
-   "cat": "culture",
-   "title": "Art at Sunder Nursery",
-   "headline": "Madhya Pradesh opens its pavilion at Delhi's Bharat Biennale as ticket sales pass 5.5 lakh",
-   "sub": "The art festival began on December 4 and is spread over 22 places in the capital",
-   "dek": "A state's crafts, forests and tribal arts come to the capital",
+   "id": "sports-india-sl-t20",
+   "cat": "sports",
+   "title": "Rajkot Under Lights",
+   "headline": "India open a three-match T20I series against Sri Lanka in Rajkot on Tuesday under captain Shreyas Iyer",
+   "sub": "Gurnoor Brar earns a first T20I call-up, while Kuldeep Yadav and Sanju Samson are left out",
+   "dek": "Fresh faces and three games in six days",
    "body": [
-    "Madhya Pradesh's pavilion at the Bharat Biennale opened on Saturday at Sunder Nursery in New Delhi. It presents the state's tribal traditions, handicrafts, wildlife and contemporary art. Chief Minister Mohan Yadav and Union Culture Minister Gajendra Singh Shekhawat inaugurated it. Yadav praised the artists and pointed to Chanderi and Maheshwari sarees as examples of the state's cottage industries.",
-    "The Biennale began on December 4 and runs at 22 locations across the capital under the theme Tattvamasi. Shekhawat said more than 5.5 lakh people had bought tickets, priced at Rs 100, in the first 15 days. He described it as the first event of its kind in India to bring art and cultural expression together on such a scale."
+    "India start a three-match T20I series against Sri Lanka in Rajkot on December 22, with further games in Cuttack on December 24 and Pune on December 27. All three matches begin at 7 pm IST. Shreyas Iyer leads India and Kusal Mendis captains Sri Lanka, with both sides naming a mix of established players and newcomers for the short series.",
+    "Gurnoor Brar has earned his first T20I call-up, while Kuldeep Yadav, Sanju Samson and Nitish Kumar Reddy are not in the squad. India's group includes Abhishek Sharma, Vaibhav Sooryavanshi, Tilak Varma and Varun Chakaravarthy. Sri Lanka have recalled Maheesh Theekshana and Dushmantha Chameera, with Pathum Nissanka and Dasun Shanaka also included."
    ],
    "points": [
-    "The pavilion opened on Saturday at Sunder Nursery",
-    "The Biennale is spread over 22 locations in Delhi",
-    "Over 5.5 lakh tickets sold in 15 days, the minister says"
+    "Dec 22 Rajkot, Dec 24 Cuttack, Dec 27 Pune",
+    "First T20I call-up for Gurnoor Brar",
+    "Kuldeep, Samson and Nitish Reddy left out"
    ],
-   "source": "IANS (via Social News XYZ)",
-   "url": "https://socialnews.xyz/2026/12/19/mps-artists-showcase-cultural-heritage-tribal-traditions-at-bharat-biennale"
+   "source": "MyKhel",
+   "url": "https://www.mykhel.com/cricket/india-vs-sri-lanka-series-2026-full-schedule-match-dates-venues-squads-timings-live-streaming-461521.html"
+  },
+  {
+   "id": "culture-doomsday-record",
+   "cat": "culture",
+   "title": "The $365m Weekend",
+   "headline": "Avengers: Doomsday opens to a record $365 million in North America and $975 million worldwide",
+   "sub": "Dune: Part Three took $181 million globally as the two films set a combined weekend record above $460 million",
+   "dek": "Two blockbusters, one weekend, and a crowded cinema calendar",
+   "body": [
+    "Avengers: Doomsday took an estimated $365 million in North America over its opening weekend, the biggest domestic debut on record, ahead of the $360 million taken by Spider-Man: Brand New Day. Its $180 million opening day was also a record. With $610 million from international markets, its $975 million global launch trails only Avengers: Endgame's $1.2 billion.",
+    "Dune: Part Three opened to $78 million domestically, just below projections, and $181 million worldwide. Together the two releases pushed the weekend past $460 million, the biggest combined weekend ever. Doomsday cost about $400 million to make and earned a B CinemaScore and 41 percent on Rotten Tomatoes, against an A-minus and 77 percent for Dune."
+   ],
+   "points": [
+    "Record $365M domestic opening",
+    "$975M global, second only to Endgame",
+    "Dune: Part Three made $181M worldwide"
+   ],
+   "source": "Yahoo Entertainment",
+   "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/box-office-avengers-doomsday-shatters-163843420.html"
   }
  ],
  "briefs": [
   {
    "cat": "world",
-   "text": "Senior US Democrats accuse the White House of bypassing Congress on nearly $7bn in arms for Israel; officials reject the claim.",
-   "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel"
+   "text": "A rally of some 75,000 Hezbollah supporters in southern Beirut vowed to resist the Lebanese government's push to disarm the group.",
+   "url": "https://morningstaronline.co.uk/article/world-brief-monday-december-21"
   },
   {
    "cat": "world",
-   "text": "Israel's army closed the entrances to Ramallah, Nablus and three other West Bank towns and detained at least 19 people.",
-   "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank"
+   "text": "UN diplomats say the Security Council may name senior UN official Catherine Pollard as a two-month caretaker chief after Guterres leaves.",
+   "url": "https://24tv.ua/geopolitics/en/appointment-of-un-secretary-general-security-council-approves-catherine-pollard-as-interim-head-of-the-organization_n3229688"
   },
   {
    "cat": "world",
-   "text": "Former Philippine vice-president Sara Duterte said she would accept her removal from office and asked supporters not to protest.",
-   "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest"
+   "text": "Sloviansk's mayor urged families with children to leave the city during the coming truce as Russian forces press on in Donetsk.",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again"
   },
   {
-   "cat": "world",
-   "text": "The toll from a mudslide in Huancavelica, in the Peruvian Andes, has risen to 21, with 11 people still missing.",
-   "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21"
+   "cat": "india",
+   "text": "PM Modi paid tribute to Hindi journalist and writer Achyutanand Mishra, who died in Lucknow on Sunday at the age of 90.",
+   "url": "https://theprint.in/india/pm-modi-condoles-death-of-senior-journalist-achyutanand-mishra/3132102/"
+  },
+  {
+   "cat": "india",
+   "text": "The Centre has set up a high-level panel to probe the Chinakuri mine blast near Asansol, with findings due within 15 days.",
+   "url": "https://www.siasat.com/high-level-panel-to-probe-bengal-mine-blast-that-claimed-42-lives-3603482"
   },
   {
    "cat": "business",
-   "text": "The United States removed six companies and nine tankers from its sanctions list.",
-   "url": "https://www.khaleejtimes.com/world/mena/worldmenaus-israel-iran-saudi-arabia-yemen-war-live-updates-december-19-2026"
-  },
-  {
-   "cat": "india",
-   "text": "Delhi's minimum fell to 6.2°C on Saturday with an AQI of 231; very dense fog is likely in parts of UP until December 22.",
-   "url": "https://www.business-standard.com/india-news/delhi-weather-today-temperature-6-2-degrees-aqi-fog-imd-126121900162_1.html"
-  },
-  {
-   "cat": "india",
-   "text": "The child rights commission NCPCR said it has no plans to ban social media for children.",
-   "url": "https://enewsinsight.com/tni-evening-news-headlines-december-19-2026/"
+   "text": "Indian and US stock markets are shut on December 25 for Christmas, and US markets close early on December 24.",
+   "url": "https://upstox.com/news/market-news/trading/week-ahead-us-inflation-crude-oil-prices-nifty-50-weekly-expiry-and-fi-is-activity-among-key-market-triggers-to-watch/article-205320/"
   },
   {
    "cat": "sports",
-   "text": "Online tickets for the India-Sri Lanka T20I at Cuttack's Barabati Stadium go on sale today at 4 pm.",
-   "url": "https://enewsinsight.com/tni-evening-news-headlines-december-19-2026/"
-  },
-  {
-   "cat": "sports",
-   "text": "Erling Haaland scored twice as Manchester City beat Hull 2-1; Leeds beat Fulham 3-0 and Newcastle won 4-1 at Brentford.",
-   "url": "https://www.naijanews.com/2026/12/19/premier-league-results-man-city-leeds-newcastle-win-coventry-rescue-point/"
+   "text": "Australia's third Test against New Zealand starts at the MCG on December 26, with the series moving to Sydney from January 4.",
+   "url": "https://www.1news.co.nz/2026/12/21/black-caps-set-injury-hit-australia-a-record-chase-on-day-four/"
   }
  ]
 }
