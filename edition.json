@@ -1,434 +1,353 @@
 {
- "date": "2026-12-23",
- "edition": 21,
- "updated": "2026-12-23T05:51:00+05:30",
+ "date": "2026-12-24",
+ "edition": 22,
+ "updated": "2026-12-24T05:50:00+05:30",
  "stories": [
   {
-   "id": "world-trump-eisenkot",
+   "id": "world-ukraine-truce-eve",
    "cat": "world",
-   "title": "Mar-a-Lago Meeting",
-   "headline": "Trump says he and Israel's new PM Eisenkot have 'no immediate plan' for fresh military action on Iran",
-   "sub": "The two leaders met for more than an hour, with Gaza, Syria and US military aid also on the agenda",
-   "dek": "A first handshake, and a pause on the question of new strikes",
+   "title": "Barrage Before Truce",
+   "headline": "Russian strikes kill nine in Kyiv and Zaporizhzhia hours before a US-mediated Christmas ceasefire",
+   "sub": "Kyiv districts lost power as Russia said it hit energy and transport targets linked to Ukraine's military",
+   "dek": "A last night of fire before a promised holiday quiet",
    "body": [
-    "President Donald Trump said on Tuesday that he and Israeli Prime Minister Gadi Eisenkot have no immediate plan for new military action against Iran, after the two met for more than an hour at Mar-a-Lago in Florida, the Associated Press reported. It was their first face-to-face meeting. Trump said Iran is on its heels militarily and economically, so fresh action was not needed for now.",
-    "Eisenkot, who took office on December 10, has said Israel will do everything in its power to stop Iran acquiring nuclear weapons. He backs Trump's Gaza plan but says Israel will not accept an armed Hamas. Trump also planned to raise a shift from military aid to arms sales. Earlier that day, former prime minister Benjamin Netanyahu publicly urged new strikes on Iran."
+    "Russian missile barrages killed two people and injured 20, including an eight-year-old child, in Kyiv overnight into Wednesday, Ukraine's National Police said, according to the Associated Press. In Zaporizhzhia, a three-hour attack late on Tuesday killed seven and injured nine, the Interior Ministry said. High-rise homes, a school, a preschool and shops were damaged in the capital, and emergency power cuts were rolled out in several districts.",
+    "Russia's Defence Ministry said it struck energy, transport, storage and port infrastructure tied to Ukraine's military, and claimed 852 Ukrainian drones were downed over Russia and Crimea overnight. Moscow's mayor said 94 drones were shot down near the capital, and flights at three Moscow airports were restricted. President Zelenskyy condemned the attacks as an attempt to destroy lives on the eve of the agreed truce."
    ],
    "points": [
-    "Meeting lasted more than an hour at Mar-a-Lago",
-    "Trump says Iran is weakened militarily and economically",
-    "Trump wants Israel to scale back operations in Syria"
+    "Kyiv: 2 killed, 20 injured",
+    "Zaporizhzhia: 7 killed in a three-hour attack",
+    "Russia claims 852 Ukrainian drones downed overnight"
    ],
-   "source": "AP via KTVN 2News",
-   "url": "https://www.2news.com/news/world/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against/article_6a73b134-393e-5197-ab69-468ceb2f0884.html"
+   "source": "AP via ClickOnDetroit",
+   "url": "https://www.clickondetroit.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/"
   },
   {
-   "id": "world-beirut-blast-warrants",
+   "id": "world-pakistan-afghan-strikes",
    "cat": "world",
-   "title": "Warrants for Beirut",
-   "headline": "Lebanese judge issues arrest warrants for ex-president Aoun and ex-PM Diab over the 2020 Beirut port blast",
-   "sub": "Judge Tarek Bitar's indictment also names ex-army chief Jean Kahwaji; at least 10 ex-officers were detained",
-   "dek": "Six years on, the port investigation reaches the very top",
+   "title": "Strikes on Paktika",
+   "headline": "Pakistani airstrikes in Afghanistan's Paktika kill civilians, Kabul says; Islamabad says 19 militants died",
+   "sub": "The UN mission counted at least eight civilians dead and called for de-escalation and a durable ceasefire",
+   "dek": "A year-long border conflict claims another night of casualties",
    "body": [
-    "Judge Tarek Bitar, who leads the investigation into the 2020 Beirut port explosion, issued an indictment on Monday with arrest warrants for former President Michel Aoun and former Prime Minister Hassan Diab, Al Jazeera reported. Aoun is accused of negligence, while Diab faces a homicide charge on the basis that he knew his inaction could prove fatal.",
-    "Warrants were also issued for former army commander Jean Kahwaji, two former army intelligence chiefs and five former brigadier generals, and at least 10 former officers were reported detained. Some of those indicted still hold immunity, and the warrants need approval from the Court of Cassation. Prime Minister Nawaf Salam welcomed the step. The 2020 blast killed at least 220 people."
+    "Overnight Pakistani airstrikes hit the Barmal district of Afghanistan's Paktika province, Al Jazeera reported on Wednesday. The Taliban government's deputy spokesman said at least 12 people were killed and 20 injured, most of them women and children, while the provincial governor's office put the death toll at nine. The UN mission in Afghanistan said at least eight civilians were killed and 19 wounded.",
+    "Pakistan said it hit two sites and killed 19 fighters, including wanted commanders. Information Minister Attaullah Tarar said the strikes were aimed only at militant hideouts and that every precaution was taken to avoid civilian harm. Islamabad says a December 4 attack on the Reko Diq mine, which killed eight, was planned in Afghanistan. The Taliban deny backing armed groups and vowed accountability."
    ],
    "points": [
-    "About 2,750 tonnes of ammonium nitrate exploded on August 4, 2020",
-    "Around 30 people summoned for questioning",
-    "Warrants need Court of Cassation approval to be enforced"
+    "Strikes hit Barmal district, Paktika province",
+    "UN: at least 8 civilians killed, 19 wounded",
+    "Pakistan says it targeted two militant sites"
    ],
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast"
+   "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
   },
   {
-   "id": "world-iraq-drone-strike",
+   "id": "world-us-christmas-storm",
    "cat": "world",
-   "title": "Strike on the Highway",
-   "headline": "Iran blames the US for a drone strike in southern Iraq that killed three Iranians and an Iraqi",
-   "sub": "Iraqi officials say the dead included a Kataib Hezbollah commander; the US military declined to comment",
-   "dek": "A rare strike in Iraq reopens an old front in a long war",
+   "title": "Rain on the Holidays",
+   "headline": "A massive storm crossing the US threatens Christmas travel for about 300 million people",
+   "sub": "Wednesday was flagged as the most disruptive day, with rain and wind on the I-95 corridor on Christmas Eve",
+   "dek": "Peak travel week meets a storm that spans a continent",
    "body": [
-    "A drone struck a car on the highway linking Basra and Baghdad in Iraq's Dhi Qar province on Monday, killing four people, the Associated Press reported. Iran said three Iranians and an Iraqi died and called it an attack by the United States. Iraqi officials, speaking anonymously, said the dead were a Kataib Hezbollah commander and three Iranian advisers.",
-    "US Central Command and the US Embassy in Baghdad declined to comment, and Washington has not claimed responsibility. Iraqi Prime Minister Ali al-Zaidi's office condemned the strike as a violation of sovereignty. Iranian state TV said the Revolutionary Guard targeted a Patriot air defence system at a base in Kuwait. It was the first strike on Iran-backed groups in Iraq since July."
+    "A large storm system moving across the United States is expected to affect roughly 300 million people during the busiest travel stretch of the year, CBS News reported. It had already knocked out power to more than half a million people in the Pacific Northwest. Severe storms, with possible tornadoes, were forecast for the Gulf Coast and Southeast, and Wednesday was flagged as potentially the most disruptive day.",
+    "Heavy rain and gusty winds are possible along the I-95 corridor on Christmas Eve, with conditions expected to improve by Christmas Day. The FAA predicts more than 49,000 flights on Wednesday alone, and AAA expects over 121 million Americans to travel at least 50 miles over the holidays. Winter storm warnings cover parts of the Midwest, including Iowa, Kansas and Minnesota."
    ],
    "points": [
-    "Four killed in Dhi Qar province on Monday",
-    "The US has not claimed responsibility",
-    "A tanker at Basra port was hit by a projectile on Tuesday"
+    "About 300 million people in the storm's path",
+    "More than 49,000 flights expected on Wednesday",
+    "AAA: over 121 million holiday travellers"
    ],
-   "source": "PBS NewsHour (AP)",
-   "url": "https://pbs.org/newshour/world/iran-blames-u-s-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi"
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
   },
   {
-   "id": "world-gaza-winter",
-   "cat": "world",
-   "title": "Winter in Gaza",
-   "headline": "At least 11 killed in Israeli strikes on Gaza as two more infants die from cold exposure",
-   "sub": "Gaza's Health Ministry says at least five infants have died of hypothermia so far this winter",
-   "dek": "Cold nights bring a second danger to displaced families",
-   "body": [
-    "Israeli strikes on Monday killed at least 11 Palestinians in Gaza, among them a 14-year-old girl and a five-year-old boy who died when a building linked to the UN agency UNRWA was hit, Democracy Now reported. A woman was also shot dead in Jabaliya, and an attack on an apartment building in western Gaza City wounded several people.",
-    "Two infants have died of cold exposure since Sunday, and Gaza's Health Ministry says at least five babies have died of hypothermia this winter. The report said Israel is holding back hundreds of thousands of tents and other winter supplies. In the occupied West Bank, the Israeli army demolished four homes near Bethlehem, and settlers attacked a family home in Burin."
-   ],
-   "points": [
-    "At least 11 killed in strikes on Monday",
-    "Two infants died of cold since Sunday",
-    "Five infant hypothermia deaths this winter, ministry says"
-   ],
-   "source": "Democracy Now!",
-   "url": "https://www.democracynow.org/2026/12/22/headlines"
-  },
-  {
-   "id": "india-parliament-logjam",
+   "id": "india-delhi-colonies-bill",
    "cat": "india",
-   "title": "The Logjam Breaks",
-   "headline": "Government agrees to debate tribal issues, ending the Winter Session standoff with the Opposition",
-   "sub": "Lok Sabha will take up tribal unrest on December 28 and the Rajya Sabha on December 29, sources said",
-   "dek": "Two days of noise give way to a date on the calendar",
+   "title": "Four More Years",
+   "headline": "Parliament clears bill extending protection for Delhi's unauthorised colonies from demolition until 2030",
+   "sub": "The Lok Sabha also held its first undisrupted Question Hour of the session; GST amendments are due today",
+   "dek": "A four-year reprieve while Delhi plans what comes next",
    "body": [
-    "The standoff that disrupted the first two days of Parliament's Winter Session ended on Tuesday after the government agreed to a discussion on tribal issues, a key Congress demand, Deccan Herald reported. Consensus came after two rounds of talks with Opposition floor leaders. According to government sources, the Lok Sabha will debate tribal unrest on December 28 and the Rajya Sabha on December 29.",
-    "Leader of Opposition Rahul Gandhi had filed an adjournment motion on Monday seeking the debate. The Samajwadi Party, which first pressed for a discussion on the Special Intensive Revision of electoral rolls, agreed on Tuesday to take up tribal rights. A senior minister said tribal unrest in Chhattisgarh could affect about four crore people."
+    "The Lok Sabha on Wednesday passed the NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026, which the Rajya Sabha had cleared on Tuesday, ETV Bharat reported. The bill extends protection from sealing and demolition for unauthorised colonies, jhuggi clusters, urban villages and some farmhouses until December 31, 2030. The current protection was due to lapse at the end of this year.",
+    "Housing and Urban Affairs Minister Manohar Lal said the four-year window gives time to plan regularisation or relocation under the Master Plan for Delhi 2047. AIMIM's Asaduddin Owaisi opposed the bill. Question Hour in the Lok Sabha ran without disruption for the first time this session, and three GST amendment bills were taken up for debate, with passage expected on December 24."
    ],
    "points": [
-    "Lok Sabha debate set for December 28",
-    "Rajya Sabha debate set for December 29",
-    "An Opposition leader says SIR could come up in the Budget Session"
+    "Protection extended to December 31, 2030",
+    "Rajya Sabha passed the bill on Tuesday",
+    "Three GST amendment bills due on December 24"
    ],
-   "source": "Deccan Herald",
-   "url": "https://www.deccanherald.com/india/parliament-logjam-ends-as-government-agrees-to-discuss-tribal-issues-4264304"
+   "source": "ETV Bharat",
+   "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-2026-live-updates-december-23-lok-sabha-rajya-sabha-india-us-trade-deal-nct-bill-fcra-bill-corporate-laws-amendment-bill-narendra-modi-rahul-gandhi-kiren-rijiju-enn26122300507"
   },
   {
-   "id": "india-manipur-surrender",
+   "id": "india-chinakuri-rescue",
    "cat": "india",
-   "title": "Guns Laid Down",
-   "headline": "153 cadres from three factions of the banned KCP surrender in Imphal, handing over 122 firearms",
-   "sub": "It is the third major mass surrender by Kangleipak Communist Party members in Manipur this year",
-   "dek": "A peace effort in Manipur draws a larger turnout than expected",
+   "title": "Vigil at Chinakuri",
+   "headline": "Chinakuri mine rescue enters its 11th day with 20 miners still feared trapped as floodwater slows divers",
+   "sub": "The Coal Minister told Parliament a three-level inquiry is under way and families will get ₹99 lakh each",
+   "dek": "Eleven days on, families at the pithead still wait for word",
    "body": [
-    "A total of 153 cadres from three factions of the proscribed Kangleipak Communist Party surrendered on Tuesday at the 1st Manipur Rifles Ground in Imphal, handing over 122 firearms, The Sentinel reported. Chief Minister Yumnam Khemchand Singh and DGP Mukesh Kumar Singh attended, along with Assam Rifles and Army officers. Officials had initially expected about 85 cadres.",
-    "The Nongdrenkhomba faction accounted for 95 cadres and 79 weapons, Ningtamba for 42 cadres and 23 weapons, and the Ibungo Ngangom group for 16 cadres and 20 weapons. Eligible cadres can receive a ₹4 lakh fixed deposit and a ₹6,000 monthly stipend for three years under a 2018 central scheme, after verification."
+    "The rescue at the blast-hit Chinakuri No. 3 colliery in Asansol entered its 11th day on Wednesday, with 20 miners still feared trapped, The Indian Express reported. Of 42 bodies located underground, 36 have been brought to the surface. Divers, including former Navy personnel, had to pull back because of waterlogging, while ECL, Coal India, the Army and the NDRF pump out water and restore systems.",
+    "Ten accused, including a director and a general manager of the operating firm, have been arrested. In Parliament, Coal Minister G Kishan Reddy said a three-level inquiry is under way, with a high-level committee set up on December 17, and that compensation totals ₹99 lakh per family. Congress leader Rahul Gandhi was scheduled to visit and meet families on Wednesday."
    ],
    "points": [
-    "153 cadres, 122 firearms handed over",
-    "Initial projection was about 85 cadres",
-    "Earlier KCP surrenders took place in July and August"
+    "36 of 42 located bodies retrieved",
+    "20 miners still feared trapped",
+    "Ten accused arrested so far"
    ],
-   "source": "The Sentinel",
-   "url": "https://www.sentinelassam.com/north-east-india-news/manipur/153-kcp-militants-surrender-in-manipur-with-122-firearms"
+   "source": "The Indian Express (via Kiosk News)",
+   "url": "https://kiosknews.app/article/acd940d95074b44f"
   },
   {
-   "id": "india-modi-varanasi",
+   "id": "india-premji-peace-prize",
    "cat": "india",
-   "title": "Eyes on Kashi",
-   "headline": "PM Modi opens a 100-bed eye hospital in Varanasi and transfers the first instalment of a women's scheme",
-   "sub": "The hospital aims to scale up to 50,000 surgeries a year by its fifth year, the PMO said",
-   "dek": "Clinics, scooters and dairy bonuses on a constituency visit",
+   "title": "A Prize for Premji",
+   "headline": "Wipro founder Azim Premji named winner of the 2026 Indira Gandhi Prize for Peace, Disarmament and Development",
+   "sub": "An international jury chaired by Shivshankar Menon cited his ethical enterprise and his philanthropy",
+   "dek": "Recognition for a business life turned towards the public good",
    "body": [
-    "Prime Minister Narendra Modi visited his Varanasi constituency on December 22 to launch projects for women, students and dairy farmers, The Week reported. He inaugurated the 100-bed Sadguru Netra Chikitsalaya, which will offer cataract, retina, cornea, glaucoma and paediatric eye care along with an eye bank. The PMO said surgeries should rise from 15,000 in year one to 50,000 by year five.",
-    "At the Nari Samman Karyakram, Modi transferred the first ₹10,000 instalment under the CM Kamal Yojana, which offers eligible women up to ₹20,000 for livelihoods. Around 2,500 meritorious female students are to receive scooters, and about ₹105 crore was transferred to more than four lakh milk producers linked to Banas Dairy."
+    "Azim Premji, the founder of Wipro, will receive the 2026 Indira Gandhi Prize for Peace, Disarmament and Development, the Indira Gandhi Memorial Trust announced on Tuesday, PTI reported. The international jury, chaired by former national security adviser Shivshankar Menon, cited his ethical enterprise and transformative philanthropy, as well as his work on public education, healthcare, institution-building and social justice.",
+    "The prize carries a cash award of ₹1 crore along with a citation. Premji set up the Azim Premji Foundation in 2001 and has dedicated a substantial part of his personal wealth to its work, which includes the not-for-profit Azim Premji University. The trust's statement praised his leadership and his commitment to the public good."
    ],
    "points": [
-    "100-bed eye hospital with its own eye bank",
-    "Long-term goal of one lakh surgeries a year",
-    "₹105 crore bonus to over four lakh milk producers"
+    "Cash award of ₹1 crore with a citation",
+    "Jury chaired by Shivshankar Menon",
+    "Azim Premji Foundation set up in 2001"
    ],
-   "source": "The Week",
-   "url": "https://www.theweek.in/news/india/2026/12/22/narendra-modi-varanasi-visit-2026.html"
+   "source": "The Tribune (PTI)",
+   "url": "https://www.tribuneindia.com/news/india/azim-premji-to-receive-2026-indira-gandhi-prize-for-peace-disarmament-and-development"
   },
   {
-   "id": "india-western-disturbance",
-   "cat": "india",
-   "title": "Fog, Then Snow",
-   "headline": "A fresh western disturbance heads for northwest India as IMD warns of very dense fog over Uttar Pradesh",
-   "sub": "The system is expected to peak on December 25 and 26, with an orange warning for parts of Himachal Pradesh",
-   "dek": "Grey mornings on the plains while the hills brace for snow",
-   "body": [
-    "The India Meteorological Department expects a fresh western disturbance to affect northwest India from the night of December 23, peaking on December 25 and 26, India.com reported. Himachal Pradesh has an orange warning for heavy rain, snowfall and cold days in four to six districts from December 25 to 27, and rain or snow is likely over Jammu and Kashmir and Ladakh.",
-    "For Wednesday, very dense fog is forecast in many parts of west and east Uttar Pradesh, with dense fog in pockets of Punjab, Haryana, Delhi, Bihar, Odisha, Gangetic West Bengal and several northeastern states. Minimum temperatures are expected to rise by 3-5°C over central India and Maharashtra, and by 2-4°C over east India."
-   ],
-   "points": [
-    "Western disturbance to peak December 25-26",
-    "Orange warning for parts of Himachal, Dec 25-27",
-    "Very dense fog likely across Uttar Pradesh"
-   ],
-   "source": "India.com",
-   "url": "https://www.india.com/news/india/india-weather-update-december-23-rainfall-snowfall-in-j-dense-fog-alert-for-delhi-ncr-up-bihar-8555820/"
-  },
-  {
-   "id": "business-sensex-second-fall",
+   "id": "business-sensex-rebound",
    "cat": "business",
-   "title": "Two Days Down",
-   "headline": "Sensex sheds 446 points and Nifty ends at 25,465 as oil prices and foreign selling weigh on markets",
-   "sub": "The rupee weakened 40 paise to 92.78 per dollar; Nifty Pharma was the only sector index to rise",
-   "dek": "Markets give back more of November's gains in a soft December",
+   "title": "Back in the Green",
+   "headline": "Sensex snaps a two-day slide to close 134 points higher as crude falls over 3%; Nifty ends at 25,526",
+   "sub": "Realty, autos and PSU banks led while IT fell 1.28%; smallcaps rose 1.2% and the rupee eased to 92.845",
+   "dek": "A modest rebound as oil gives back some of its spike",
    "body": [
-    "Indian shares fell for a second straight session on Tuesday, with the Sensex closing 446.26 points, or 0.54%, lower at 82,831.56 after dropping nearly 1,000 points during the day, HDFC Sky reported. The Nifty 50 lost 97.35 points, or 0.38%, to 25,465.20. Smallcaps fell 1.1% and midcaps 0.6%, and declining stocks outnumbered gainers by more than two to one on the BSE.",
-    "Nifty Media was the weakest sector, down 2.4%, while Nifty Pharma was the only index to end higher. SBI Life and Asian Paints were among the biggest Nifty losers, and Titan led the gainers. Brent stayed above $90 a barrel, and foreign investors sold ₹9,430 crore on Monday. Both benchmarks are down about 2.7% so far in December."
+    "Indian shares ended a two-session losing run on Wednesday, Kotak Neo reported. The Sensex rose 133.77 points, or 0.16%, to 82,965.33, and the Nifty 50 gained 60.80 points, or 0.24%, to 25,526. Thirteen of 16 sector indices advanced, led by realty, up 1.02%, autos, up 0.97%, and PSU banks, up 0.92%, while Nifty IT slipped 1.28%.",
+    "Cipla was the top Nifty gainer, rising 3.38% to ₹1,564.50, while Tech Mahindra fell 2.80% to ₹924.10. Smallcaps rose 1.2% and midcaps 0.3%. Crude retreated, with February Brent down 3.47% to $90.64 a barrel and WTI down 3.41% to $81.46. The rupee closed marginally weaker at 92.845 per dollar, against 92.79 previously."
    ],
    "points": [
-    "Sensex 82,831.56; Nifty 25,465.20",
-    "Rupee at 92.78 per dollar, down 40 paise",
-    "Benchmarks down about 2.7% in December"
+    "Sensex 82,965.33; Nifty 25,526",
+    "Brent down 3.47% to $90.64",
+    "13 of 16 sector indices rose"
    ],
-   "source": "HDFC Sky",
-   "url": "https://hdfcsky.com/news/market-close-report-today-december-22-2026-sensex-nifty-decline-for-second-day-as-oil-remains-on-boil"
+   "source": "Kotak Neo",
+   "url": "https://www.kotakneo.com/news/market-news/closing-bell-23-december-2026-sensex-snaps-two-day-losing-streak-gains-134-points-nifty-above-25500/"
   },
   {
-   "id": "business-brent-basra",
-   "cat": "business",
-   "title": "Tankers Under Fire",
-   "headline": "Brent climbs above $93 a barrel as attacks on oil tankers spread to Iraq's Basra port",
-   "sub": "A Panama-flagged tanker was hit at Basra, while Saudi Arabia said it intercepted a missile and drones",
-   "dek": "From Hormuz to Basra, every hull hit reaches the price board",
-   "body": [
-    "Brent crude rose 3.33% to $93.63 a barrel on Tuesday afternoon, UAE time, and US WTI gained 3.71% to $84.70 after fresh attacks on shipping, The National reported. A Panama-flagged tanker was hit by an unidentified projectile at Iraq's Basra port, according to Reuters, and the UK Maritime Trade Operations centre said a tanker was struck southeast of Al Faw on Monday.",
-    "UKMTO also said a projectile hit a tanker at Saudi Arabia's Jazan oil terminal on Sunday, and the Saudi-led coalition said it intercepted a ballistic missile and drones aimed at the kingdom. Rising Gulf supply is limiting gains: Saudi crude exports rose 16.5% in October to 6.27 million barrels a day, the highest since February, JODI data showed."
-   ],
-   "points": [
-    "Brent up 3.33% to $93.63",
-    "WTI up 3.71% to $84.70",
-    "Saudi exports hit 6.27 million barrels a day in October"
-   ],
-   "source": "The National",
-   "url": "https://www.thenationalnews.com/business/energy/2026/12/22/brent-tops-93-as-tanker-attacks-spread-to-iraqs-basra/"
-  },
-  {
-   "id": "tech-chip-bill-house",
+   "id": "tech-openai-intel-macs",
    "cat": "tech",
-   "title": "Chips to the Desk",
-   "headline": "US House passes AI chip export controls bill 331-0, sending it to Trump after unanimous Senate approval",
-   "sub": "The 98-page measure bans sales of Nvidia's Blackwell chips to China and requires notice to Congress",
-   "dek": "A rare unanimous vote on how far American silicon can travel",
+   "title": "Goodbye, Intel Macs",
+   "headline": "OpenAI will end official support for Intel Macs in its ChatGPT desktop app and Codex tools on January 15",
+   "sub": "Existing installations will keep working, but OpenAI will no longer guarantee compatibility or fixes",
+   "dek": "Another step in the long goodbye to Apple's Intel era",
    "body": [
-    "The US House of Representatives voted 331-0 to pass a 98-page bill limiting foreign adversaries' access to advanced American AI chips, The Times of Israel reported, after the Senate had approved it unanimously. The measure requires the administration to notify Congress when certain chips are approved for China, and bans sales of Nvidia's Blackwell chips to China.",
-    "The bill now goes to President Donald Trump for his signature. It follows congressional hearings this month into how advanced Nvidia chips reached China despite US restrictions, at which Nvidia chief executive Jensen Huang and Commerce Secretary Howard Lutnick were questioned. Senators cleared the package without objection during an overnight weekend session."
+    "OpenAI will stop officially supporting Intel-based Macs on January 15, 2027, 9to5Mac reported on December 23, citing ChatGPT release notes dated December 18. The change covers the ChatGPT desktop app, the Codex command-line tool, including automated codex exec jobs, and the Codex extension for code editors. The report did not give a reason for the decision.",
+    "Existing installations will not be disabled, and OpenAI may still release updated builds, but it will no longer promise compatibility or fixes. Users can check which version they have in Finder's Get Info panel and switch to the native Apple silicon build. Developers are advised to move Intel-based Codex jobs to Apple silicon Macs or compatible Linux runners."
    ],
    "points": [
-    "House vote 331-0; Senate passed it unanimously",
-    "Bans Nvidia Blackwell sales to China",
-    "Congress must be told of certain chip approvals"
+    "Support ends January 15, 2027",
+    "Covers the ChatGPT app, Codex CLI and IDE extension",
+    "Existing installs will not be disabled"
    ],
-   "source": "The Times of Israel",
-   "url": "https://www.timesofisrael.com/liveblog-december-22-2026/"
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month"
   },
   {
-   "id": "tech-ai-electrolyser",
-   "cat": "tech",
-   "title": "Gentler on Hydrogen",
-   "headline": "MIT team's AI controller cuts wear on green hydrogen electrolysers by about 60% in 200-hour tests",
-   "sub": "The system balances hydrogen output, electricity prices and degradation, deciding every 15 minutes",
-   "dek": "Software that asks a machine to work hard, but not too hard",
-   "body": [
-    "Engineers at MIT have built an AI framework that runs water electrolysers in a way that limits wear, according to a study published on December 22 in Nature Chemical Engineering. A physics-informed neural network predicts how cell voltage responds to changing current and operating history, and a reinforcement learning model uses it to find strategies balancing hydrogen output, power prices and degradation.",
-    "Over 200 hours of tests, the optimised approach reduced the average rise in cell voltage, a proxy for degradation, by about 60% compared with a cost-only strategy, while keeping estimated output similar. The work, led by Ju Li with first author Zhen Zhang, used anion-exchange membrane electrolysers. Li cautioned that the gain alone may not be enough to scale green hydrogen."
-   ],
-   "points": [
-    "About 60% less voltage rise over 200 hours",
-    "Decisions every 15 minutes, matched to Texas grid prices",
-    "Works through software, with no hardware changes"
-   ],
-   "source": "BrightSurf (MIT)",
-   "url": "https://www.brightsurf.com/news/8X5RJZP1/mit-engineers-use-ai-to-reduce-wear-and-tear-in-green-hydrogen-production.html"
-  },
-  {
-   "id": "science-schoningen-dna",
+   "id": "science-starship-double-catch",
    "cat": "science",
-   "title": "Echoes in the Bone",
-   "headline": "300,000-year-old DNA from Germany's Schöningen site rewrites the family history of aurochs and deer",
-   "sub": "Ancient mitochondrial genomes push the aurochs-cattle split back to about 440,000 years ago",
-   "dek": "An open-air lakeshore turns out to be a deep genetic archive",
+   "title": "Both Stages Home",
+   "headline": "SpaceX catches both Starship stages for the first time, the first full recovery of an orbital-class rocket",
+   "sub": "Ship 43 returned to the Starbase tower about 22.5 hours after launch, a day after Booster 23 was caught",
+   "dek": "A rocket that comes back whole, top to bottom",
    "body": [
-    "Researchers at the University of Tübingen have recovered ancient DNA from bones about 300,000 years old at Schöningen in Lower Saxony, according to a study published on December 22 in Current Biology. From six samples taken from the hard inner-ear bone, they obtained four nearly complete and two partial mitochondrial genomes of aurochs, straight-tusked elephant, red deer and roe deer.",
-    "The data suggest aurochs and modern cattle shared an ancestor about 440,000 years ago, roughly 100,000 years earlier than thought. The red deer data are about 200,000 years older than earlier genetic findings, and the roe deer result is the first published ancient DNA for that species. The team was led by Cosimo Posth, with Arianna Weingarten as lead author."
+    "SpaceX's Starship upper stage, Ship 43, was caught by the launch tower's arms at Starbase, Texas, at about 2:46 pm EST on Tuesday, roughly 22.5 hours after liftoff, Spaceflight Now reported. Booster 23 had been caught about six and a half minutes after Monday's launch, making Flight 16 the first full recovery of an orbital-class rocket.",
+    "The ship flew 14 orbits at about 275 km and carried 24 Starlink V3 satellites. One of the booster's three centre engines failed to light for landing, and about two of roughly 19,000 heat-shield tiles were lost on ascent. SpaceX plans to refly both vehicles but has not said when; ship-to-ship propellant transfer, which NASA needs for Moon missions, is planned for 2027."
    ],
    "points": [
-    "Six samples, four near-complete mitogenomes",
-    "Aurochs-cattle split dated to about 440,000 years ago",
-    "First published ancient DNA from roe deer"
+    "Ship caught about 22.5 hours after liftoff",
+    "24 Starlink V3 satellites on board",
+    "Next Starship could fly from Florida in late January"
    ],
-   "source": "BrightSurf (University of Tübingen)",
-   "url": "https://www.brightsurf.com/news/LRDYZ9M8/300000-year-old-dna-reveals-evolutionary-history-of-the-aurochs-two-species-of-deer-and-the-straight-tusked-elephant.html"
+   "source": "Spaceflight Now",
+   "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
   },
   {
-   "id": "science-tornado-forecast",
+   "id": "science-tdp43-brain",
    "cat": "science",
-   "title": "Storms Moving East",
-   "headline": "US tornado activity could rise about 30% by mid-century under high emissions, Illinois study finds",
-   "sub": "The largest increases appear in the Southeast, and the spring peak may arrive one to two weeks earlier",
-   "dek": "A warmer, wetter atmosphere may feed more spinning storms",
+   "title": "The TDP-43 Link",
+   "headline": "Weizmann study ties one misplaced protein, TDP-43, to splicing errors in Alzheimer's, ALS and dementia",
+   "sub": "Outside the nucleus the protein traps other splicing factors and may boost a form of APP linked to amyloid",
+   "dek": "A shared fault line beneath three brain diseases",
    "body": [
-    "Researchers at the University of Illinois Urbana-Champaign project an average increase of about 30% in tornado occurrence for 2040-2059 under a high-emissions scenario, with rises of up to 50% in some areas. The study by Songning Wang and Robert Trapp, published on December 22 in npj Natural Hazards, compared modelled conditions with observations from 1995-2014.",
-    "The team downscaled climate models to a 3-km grid and tracked storm signatures such as rotation and strong updrafts, since individual tornadoes cannot be resolved at that scale. The biggest increases are in the Southeast and in spring. The authors note the emissions scenario may be too extreme. Insurance broker Aon funded the research and collaborated on it."
+    "Researchers at Israel's Weizmann Institute of Science report in Nature that TDP-43, a protein that normally helps regulate RNA splicing inside the cell nucleus, disrupts that process when it builds up outside the nucleus, where it traps other splicing proteins. Analysing hundreds of human brain samples, the team estimates that roughly a fifth of splicing errors in Alzheimer's brains may stem from TDP-43 buildup.",
+    "Many of the same errors appear in ALS and frontotemporal dementia. In lab-grown nerve cells, misplaced TDP-43 raised production of longer forms of APP, which promote amyloid beta, and brain samples with more long APP showed more amyloid. The work, led by Eran Hornstein, is largely correlational in human tissue and has not been tested in patients."
    ],
    "points": [
-    "About 30% more tornado activity on average",
-    "Up to 50% more in some areas",
-    "Seasonal peak may shift one to two weeks earlier"
+    "Published in Nature",
+    "About a fifth of Alzheimer's splicing errors linked to TDP-43",
+    "Human-tissue findings are correlational"
    ],
-   "source": "BrightSurf (University of Illinois)",
-   "url": "https://www.brightsurf.com/news/1WRD6OZL/study-forecasts-increased-tornado-activity-by-mid-century.html"
+   "source": "BrightSurf (Weizmann Institute)",
+   "url": "https://www.brightsurf.com/news/LMJYOW4L/one-protein-three-neurodegenerative-diseases.html"
   },
   {
-   "id": "health-kaiser-nurses-ai",
+   "id": "health-kenya-ebola-over",
    "cat": "health",
-   "title": "Picket Over AI",
-   "headline": "About 25,000 Kaiser Permanente nurses in California begin a two-day strike over the use of AI in care",
-   "sub": "The union wants contract protections for nurses and patient data; Kaiser calls the timing irresponsible",
-   "dek": "A labour dispute over who, or what, sits at the bedside",
+   "title": "Kenya Is Ebola-Free",
+   "headline": "Kenya declares its Ebola outbreak over after 42 days with no new case; nine people were infected and two died",
+   "sub": "The Bundibugyo-strain outbreak began with a traveller from Congo, where the WHO says transmission remains high",
+   "dek": "A short outbreak, held to one cluster, comes to a close",
    "body": [
-    "About 25,000 registered nurses and nurse practitioners began a two-day strike at 22 Kaiser Permanente locations across California on Monday morning, CBS News San Francisco reported. The California Nurses Association says Kaiser has refused its proposed contract language protecting nurses and patient data from artificial intelligence, and wants spending on nurse staffing rather than AI tools such as automated care plans.",
-    "Contract talks began in July and stalled. Kaiser said the walkout, during the holidays and peak respiratory virus season, was unnecessary and risked disrupting patient care, but that all hospitals and medical offices would stay open. The union said it gave at least 10 days' notice so hospitals could arrange alternative care. The strike runs until 7 am on Wednesday."
+    "Kenya's Ministry of Health declared the country's Ebola outbreak over on Wednesday, after 42 consecutive days without a new confirmed infection, the WHO benchmark for ending transmission, Kenyans.co.ke reported. The Bundibugyo-strain outbreak was detected in October after an infected traveller entered Kenya from the Democratic Republic of Congo through Uganda. Nine cases were confirmed, all within a single cluster, and two people died.",
+    "The last patient was discharged on November 11, and the ministry said it would keep strengthening surveillance and preparedness. The regional picture remains serious: the WHO has reported 13,392 confirmed cases and 6,710 deaths in Congo, where transmission is still high. Uganda declared its outbreak over on August 27 and Nigeria on December 7."
    ],
    "points": [
-    "Strike at 22 Kaiser locations across California",
-    "Runs from Monday 7 am to Wednesday 7 am",
-    "Kaiser says all hospitals remain open"
+    "Nine confirmed cases, two deaths",
+    "Last patient discharged on November 11",
+    "Congo: 13,392 cases and 6,710 deaths, WHO says"
    ],
-   "source": "CBS News San Francisco",
-   "url": "https://www.cbsnews.com/sanfrancisco/news/25000-kaiser-nurses-california-strike-ai/"
+   "source": "Kenyans.co.ke",
+   "url": "https://www.kenyans.co.ke/news/130492-kenya-announces-end-ebola-outbreak-after-42-days-without-new-cases"
   },
   {
-   "id": "health-iisc-parkinsons",
+   "id": "health-hpylori-vaccine",
    "cat": "health",
-   "title": "Dissolving the Clumps",
-   "headline": "IISc scientists find an enzyme that helps dissolve toxic protein clumps linked to Parkinson's disease",
-   "sub": "In yeast and mammalian cells, PRMT1 broke up α-synuclein aggregates without its usual chemical activity",
-   "dek": "A lab finding in cells, with a long road still to the clinic",
+   "title": "Guarding the Stomach",
+   "headline": "Experimental H. pylori vaccine fully protects mice against stomach cancer in Umeå-led studies",
+   "sub": "It prompts antibodies that stop the bacterium from latching on to the lining of the stomach",
+   "dek": "Early animal results, with human trials still ahead",
    "body": [
-    "Researchers at the Indian Institute of Science in Bengaluru report that an enzyme can help clear clumps of α-synuclein, the protein that aggregates in Parkinson's disease, in a Nature Communications study highlighted on December 22. Under oxidative stress, the yeast enzyme Hmt1 and its human counterpart PRMT1 moved from the nucleus into the cytoplasm, where they dissolved the aggregates and reduced their toxicity.",
-    "The enzymes also helped steer α-synuclein towards the cell's protein-disposal system. Surprisingly, this did not depend on their methylation activity: inactive mutants worked as well. The team, led by Purusharth Rajyaguru with first author Sakshi Dewasthale, worked only in yeast and mammalian cells, so any benefit in patients remains untested."
+    "An international team led from Umeå University in Sweden has developed an experimental vaccine against Helicobacter pylori, the bacterium behind most stomach cancers, according to two studies published on December 23 in Science Translational Medicine. The vaccine prompts antibodies that block the bacteria from attaching to cells lining the stomach. A key step was stabilising the part of the vaccine that triggers the immune response.",
+    "In mice, it produced high levels of blocking antibodies, reduced stomach inflammation and fully protected against stomach cancer in the experimental model. The team also found blocking-antibody levels varied up to a hundredfold between people, with low levels associated with more ulcers and cancer. The vaccine has not yet been tested in humans."
    ],
    "points": [
-    "Study done in yeast and mammalian cells only",
-    "Effect did not need the enzyme's catalytic activity",
-    "Published in Nature Communications"
+    "Tested in mice only so far",
+    "More than 70 co-authors from 15 countries",
+    "Published in Science Translational Medicine"
    ],
-   "source": "BrightSurf (IISc)",
-   "url": "https://www.brightsurf.com/news/1WRD64ZL/enzyme-that-tags-proteins-may-help-clean-up-toxic-clumps-in-parkinsons-disease.html"
+   "source": "BrightSurf (Umeå University)",
+   "url": "https://www.brightsurf.com/news/8Y4G226L/new-vaccine-shows-promise-in-protecting-against-stomach-cancer.html"
   },
   {
-   "id": "sports-india-rajkot-win",
+   "id": "sports-cuttack-t20i",
    "cat": "sports",
-   "title": "Axar's Rajkot Night",
-   "headline": "Axar Patel takes a career-best 4-26 as India beat Sri Lanka by five wickets in the first T20I at Rajkot",
-   "sub": "Abhishek Sharma's 48 off 19 balls powered a chase completed with 21 balls to spare",
-   "dek": "A second-half squeeze with the ball set up an easy chase",
+   "title": "Cuttack Calling",
+   "headline": "India aim to seal the T20I series against Sri Lanka in Cuttack tonight after a five-wicket win in Rajkot",
+   "sub": "The second of three matches starts at 7 pm IST at the Barabati Stadium, where batting first has tended to pay",
+   "dek": "One more win and the series belongs to India",
    "body": [
-    "India beat Sri Lanka by five wickets with 21 balls to spare in the first T20 International at the Niranjan Shah Stadium in Rajkot on Tuesday, IANS reported, taking a 1-0 lead in the three-match series. Sent in after Shreyas Iyer won the toss, Sri Lanka were 99 for 3 at the halfway mark but added only 69 more runs to finish on 168 for 8.",
-    "Kamindu Mendis top-scored with 58 off 26 balls and Lahiru Udara made 45. Axar Patel returned career-best figures of 4-26, and Varun Chakaravarthy conceded 20 runs in four overs. India raced to 96 for 1 in the powerplay, with Abhishek Sharma hitting 48 off 19 and Vaibhav Sooryavanshi 23 off 9, and finished the job in 16.3 overs."
+    "India take on Sri Lanka in the second T20 International at the Barabati Stadium in Cuttack on Thursday, with play due to start at 7 pm IST, according to Cricket Addictor's preview. India lead the three-match series 1-0 after beating Sri Lanka by five wickets in Rajkot on Tuesday, when Axar Patel took a career-best 4-26 and the hosts finished the chase in 16.3 overs.",
+    "India hold a dominant head-to-head record against Sri Lanka in the format, with 39 wins to nine. The preview notes that sides batting first have generally scored better at Barabati across the last five T20s there. The match will be shown on the Star Sports Network and streamed on JioHotstar. A win would give India the series with a game to spare."
    ],
    "points": [
-    "Sri Lanka 168/8; India won in 16.3 overs",
-    "Axar Patel 4-26, a career best",
-    "Second T20I in Cuttack on December 24"
+    "Starts 7 pm IST at Barabati Stadium",
+    "India lead the series 1-0",
+    "Head-to-head: India 39 wins, Sri Lanka 9"
    ],
-   "source": "IANS",
-   "url": "https://ianslive.in/1st-t20i-shreyas-iyer-hails-indias-comeback-with-the-ball-after-win-over-sri-lanka--20261222233854"
+   "source": "Cricket Addictor",
+   "url": "https://cricketaddictor.com/cricket-news/india-national-vs-sri-lanka-national-match-preview-51267/"
   },
   {
-   "id": "sports-murphy-mcg",
+   "id": "sports-santner-mcg",
    "cat": "sports",
-   "title": "Spin for the MCG",
-   "headline": "Australia add off-spinner Todd Murphy for the Boxing Day Test as they trail New Zealand 1-0",
-   "sub": "Murphy was preferred to Nathan Lyon after injuries to two spinners; Sam Konstas travels as emergency cover",
-   "dek": "A home side regroups after a rare defeat in Adelaide",
+   "title": "Santner Returns",
+   "headline": "Mitchell Santner rejoins New Zealand's squad for the Boxing Day Test as the Kiwis lead Australia 1-0",
+   "sub": "The all-rounder is back from a broken hand; spinner Ajaz Patel leaves the 16-player squad to make room",
+   "dek": "A fit-again all-rounder for the MCG's biggest day",
    "body": [
-    "Australia have added off-spinner Todd Murphy to their squad for the third Test against New Zealand in Melbourne, starting December 26, the ICC reported. Murphy was preferred to Nathan Lyon after spinners Corey Rocchiccioli and Matthew Kuhnemann were injured during the first two Tests. Batter Sam Konstas will travel as emergency cover, and Matthew Renshaw and Alex Carey are being monitored.",
-    "New Zealand lead the four-match series 1-0 after a draw in Perth and a 77-run win in Adelaide, which cost Australia all 12 available World Test Championship points and dropped them behind the Kiwis in the standings. Mitchell Swepson took 3 for 186 across both innings in Adelaide. The fourth Test is in Sydney from January 4."
+    "Left-arm all-rounder Mitchell Santner has joined New Zealand's squad in Melbourne for the third Test against Australia, which starts at the MCG on December 26, the ICC reported. Santner missed the first two Tests with a broken hand. Spinner Ajaz Patel drops out of the 16-player squad, although he could still be picked in the XI if New Zealand want a frontline spinner.",
+    "New Zealand lead the four-match series 1-0 after a draw in Perth and a 77-run win in Adelaide, their first Test victory over Australia there in 15 years. That result lifted them to second in the World Test Championship standings, ahead of Australia. Part-timers Rachin Ravindra and Glenn Phillips have handled most of the spin so far."
    ],
    "points": [
     "Third Test at the MCG, December 26-30",
-    "Konstas named as emergency batting cover",
+    "Ajaz Patel leaves the 16-player squad",
     "Fourth Test in Sydney from January 4"
    ],
    "source": "ICC",
-   "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/spinner-added-to-australia-squad-for-melbourne-test"
+   "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/new-zealand-add-key-all-rounder-to-squad-for-boxing-day-test"
   },
   {
-   "id": "sports-ipswich-barry",
+   "id": "sports-anti-doping-bill",
    "cat": "sports",
-   "title": "Ipswich Call Barry",
-   "headline": "Ipswich Town in advanced talks to appoint England assistant Anthony Barry as their new manager",
-   "sub": "The 40-year-old, Thomas Tuchel's No. 2, would take his first senior job after Gary O'Neil's sacking",
-   "dek": "A Boxing Day target for a club without a win since October",
+   "title": "Tougher on Doping",
+   "headline": "Rajya Sabha passes National Anti-Doping (Amendment) Bill to add penalties and match the revised world code",
+   "sub": "A new Chapter 6A brings penal provisions into India's anti-doping law, which now goes in step with WADA rules",
+   "dek": "Rules for clean sport get a firmer legal spine",
    "body": [
-    "Ipswich Town are in advanced talks with England assistant coach Anthony Barry to become their new manager, Yahoo Sports reported, and have contacted the Football Association. The 40-year-old has worked under Thomas Tuchel with England since October 2024, and before that at Chelsea and Bayern Munich. Ipswich would be his first senior managerial role.",
-    "The club sacked Gary O'Neil after a 4-0 defeat at Brighton, his sixth Premier League loss in seven games. Ipswich have not won since October 10 and sit 19th in the table. They hope to have Barry in place for their Boxing Day home game against sixth-placed Brentford. His departure would be a notable loss for Tuchel's England staff."
+    "The Rajya Sabha on Wednesday night passed the National Anti-Doping (Amendment) Bill, 2026, ETV Bharat reported. The amendment adds penal provisions to India's anti-doping law through a new Chapter 6A and brings the legislation in line with the revised World Anti-Doping Code. The House cleared the bill at around 9:10 pm and was then adjourned until 11 am on December 24.",
+    "The vote came on the third day of Parliament's Winter Session, during a long sitting in which the Upper House also took up the Appropriation (No. 4) Bill, which authorises about ₹1.10 lakh crore in additional spending for 2026-27. The live report did not give a vote count for the anti-doping bill."
    ],
    "points": [
-    "Ipswich are 19th, without a win since October 10",
-    "O'Neil was sacked after a 4-0 loss at Brighton",
-    "Brentford visit on Boxing Day"
+    "New Chapter 6A adds penal provisions",
+    "Aligns with the revised World Anti-Doping Code",
+    "Rajya Sabha adjourned to 11 am on December 24"
    ],
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/soccer/articles/england-assistant-anthony-barry-emerges-213224666.html"
+   "source": "ETV Bharat",
+   "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-2026-live-updates-december-23-lok-sabha-rajya-sabha-india-us-trade-deal-nct-bill-fcra-bill-corporate-laws-amendment-bill-narendra-modi-rahul-gandhi-kiren-rijiju-enn26122300507"
   },
   {
-   "id": "culture-dunesday-box-office",
+   "id": "culture-eastwood-dies",
    "cat": "culture",
-   "title": "The Dunesday Weekend",
-   "headline": "Avengers: Doomsday opens to a record $365 million as Dune: Part Three debuts with $78 million",
-   "sub": "Together they drove the biggest weekend ever for North America's top 10 films, at about $460 million",
-   "dek": "Two franchises, one weekend, and an opening record that fell",
+   "title": "Farewell, Clint",
+   "headline": "Clint Eastwood, Oscar-winning actor and director of Unforgiven and Million Dollar Baby, dies at 96",
+   "sub": "He died peacefully of natural causes at his ranch in Carmel, California, a family spokesperson said",
+   "dek": "Seven decades, two Best Pictures and a face the world knew",
    "body": [
-    "Marvel's Avengers: Doomsday took an estimated $365 million in North America over its December 18-20 opening weekend, the biggest domestic debut on record, beating Spider-Man: Brand New Day's $360 million, Rotten Tomatoes reported, citing Box Office Mojo. Its worldwide opening of $975 million trails only Avengers: Endgame's $1.22 billion. Critics were cooler, with a 41% Tomatometer score.",
-    "Denis Villeneuve's Dune: Part Three opened with $78 million domestically, the ninth-best December launch and a little below Part Two's $82.5 million, and has taken $181 million worldwide. It scored 78% with critics and an A- CinemaScore. With both films playing, the top 10 grossed about $460 million, the biggest weekend ever for the chart."
+    "Clint Eastwood died on Tuesday at the age of 96, peacefully and of natural causes, at his ranch in Carmel, California, family spokesperson Susie Arons said, Al Jazeera reported. Across a seven-decade career he appeared in more than 100 films, rising to stardom in 1960s westerns such as A Fistful of Dollars and later playing police inspector Harry Callahan in Dirty Harry.",
+    "He directed more than 30 feature films, starting with Play Misty for Me in 1971, and won four Academy Awards for producing and directing Unforgiven and Million Dollar Baby, both Best Picture winners. He was also elected mayor of Carmel in 1986. Arnold Schwarzenegger and Steven Spielberg were among those who paid tribute."
    ],
    "points": [
-    "Doomsday: $365 million domestic, $975 million global",
-    "Dune: Part Three: $78 million domestic",
-    "Top-10 weekend total about $460 million"
+    "Born May 31, 1930, in San Francisco",
+    "Four Oscars and seven other nominations",
+    "Directed more than 30 feature films"
    ],
-   "source": "Rotten Tomatoes",
-   "url": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-1/"
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96"
   }
  ],
  "briefs": [
   {
    "cat": "world",
-   "text": "Minnesota Sen. Amy Klobuchar will appoint Rep. Kelly Morrison to her Senate seat when she is sworn in as governor in January.",
-   "url": "https://www.democracynow.org/2026/12/22/headlines"
+   "text": "The US-brokered 48-hour Christmas truce between Russia and Ukraine was due to begin at 2100 GMT on Wednesday.",
+   "url": "https://newswav.com/article/ukraine-russia-war-latest-christmas-ceasefire-begins-after-six-waves-of-rus-A2612_4pY5nj"
   },
   {
    "cat": "world",
-   "text": "The US State Department approved a possible $12 billion sale of a missile warning and satellite communications system to Saudi Arabia.",
-   "url": "https://www.timesofisrael.com/liveblog-december-22-2026/"
+   "text": "Finnish fighter jets shot down a suspected drone over central Finland; its origin is unknown and wreckage is being sought.",
+   "url": "https://morningstaronline.co.uk/article/world-brief-december-23"
   },
   {
    "cat": "world",
-   "text": "Payton Gendron was convicted on all 27 federal hate crime charges over the 2022 Buffalo supermarket shooting that killed 10 people.",
-   "url": "https://www.democracynow.org/2026/12/22/headlines"
+   "text": "A large Christmas tree in Beirut's Martyrs' Square was set alight as Hezbollah supporters blocked roads and clashed with police.",
+   "url": "https://morningstaronline.co.uk/article/world-brief-december-23"
   },
   {
    "cat": "world",
-   "text": "The EU sent experts to Serbia to investigate last week's explosives factory blast, which killed at least 20; Russia denies involvement.",
-   "url": "https://www.democracynow.org/2026/12/22/headlines"
+   "text": "Ecuador's military seized a cocaine shipment off the Galápagos and arrested 13; police valued the drugs at up to $100 million.",
+   "url": "https://morningstaronline.co.uk/article/world-brief-december-23"
+  },
+  {
+   "cat": "business",
+   "text": "The IMF approved about $1.6 billion in new funding for Ukraine but warned that the country's debt remains unsustainable.",
+   "url": "https://newswav.com/article/ukraine-russia-war-latest-christmas-ceasefire-begins-after-six-waves-of-rus-A2612_4pY5nj"
   },
   {
    "cat": "india",
-   "text": "Jaishankar briefed the Rajya Sabha on the PM's four-nation tour, saying India engages with all but chooses its own path.",
-   "url": "https://www.tribuneindia.com/live-blog/delhi/parliament-winter-session-live-updates-ls-to-take-up-corporate-laws-bill-jaishankar-to-brief-rajya-sabha-on-pms-4-nation-visit/"
+   "text": "Delhi's AQI stood at 319, in the very poor band, on Wednesday morning, with Sonia Vihar, Narela and Wazirpur above 400.",
+   "url": "https://kiosknews.app/article/acd940d95074b44f"
   },
   {
    "cat": "india",
-   "text": "Delhi Assembly Speaker Vijender Gupta suspended six AAP MLAs, including Atishi, for the rest of the Winter Session.",
-   "url": "https://www.outlookindia.com/national/india-breaking-news-live-updates-parliament-winter-session-pm-modi-varanasi-visit-up-punjab-election-2027-asansol-coal-mine-rescue-dec-22"
+   "text": "The IAF has inducted the indigenous HTT-40 Ankur basic trainer; the Air Chief said 60% of its components are made in India.",
+   "url": "https://www.nextias.com/ca/headlines-of-the-day/23-12-2026/91558"
   },
   {
    "cat": "science",
-   "text": "Heidelberg's SuperSUN source stored nearly four million ultracold neutrons at record density and ran reliably for 60 days.",
-   "url": "https://www.brightsurf.com/news/12DQMRO1/supersun-neutron-source-sets-new-record-for-ultracold-neutron-storage.html"
-  },
-  {
-   "cat": "health",
-   "text": "A Michigan State study estimates about one in 10 US adults have faced nonfatal gun-related abuse from a partner.",
-   "url": "https://www.brightsurf.com/news/1ZZPMGR1/study-1-in-10-adults-face-partner-gun-threats-holidays-add-risk.html"
-  },
-  {
-   "cat": "sports",
-   "text": "Tommy DeVito threw two touchdown passes as the New England Patriots edged the Kansas City Chiefs 23-20.",
-   "url": "https://www.foxsports.com/nfl/week-15-new-england-patriots-vs-kansas-city-chiefs-dec-21-2026-game-boxscore-11113"
+   "text": "A survey counted 510 gharial nests and 9,499 hatchlings along four rivers, flagging sand mining and river diversion as threats.",
+   "url": "https://www.nextias.com/ca/headlines-of-the-day/23-12-2026/91558"
   }
  ]
 }

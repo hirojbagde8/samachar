@@ -1,0 +1,353 @@
+{
+ "date": "2026-12-24",
+ "edition": 22,
+ "updated": "2026-12-24T05:50:00+05:30",
+ "stories": [
+  {
+   "id": "world-ukraine-truce-eve",
+   "cat": "world",
+   "title": "Barrage Before Truce",
+   "headline": "Russian strikes kill nine in Kyiv and Zaporizhzhia hours before a US-mediated Christmas ceasefire",
+   "sub": "Kyiv districts lost power as Russia said it hit energy and transport targets linked to Ukraine's military",
+   "dek": "A last night of fire before a promised holiday quiet",
+   "body": [
+    "Russian missile barrages killed two people and injured 20, including an eight-year-old child, in Kyiv overnight into Wednesday, Ukraine's National Police said, according to the Associated Press. In Zaporizhzhia, a three-hour attack late on Tuesday killed seven and injured nine, the Interior Ministry said. High-rise homes, a school, a preschool and shops were damaged in the capital, and emergency power cuts were rolled out in several districts.",
+    "Russia's Defence Ministry said it struck energy, transport, storage and port infrastructure tied to Ukraine's military, and claimed 852 Ukrainian drones were downed over Russia and Crimea overnight. Moscow's mayor said 94 drones were shot down near the capital, and flights at three Moscow airports were restricted. President Zelenskyy condemned the attacks as an attempt to destroy lives on the eve of the agreed truce."
+   ],
+   "points": [
+    "Kyiv: 2 killed, 20 injured",
+    "Zaporizhzhia: 7 killed in a three-hour attack",
+    "Russia claims 852 Ukrainian drones downed overnight"
+   ],
+   "source": "AP via ClickOnDetroit",
+   "url": "https://www.clickondetroit.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/"
+  },
+  {
+   "id": "world-pakistan-afghan-strikes",
+   "cat": "world",
+   "title": "Strikes on Paktika",
+   "headline": "Pakistani airstrikes in Afghanistan's Paktika kill civilians, Kabul says; Islamabad says 19 militants died",
+   "sub": "The UN mission counted at least eight civilians dead and called for de-escalation and a durable ceasefire",
+   "dek": "A year-long border conflict claims another night of casualties",
+   "body": [
+    "Overnight Pakistani airstrikes hit the Barmal district of Afghanistan's Paktika province, Al Jazeera reported on Wednesday. The Taliban government's deputy spokesman said at least 12 people were killed and 20 injured, most of them women and children, while the provincial governor's office put the death toll at nine. The UN mission in Afghanistan said at least eight civilians were killed and 19 wounded.",
+    "Pakistan said it hit two sites and killed 19 fighters, including wanted commanders. Information Minister Attaullah Tarar said the strikes were aimed only at militant hideouts and that every precaution was taken to avoid civilian harm. Islamabad says a December 4 attack on the Reko Diq mine, which killed eight, was planned in Afghanistan. The Taliban deny backing armed groups and vowed accountability."
+   ],
+   "points": [
+    "Strikes hit Barmal district, Paktika province",
+    "UN: at least 8 civilians killed, 19 wounded",
+    "Pakistan says it targeted two militant sites"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+  },
+  {
+   "id": "world-us-christmas-storm",
+   "cat": "world",
+   "title": "Rain on the Holidays",
+   "headline": "A massive storm crossing the US threatens Christmas travel for about 300 million people",
+   "sub": "Wednesday was flagged as the most disruptive day, with rain and wind on the I-95 corridor on Christmas Eve",
+   "dek": "Peak travel week meets a storm that spans a continent",
+   "body": [
+    "A large storm system moving across the United States is expected to affect roughly 300 million people during the busiest travel stretch of the year, CBS News reported. It had already knocked out power to more than half a million people in the Pacific Northwest. Severe storms, with possible tornadoes, were forecast for the Gulf Coast and Southeast, and Wednesday was flagged as potentially the most disruptive day.",
+    "Heavy rain and gusty winds are possible along the I-95 corridor on Christmas Eve, with conditions expected to improve by Christmas Day. The FAA predicts more than 49,000 flights on Wednesday alone, and AAA expects over 121 million Americans to travel at least 50 miles over the holidays. Winter storm warnings cover parts of the Midwest, including Iowa, Kansas and Minnesota."
+   ],
+   "points": [
+    "About 300 million people in the storm's path",
+    "More than 49,000 flights expected on Wednesday",
+    "AAA: over 121 million holiday travellers"
+   ],
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
+  },
+  {
+   "id": "india-delhi-colonies-bill",
+   "cat": "india",
+   "title": "Four More Years",
+   "headline": "Parliament clears bill extending protection for Delhi's unauthorised colonies from demolition until 2030",
+   "sub": "The Lok Sabha also held its first undisrupted Question Hour of the session; GST amendments are due today",
+   "dek": "A four-year reprieve while Delhi plans what comes next",
+   "body": [
+    "The Lok Sabha on Wednesday passed the NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026, which the Rajya Sabha had cleared on Tuesday, ETV Bharat reported. The bill extends protection from sealing and demolition for unauthorised colonies, jhuggi clusters, urban villages and some farmhouses until December 31, 2030. The current protection was due to lapse at the end of this year.",
+    "Housing and Urban Affairs Minister Manohar Lal said the four-year window gives time to plan regularisation or relocation under the Master Plan for Delhi 2047. AIMIM's Asaduddin Owaisi opposed the bill. Question Hour in the Lok Sabha ran without disruption for the first time this session, and three GST amendment bills were taken up for debate, with passage expected on December 24."
+   ],
+   "points": [
+    "Protection extended to December 31, 2030",
+    "Rajya Sabha passed the bill on Tuesday",
+    "Three GST amendment bills due on December 24"
+   ],
+   "source": "ETV Bharat",
+   "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-2026-live-updates-december-23-lok-sabha-rajya-sabha-india-us-trade-deal-nct-bill-fcra-bill-corporate-laws-amendment-bill-narendra-modi-rahul-gandhi-kiren-rijiju-enn26122300507"
+  },
+  {
+   "id": "india-chinakuri-rescue",
+   "cat": "india",
+   "title": "Vigil at Chinakuri",
+   "headline": "Chinakuri mine rescue enters its 11th day with 20 miners still feared trapped as floodwater slows divers",
+   "sub": "The Coal Minister told Parliament a three-level inquiry is under way and families will get ₹99 lakh each",
+   "dek": "Eleven days on, families at the pithead still wait for word",
+   "body": [
+    "The rescue at the blast-hit Chinakuri No. 3 colliery in Asansol entered its 11th day on Wednesday, with 20 miners still feared trapped, The Indian Express reported. Of 42 bodies located underground, 36 have been brought to the surface. Divers, including former Navy personnel, had to pull back because of waterlogging, while ECL, Coal India, the Army and the NDRF pump out water and restore systems.",
+    "Ten accused, including a director and a general manager of the operating firm, have been arrested. In Parliament, Coal Minister G Kishan Reddy said a three-level inquiry is under way, with a high-level committee set up on December 17, and that compensation totals ₹99 lakh per family. Congress leader Rahul Gandhi was scheduled to visit and meet families on Wednesday."
+   ],
+   "points": [
+    "36 of 42 located bodies retrieved",
+    "20 miners still feared trapped",
+    "Ten accused arrested so far"
+   ],
+   "source": "The Indian Express (via Kiosk News)",
+   "url": "https://kiosknews.app/article/acd940d95074b44f"
+  },
+  {
+   "id": "india-premji-peace-prize",
+   "cat": "india",
+   "title": "A Prize for Premji",
+   "headline": "Wipro founder Azim Premji named winner of the 2026 Indira Gandhi Prize for Peace, Disarmament and Development",
+   "sub": "An international jury chaired by Shivshankar Menon cited his ethical enterprise and his philanthropy",
+   "dek": "Recognition for a business life turned towards the public good",
+   "body": [
+    "Azim Premji, the founder of Wipro, will receive the 2026 Indira Gandhi Prize for Peace, Disarmament and Development, the Indira Gandhi Memorial Trust announced on Tuesday, PTI reported. The international jury, chaired by former national security adviser Shivshankar Menon, cited his ethical enterprise and transformative philanthropy, as well as his work on public education, healthcare, institution-building and social justice.",
+    "The prize carries a cash award of ₹1 crore along with a citation. Premji set up the Azim Premji Foundation in 2001 and has dedicated a substantial part of his personal wealth to its work, which includes the not-for-profit Azim Premji University. The trust's statement praised his leadership and his commitment to the public good."
+   ],
+   "points": [
+    "Cash award of ₹1 crore with a citation",
+    "Jury chaired by Shivshankar Menon",
+    "Azim Premji Foundation set up in 2001"
+   ],
+   "source": "The Tribune (PTI)",
+   "url": "https://www.tribuneindia.com/news/india/azim-premji-to-receive-2026-indira-gandhi-prize-for-peace-disarmament-and-development"
+  },
+  {
+   "id": "business-sensex-rebound",
+   "cat": "business",
+   "title": "Back in the Green",
+   "headline": "Sensex snaps a two-day slide to close 134 points higher as crude falls over 3%; Nifty ends at 25,526",
+   "sub": "Realty, autos and PSU banks led while IT fell 1.28%; smallcaps rose 1.2% and the rupee eased to 92.845",
+   "dek": "A modest rebound as oil gives back some of its spike",
+   "body": [
+    "Indian shares ended a two-session losing run on Wednesday, Kotak Neo reported. The Sensex rose 133.77 points, or 0.16%, to 82,965.33, and the Nifty 50 gained 60.80 points, or 0.24%, to 25,526. Thirteen of 16 sector indices advanced, led by realty, up 1.02%, autos, up 0.97%, and PSU banks, up 0.92%, while Nifty IT slipped 1.28%.",
+    "Cipla was the top Nifty gainer, rising 3.38% to ₹1,564.50, while Tech Mahindra fell 2.80% to ₹924.10. Smallcaps rose 1.2% and midcaps 0.3%. Crude retreated, with February Brent down 3.47% to $90.64 a barrel and WTI down 3.41% to $81.46. The rupee closed marginally weaker at 92.845 per dollar, against 92.79 previously."
+   ],
+   "points": [
+    "Sensex 82,965.33; Nifty 25,526",
+    "Brent down 3.47% to $90.64",
+    "13 of 16 sector indices rose"
+   ],
+   "source": "Kotak Neo",
+   "url": "https://www.kotakneo.com/news/market-news/closing-bell-23-december-2026-sensex-snaps-two-day-losing-streak-gains-134-points-nifty-above-25500/"
+  },
+  {
+   "id": "tech-openai-intel-macs",
+   "cat": "tech",
+   "title": "Goodbye, Intel Macs",
+   "headline": "OpenAI will end official support for Intel Macs in its ChatGPT desktop app and Codex tools on January 15",
+   "sub": "Existing installations will keep working, but OpenAI will no longer guarantee compatibility or fixes",
+   "dek": "Another step in the long goodbye to Apple's Intel era",
+   "body": [
+    "OpenAI will stop officially supporting Intel-based Macs on January 15, 2027, 9to5Mac reported on December 23, citing ChatGPT release notes dated December 18. The change covers the ChatGPT desktop app, the Codex command-line tool, including automated codex exec jobs, and the Codex extension for code editors. The report did not give a reason for the decision.",
+    "Existing installations will not be disabled, and OpenAI may still release updated builds, but it will no longer promise compatibility or fixes. Users can check which version they have in Finder's Get Info panel and switch to the native Apple silicon build. Developers are advised to move Intel-based Codex jobs to Apple silicon Macs or compatible Linux runners."
+   ],
+   "points": [
+    "Support ends January 15, 2027",
+    "Covers the ChatGPT app, Codex CLI and IDE extension",
+    "Existing installs will not be disabled"
+   ],
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month"
+  },
+  {
+   "id": "science-starship-double-catch",
+   "cat": "science",
+   "title": "Both Stages Home",
+   "headline": "SpaceX catches both Starship stages for the first time, the first full recovery of an orbital-class rocket",
+   "sub": "Ship 43 returned to the Starbase tower about 22.5 hours after launch, a day after Booster 23 was caught",
+   "dek": "A rocket that comes back whole, top to bottom",
+   "body": [
+    "SpaceX's Starship upper stage, Ship 43, was caught by the launch tower's arms at Starbase, Texas, at about 2:46 pm EST on Tuesday, roughly 22.5 hours after liftoff, Spaceflight Now reported. Booster 23 had been caught about six and a half minutes after Monday's launch, making Flight 16 the first full recovery of an orbital-class rocket.",
+    "The ship flew 14 orbits at about 275 km and carried 24 Starlink V3 satellites. One of the booster's three centre engines failed to light for landing, and about two of roughly 19,000 heat-shield tiles were lost on ascent. SpaceX plans to refly both vehicles but has not said when; ship-to-ship propellant transfer, which NASA needs for Moon missions, is planned for 2027."
+   ],
+   "points": [
+    "Ship caught about 22.5 hours after liftoff",
+    "24 Starlink V3 satellites on board",
+    "Next Starship could fly from Florida in late January"
+   ],
+   "source": "Spaceflight Now",
+   "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
+  },
+  {
+   "id": "science-tdp43-brain",
+   "cat": "science",
+   "title": "The TDP-43 Link",
+   "headline": "Weizmann study ties one misplaced protein, TDP-43, to splicing errors in Alzheimer's, ALS and dementia",
+   "sub": "Outside the nucleus the protein traps other splicing factors and may boost a form of APP linked to amyloid",
+   "dek": "A shared fault line beneath three brain diseases",
+   "body": [
+    "Researchers at Israel's Weizmann Institute of Science report in Nature that TDP-43, a protein that normally helps regulate RNA splicing inside the cell nucleus, disrupts that process when it builds up outside the nucleus, where it traps other splicing proteins. Analysing hundreds of human brain samples, the team estimates that roughly a fifth of splicing errors in Alzheimer's brains may stem from TDP-43 buildup.",
+    "Many of the same errors appear in ALS and frontotemporal dementia. In lab-grown nerve cells, misplaced TDP-43 raised production of longer forms of APP, which promote amyloid beta, and brain samples with more long APP showed more amyloid. The work, led by Eran Hornstein, is largely correlational in human tissue and has not been tested in patients."
+   ],
+   "points": [
+    "Published in Nature",
+    "About a fifth of Alzheimer's splicing errors linked to TDP-43",
+    "Human-tissue findings are correlational"
+   ],
+   "source": "BrightSurf (Weizmann Institute)",
+   "url": "https://www.brightsurf.com/news/LMJYOW4L/one-protein-three-neurodegenerative-diseases.html"
+  },
+  {
+   "id": "health-kenya-ebola-over",
+   "cat": "health",
+   "title": "Kenya Is Ebola-Free",
+   "headline": "Kenya declares its Ebola outbreak over after 42 days with no new case; nine people were infected and two died",
+   "sub": "The Bundibugyo-strain outbreak began with a traveller from Congo, where the WHO says transmission remains high",
+   "dek": "A short outbreak, held to one cluster, comes to a close",
+   "body": [
+    "Kenya's Ministry of Health declared the country's Ebola outbreak over on Wednesday, after 42 consecutive days without a new confirmed infection, the WHO benchmark for ending transmission, Kenyans.co.ke reported. The Bundibugyo-strain outbreak was detected in October after an infected traveller entered Kenya from the Democratic Republic of Congo through Uganda. Nine cases were confirmed, all within a single cluster, and two people died.",
+    "The last patient was discharged on November 11, and the ministry said it would keep strengthening surveillance and preparedness. The regional picture remains serious: the WHO has reported 13,392 confirmed cases and 6,710 deaths in Congo, where transmission is still high. Uganda declared its outbreak over on August 27 and Nigeria on December 7."
+   ],
+   "points": [
+    "Nine confirmed cases, two deaths",
+    "Last patient discharged on November 11",
+    "Congo: 13,392 cases and 6,710 deaths, WHO says"
+   ],
+   "source": "Kenyans.co.ke",
+   "url": "https://www.kenyans.co.ke/news/130492-kenya-announces-end-ebola-outbreak-after-42-days-without-new-cases"
+  },
+  {
+   "id": "health-hpylori-vaccine",
+   "cat": "health",
+   "title": "Guarding the Stomach",
+   "headline": "Experimental H. pylori vaccine fully protects mice against stomach cancer in Umeå-led studies",
+   "sub": "It prompts antibodies that stop the bacterium from latching on to the lining of the stomach",
+   "dek": "Early animal results, with human trials still ahead",
+   "body": [
+    "An international team led from Umeå University in Sweden has developed an experimental vaccine against Helicobacter pylori, the bacterium behind most stomach cancers, according to two studies published on December 23 in Science Translational Medicine. The vaccine prompts antibodies that block the bacteria from attaching to cells lining the stomach. A key step was stabilising the part of the vaccine that triggers the immune response.",
+    "In mice, it produced high levels of blocking antibodies, reduced stomach inflammation and fully protected against stomach cancer in the experimental model. The team also found blocking-antibody levels varied up to a hundredfold between people, with low levels associated with more ulcers and cancer. The vaccine has not yet been tested in humans."
+   ],
+   "points": [
+    "Tested in mice only so far",
+    "More than 70 co-authors from 15 countries",
+    "Published in Science Translational Medicine"
+   ],
+   "source": "BrightSurf (Umeå University)",
+   "url": "https://www.brightsurf.com/news/8Y4G226L/new-vaccine-shows-promise-in-protecting-against-stomach-cancer.html"
+  },
+  {
+   "id": "sports-cuttack-t20i",
+   "cat": "sports",
+   "title": "Cuttack Calling",
+   "headline": "India aim to seal the T20I series against Sri Lanka in Cuttack tonight after a five-wicket win in Rajkot",
+   "sub": "The second of three matches starts at 7 pm IST at the Barabati Stadium, where batting first has tended to pay",
+   "dek": "One more win and the series belongs to India",
+   "body": [
+    "India take on Sri Lanka in the second T20 International at the Barabati Stadium in Cuttack on Thursday, with play due to start at 7 pm IST, according to Cricket Addictor's preview. India lead the three-match series 1-0 after beating Sri Lanka by five wickets in Rajkot on Tuesday, when Axar Patel took a career-best 4-26 and the hosts finished the chase in 16.3 overs.",
+    "India hold a dominant head-to-head record against Sri Lanka in the format, with 39 wins to nine. The preview notes that sides batting first have generally scored better at Barabati across the last five T20s there. The match will be shown on the Star Sports Network and streamed on JioHotstar. A win would give India the series with a game to spare."
+   ],
+   "points": [
+    "Starts 7 pm IST at Barabati Stadium",
+    "India lead the series 1-0",
+    "Head-to-head: India 39 wins, Sri Lanka 9"
+   ],
+   "source": "Cricket Addictor",
+   "url": "https://cricketaddictor.com/cricket-news/india-national-vs-sri-lanka-national-match-preview-51267/"
+  },
+  {
+   "id": "sports-santner-mcg",
+   "cat": "sports",
+   "title": "Santner Returns",
+   "headline": "Mitchell Santner rejoins New Zealand's squad for the Boxing Day Test as the Kiwis lead Australia 1-0",
+   "sub": "The all-rounder is back from a broken hand; spinner Ajaz Patel leaves the 16-player squad to make room",
+   "dek": "A fit-again all-rounder for the MCG's biggest day",
+   "body": [
+    "Left-arm all-rounder Mitchell Santner has joined New Zealand's squad in Melbourne for the third Test against Australia, which starts at the MCG on December 26, the ICC reported. Santner missed the first two Tests with a broken hand. Spinner Ajaz Patel drops out of the 16-player squad, although he could still be picked in the XI if New Zealand want a frontline spinner.",
+    "New Zealand lead the four-match series 1-0 after a draw in Perth and a 77-run win in Adelaide, their first Test victory over Australia there in 15 years. That result lifted them to second in the World Test Championship standings, ahead of Australia. Part-timers Rachin Ravindra and Glenn Phillips have handled most of the spin so far."
+   ],
+   "points": [
+    "Third Test at the MCG, December 26-30",
+    "Ajaz Patel leaves the 16-player squad",
+    "Fourth Test in Sydney from January 4"
+   ],
+   "source": "ICC",
+   "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/new-zealand-add-key-all-rounder-to-squad-for-boxing-day-test"
+  },
+  {
+   "id": "sports-anti-doping-bill",
+   "cat": "sports",
+   "title": "Tougher on Doping",
+   "headline": "Rajya Sabha passes National Anti-Doping (Amendment) Bill to add penalties and match the revised world code",
+   "sub": "A new Chapter 6A brings penal provisions into India's anti-doping law, which now goes in step with WADA rules",
+   "dek": "Rules for clean sport get a firmer legal spine",
+   "body": [
+    "The Rajya Sabha on Wednesday night passed the National Anti-Doping (Amendment) Bill, 2026, ETV Bharat reported. The amendment adds penal provisions to India's anti-doping law through a new Chapter 6A and brings the legislation in line with the revised World Anti-Doping Code. The House cleared the bill at around 9:10 pm and was then adjourned until 11 am on December 24.",
+    "The vote came on the third day of Parliament's Winter Session, during a long sitting in which the Upper House also took up the Appropriation (No. 4) Bill, which authorises about ₹1.10 lakh crore in additional spending for 2026-27. The live report did not give a vote count for the anti-doping bill."
+   ],
+   "points": [
+    "New Chapter 6A adds penal provisions",
+    "Aligns with the revised World Anti-Doping Code",
+    "Rajya Sabha adjourned to 11 am on December 24"
+   ],
+   "source": "ETV Bharat",
+   "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-2026-live-updates-december-23-lok-sabha-rajya-sabha-india-us-trade-deal-nct-bill-fcra-bill-corporate-laws-amendment-bill-narendra-modi-rahul-gandhi-kiren-rijiju-enn26122300507"
+  },
+  {
+   "id": "culture-eastwood-dies",
+   "cat": "culture",
+   "title": "Farewell, Clint",
+   "headline": "Clint Eastwood, Oscar-winning actor and director of Unforgiven and Million Dollar Baby, dies at 96",
+   "sub": "He died peacefully of natural causes at his ranch in Carmel, California, a family spokesperson said",
+   "dek": "Seven decades, two Best Pictures and a face the world knew",
+   "body": [
+    "Clint Eastwood died on Tuesday at the age of 96, peacefully and of natural causes, at his ranch in Carmel, California, family spokesperson Susie Arons said, Al Jazeera reported. Across a seven-decade career he appeared in more than 100 films, rising to stardom in 1960s westerns such as A Fistful of Dollars and later playing police inspector Harry Callahan in Dirty Harry.",
+    "He directed more than 30 feature films, starting with Play Misty for Me in 1971, and won four Academy Awards for producing and directing Unforgiven and Million Dollar Baby, both Best Picture winners. He was also elected mayor of Carmel in 1986. Arnold Schwarzenegger and Steven Spielberg were among those who paid tribute."
+   ],
+   "points": [
+    "Born May 31, 1930, in San Francisco",
+    "Four Oscars and seven other nominations",
+    "Directed more than 30 feature films"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96"
+  }
+ ],
+ "briefs": [
+  {
+   "cat": "world",
+   "text": "The US-brokered 48-hour Christmas truce between Russia and Ukraine was due to begin at 2100 GMT on Wednesday.",
+   "url": "https://newswav.com/article/ukraine-russia-war-latest-christmas-ceasefire-begins-after-six-waves-of-rus-A2612_4pY5nj"
+  },
+  {
+   "cat": "world",
+   "text": "Finnish fighter jets shot down a suspected drone over central Finland; its origin is unknown and wreckage is being sought.",
+   "url": "https://morningstaronline.co.uk/article/world-brief-december-23"
+  },
+  {
+   "cat": "world",
+   "text": "A large Christmas tree in Beirut's Martyrs' Square was set alight as Hezbollah supporters blocked roads and clashed with police.",
+   "url": "https://morningstaronline.co.uk/article/world-brief-december-23"
+  },
+  {
+   "cat": "world",
+   "text": "Ecuador's military seized a cocaine shipment off the Galápagos and arrested 13; police valued the drugs at up to $100 million.",
+   "url": "https://morningstaronline.co.uk/article/world-brief-december-23"
+  },
+  {
+   "cat": "business",
+   "text": "The IMF approved about $1.6 billion in new funding for Ukraine but warned that the country's debt remains unsustainable.",
+   "url": "https://newswav.com/article/ukraine-russia-war-latest-christmas-ceasefire-begins-after-six-waves-of-rus-A2612_4pY5nj"
+  },
+  {
+   "cat": "india",
+   "text": "Delhi's AQI stood at 319, in the very poor band, on Wednesday morning, with Sonia Vihar, Narela and Wazirpur above 400.",
+   "url": "https://kiosknews.app/article/acd940d95074b44f"
+  },
+  {
+   "cat": "india",
+   "text": "The IAF has inducted the indigenous HTT-40 Ankur basic trainer; the Air Chief said 60% of its components are made in India.",
+   "url": "https://www.nextias.com/ca/headlines-of-the-day/23-12-2026/91558"
+  },
+  {
+   "cat": "science",
+   "text": "A survey counted 510 gharial nests and 9,499 hatchlings along four rivers, flagging sand mining and river diversion as threats.",
+   "url": "https://www.nextias.com/ca/headlines-of-the-day/23-12-2026/91558"
+  }
+ ]
+}
