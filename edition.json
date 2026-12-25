@@ -1,353 +1,476 @@
 {
- "date": "2026-12-24",
- "edition": 22,
- "updated": "2026-12-24T05:50:00+05:30",
+ "date": "2026-12-25",
+ "edition": 23,
+ "updated": "2026-12-25T05:51:00+05:30",
  "stories": [
   {
-   "id": "world-ukraine-truce-eve",
+   "id": "world-ukraine-truce-holds",
    "cat": "world",
-   "title": "Barrage Before Truce",
-   "headline": "Russian strikes kill nine in Kyiv and Zaporizhzhia hours before a US-mediated Christmas ceasefire",
-   "sub": "Kyiv districts lost power as Russia said it hit energy and transport targets linked to Ukraine's military",
-   "dek": "A last night of fire before a promised holiday quiet",
+   "title": "A Fragile Silence",
+   "headline": "Russia and Ukraine trade accusations of breaches, but the US-brokered Christmas truce is largely holding",
+   "sub": "Zelenskyy said breaches hit frontline towns but no missiles or long-range drones were fired",
+   "dek": "Two days of quiet, watched closely from both sides",
    "body": [
-    "Russian missile barrages killed two people and injured 20, including an eight-year-old child, in Kyiv overnight into Wednesday, Ukraine's National Police said, according to the Associated Press. In Zaporizhzhia, a three-hour attack late on Tuesday killed seven and injured nine, the Interior Ministry said. High-rise homes, a school, a preschool and shops were damaged in the capital, and emergency power cuts were rolled out in several districts.",
-    "Russia's Defence Ministry said it struck energy, transport, storage and port infrastructure tied to Ukraine's military, and claimed 852 Ukrainian drones were downed over Russia and Crimea overnight. Moscow's mayor said 94 drones were shot down near the capital, and flights at three Moscow airports were restricted. President Zelenskyy condemned the attacks as an attempt to destroy lives on the eve of the agreed truce."
+    "A 48-hour Christmas ceasefire brokered by the United States took effect at 11:01 pm Kyiv time on Wednesday and is due to run until the same hour on Christmas Day, the Associated Press reported. It followed a Russian missile and drone barrage that killed 17 people. Russia's Defence Ministry said Ukrainian forces kept attacking its positions, while Ukraine's air force reported a few Russian drones over Zaporizhzhia.",
+    "President Zelenskyy said almost all breaches involved short-range drones, artillery and gunfire in frontline communities, and that Russia had fired no missiles, long-range drones or glide bombs. A monitoring group run by US European Command includes Ukrainian and Russian intelligence officials. Further 48-hour pauses are planned for New Year and Orthodox Christmas, and European leaders urged one unbroken ceasefire to January 8."
    ],
    "points": [
-    "Kyiv: 2 killed, 20 injured",
-    "Zaporizhzhia: 7 killed in a three-hour attack",
-    "Russia claims 852 Ukrainian drones downed overnight"
+    "Truce began 11:01 pm Wednesday, Kyiv time",
+    "US European Command runs the monitoring",
+    "Next pauses: Dec 31-Jan 2 and Jan 6-8"
    ],
-   "source": "AP via ClickOnDetroit",
-   "url": "https://www.clickondetroit.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/"
+   "source": "PBS NewsHour (AP)",
+   "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire"
   },
   {
-   "id": "world-pakistan-afghan-strikes",
+   "id": "world-hasina-return",
    "cat": "world",
-   "title": "Strikes on Paktika",
-   "headline": "Pakistani airstrikes in Afghanistan's Paktika kill civilians, Kabul says; Islamabad says 19 militants died",
-   "sub": "The UN mission counted at least eight civilians dead and called for de-escalation and a durable ceasefire",
-   "dek": "A year-long border conflict claims another night of casualties",
+   "title": "The Road to Dhaka",
+   "headline": "Sheikh Hasina may cross back into Bangladesh from India on Saturday, her aide says; Dhaka calls it impossible",
+   "sub": "She was sentenced to death in absentia last year, and the government says she has no valid travel papers",
+   "dek": "An exile's announced return meets a closed door",
    "body": [
-    "Overnight Pakistani airstrikes hit the Barmal district of Afghanistan's Paktika province, Al Jazeera reported on Wednesday. The Taliban government's deputy spokesman said at least 12 people were killed and 20 injured, most of them women and children, while the provincial governor's office put the death toll at nine. The UN mission in Afghanistan said at least eight civilians were killed and 19 wounded.",
-    "Pakistan said it hit two sites and killed 19 fighters, including wanted commanders. Information Minister Attaullah Tarar said the strikes were aimed only at militant hideouts and that every precaution was taken to avoid civilian harm. Islamabad says a December 4 attack on the Reko Diq mine, which killed eight, was planned in Afghanistan. The Taliban deny backing armed groups and vowed accountability."
+    "Former Bangladesh prime minister Sheikh Hasina may return on Saturday by land through the Benapole-Petrapole border with India, a day earlier than expected, her aide Abu Obaidha Arin said, bdnews24.com reported on Thursday, citing NDTV and AFP. He said the exact date and route would not be announced in advance, and that her return would not slip beyond December 31.",
+    "Bangladesh's High Commission in New Delhi dismissed the plan as political drama, saying the exiled leaders lack passports. An aide to Prime Minister Tarique Rahman said a convicted fugitive cannot obtain valid documents, and the BNP has called for her extradition. Hasina, who has lived in Delhi since August 2024, was sentenced to death in absentia over the 2024 crackdown, which she denies."
    ],
    "points": [
-    "Strikes hit Barmal district, Paktika province",
-    "UN: at least 8 civilians killed, 19 wounded",
-    "Pakistan says it targeted two militant sites"
+    "Planned route: Benapole-Petrapole land border",
+    "Aide says return won't go past December 31",
+    "Awami League activities banned since May 2025"
    ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+   "source": "bdnews24.com",
+   "url": "https://bdnews24.com/politics/nersxfmwi0"
   },
   {
-   "id": "world-us-christmas-storm",
+   "id": "world-afghan-pak-strike",
    "cat": "world",
-   "title": "Rain on the Holidays",
-   "headline": "A massive storm crossing the US threatens Christmas travel for about 300 million people",
-   "sub": "Wednesday was flagged as the most disruptive day, with rain and wind on the I-95 corridor on Christmas Eve",
-   "dek": "Peak travel week meets a storm that spans a continent",
+   "title": "Strike and Counter",
+   "headline": "Afghanistan says it hit a Pakistani intelligence site in North Waziristan after deadly airstrikes in Paktika",
+   "sub": "Kabul claimed nearly 60 were killed or wounded; Pakistan had no immediate comment on the unverified claim",
+   "dek": "The border conflict answers one night of strikes with another",
    "body": [
-    "A large storm system moving across the United States is expected to affect roughly 300 million people during the busiest travel stretch of the year, CBS News reported. It had already knocked out power to more than half a million people in the Pacific Northwest. Severe storms, with possible tornadoes, were forecast for the Gulf Coast and Southeast, and Wednesday was flagged as potentially the most disruptive day.",
-    "Heavy rain and gusty winds are possible along the I-95 corridor on Christmas Eve, with conditions expected to improve by Christmas Day. The FAA predicts more than 49,000 flights on Wednesday alone, and AAA expects over 121 million Americans to travel at least 50 miles over the holidays. Winter storm warnings cover parts of the Midwest, including Iowa, Kansas and Minnesota."
+    "The Taliban government's Defence Ministry said its forces struck an intelligence facility in the Dowa Toi area of Datta Khel, in Pakistan's North Waziristan, overnight, claiming the site housed Pakistani intelligence staff and militants including Islamic State affiliates, the AP reported on Thursday. It said nearly 60 people were killed or wounded. Pakistan had no immediate comment, and the AP could not verify the claim.",
+    "The strike followed Pakistani raids on Paktika's Barmal district on Wednesday that the UN mission said killed at least eight civilians. Pakistan said it hit a bomb-making training centre and killed more than 21 militants, and denied causing civilian deaths. Islamabad accuses Kabul of harbouring militant groups, which Afghanistan rejects. Mediation by Qatar and China has not produced a lasting truce."
    ],
    "points": [
-    "About 300 million people in the storm's path",
-    "More than 49,000 flights expected on Wednesday",
-    "AAA: over 121 million holiday travellers"
+    "Claimed target: Datta Khel, North Waziristan",
+    "UN: at least 8 civilians killed in Paktika",
+    "UN logged 1,100+ civilian casualties by September"
    ],
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
+   "source": "AP via WSLS",
+   "url": "https://www.wsls.com/news/world/2026/12/24/afghanistan-claims-retaliatory-overnight-strikes-on-a-pakistani-intelligence-site/"
   },
   {
-   "id": "india-delhi-colonies-bill",
+   "id": "world-peru-mudslide",
+   "cat": "world",
+   "title": "Mud at San Gaban",
+   "headline": "Peru mudslide death toll climbs to 61, with 60 missing, after El Nino rains bury buses in the Puno region",
+   "sub": "President Keiko Fujimori cancelled a US trip to lead the response as a state of emergency was declared",
+   "dek": "Picks and shovels against a mountain of mud",
+   "body": [
+    "At least 61 people have died and 60 remain missing after a mudslide struck San Gaban district in Peru's southeastern Puno region on Monday, AFP reported, up from an earlier count of 54. Two buses carrying dozens of passengers were among the vehicles hit, 19 homes were destroyed and a two-kilometre stretch of highway was cut. Relatives have joined the search with picks and shovels.",
+    "Authorities declared a state of emergency in the district, and the Defence Ministry deployed more than 50 military personnel. President Keiko Fujimori cancelled a planned December 29 visit to the United States to stay and lead the response. The slide, blamed on heavy rains linked to what the report calls the most intense El Nino on record, came five days after another in Huancavelica killed 25."
+   ],
+   "points": [
+    "At least 61 dead, 60 missing",
+    "Two buses among the vehicles hit",
+    "Huancavelica landslide killed 25 days earlier"
+   ],
+   "source": "IOL (AFP)",
+   "url": "https://iol.co.za/news/world/2026-12-24-at-least-61-dead-and-60-missing-after-devastating-mudslide-in-southeastern-peru/"
+  },
+  {
+   "id": "world-bethlehem-christmas",
+   "cat": "world",
+   "title": "Lights Over Bethlehem",
+   "headline": "Thousands gather in Bethlehem's Manger Square on Christmas Eve as the Holy Land hopes to recover from war",
+   "sub": "Cardinal Pizzaballa led the procession from Jerusalem with greetings from Gaza's small Christian community",
+   "dek": "A town that cancelled two Christmases tries a fuller one",
+   "body": [
+    "Thousands of people filled Manger Square in Bethlehem on Christmas Eve, the AP reported, though only a handful of foreign pilgrims were present when celebrations began at midday. Cardinal Pierbattista Pizzaballa, the top Catholic leader in the Holy Land, led the traditional procession from Jerusalem. He said he carried greetings from Gaza's tiny Christian community, where he celebrated a pre-Christmas Mass last week.",
+    "Pizzaballa said he was encouraged by the tone of Israel's new government under Prime Minister Gadi Eisenkot on settler violence and Gaza's humanitarian situation. Israel's Tourism Ministry expects about 140,000 Christian tourists this December, up from roughly 40,000 a year earlier. About 80% of Bethlehem's residents rely on tourism-related work, and the city cancelled celebrations in the first two years of the Gaza war."
+   ],
+   "points": [
+    "About 140,000 Christian tourists expected",
+    "80% of residents depend on tourism",
+    "Celebrations were cancelled for two years"
+   ],
+   "source": "AP via KSAT",
+   "url": "https://www.ksat.com/news/world/2026/12/24/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/"
+  },
+  {
+   "id": "india-gst-bills",
    "cat": "india",
-   "title": "Four More Years",
-   "headline": "Parliament clears bill extending protection for Delhi's unauthorised colonies from demolition until 2030",
-   "sub": "The Lok Sabha also held its first undisrupted Question Hour of the session; GST amendments are due today",
-   "dek": "A four-year reprieve while Delhi plans what comes next",
+   "title": "GST Without Arrests",
+   "headline": "Lok Sabha passes three GST amendment bills that end arrest powers and raise the prosecution threshold",
+   "sub": "The changes take effect in January and April 2027; both Houses are adjourned until Monday, December 28",
+   "dek": "A softer touch for tax enforcement, set for 2027",
    "body": [
-    "The Lok Sabha on Wednesday passed the NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026, which the Rajya Sabha had cleared on Tuesday, ETV Bharat reported. The bill extends protection from sealing and demolition for unauthorised colonies, jhuggi clusters, urban villages and some farmhouses until December 31, 2030. The current protection was due to lapse at the end of this year.",
-    "Housing and Urban Affairs Minister Manohar Lal said the four-year window gives time to plan regularisation or relocation under the Master Plan for Delhi 2047. AIMIM's Asaduddin Owaisi opposed the bill. Question Hour in the Lok Sabha ran without disruption for the first time this session, and three GST amendment bills were taken up for debate, with passage expected on December 24."
+    "The Lok Sabha on Thursday passed the Central GST, Integrated GST and Union Territory GST (Amendment) Bills, 2026, each by voice vote, The Pioneer reported. The bills give effect to decisions taken at the GST Council's October meeting: they remove GST officers' power to arrest, raise the prosecution threshold to ₹5 crore and set a ₹10,000 floor for issuing show-cause notices.",
+    "The IGST changes apply from January 1, 2027, and the CGST and UTGST changes from April 1. Finance Minister Nirmala Sitharaman said the bills would cut compliance costs, and that officials had been told not to make arrests before the new rules apply. Samajwadi Party MP Rajeev Rai asked whether GST had become simpler for small traders. Both Houses rose until Monday, December 28."
    ],
    "points": [
-    "Protection extended to December 31, 2030",
-    "Rajya Sabha passed the bill on Tuesday",
-    "Three GST amendment bills due on December 24"
+    "Prosecution threshold raised to ₹5 crore",
+    "₹10,000 floor for show-cause notices",
+    "All three bills passed by voice vote"
    ],
-   "source": "ETV Bharat",
-   "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-2026-live-updates-december-23-lok-sabha-rajya-sabha-india-us-trade-deal-nct-bill-fcra-bill-corporate-laws-amendment-bill-narendra-modi-rahul-gandhi-kiren-rijiju-enn26122300507"
+   "source": "The Pioneer",
+   "url": "https://dailypioneer.com/india/lok-sabha-passes-three-gst-amendment-bills-arrest-powers"
   },
   {
-   "id": "india-chinakuri-rescue",
+   "id": "india-banking-bill",
    "cat": "india",
-   "title": "Vigil at Chinakuri",
-   "headline": "Chinakuri mine rescue enters its 11th day with 20 miners still feared trapped as floodwater slows divers",
-   "sub": "The Coal Minister told Parliament a three-level inquiry is under way and families will get ₹99 lakh each",
-   "dek": "Eleven days on, families at the pithead still wait for word",
+   "title": "Opening the Banks",
+   "headline": "Bill to raise the foreign investment cap in public sector banks to 49% from 20% is sent to a House panel",
+   "sub": "Finance Minister Sitharaman introduced it in the Lok Sabha; opposition MPs and a bank union objected",
+   "dek": "A big change for state banks, sent for a closer look",
    "body": [
-    "The rescue at the blast-hit Chinakuri No. 3 colliery in Asansol entered its 11th day on Wednesday, with 20 miners still feared trapped, The Indian Express reported. Of 42 bodies located underground, 36 have been brought to the surface. Divers, including former Navy personnel, had to pull back because of waterlogging, while ECL, Coal India, the Army and the NDRF pump out water and restore systems.",
-    "Ten accused, including a director and a general manager of the operating firm, have been arrested. In Parliament, Coal Minister G Kishan Reddy said a three-level inquiry is under way, with a high-level committee set up on December 17, and that compensation totals ₹99 lakh per family. Congress leader Rahul Gandhi was scheduled to visit and meet families on Wednesday."
+    "Finance Minister Nirmala Sitharaman introduced the Banking Corporate Governance Reforms Bill, 2026, in the Lok Sabha on Thursday, and it was referred to the Standing Committee on Finance, Business Today reported. The bill would lift the FDI cap in public sector banks to 49% from 20% and amend the SBI Act of 1955 and the 1970 and 1980 bank acquisition laws.",
+    "It would also reshape bank boards, requiring at least one woman independent director and allowing up to five independent directors. The government says the aim is stronger governance and access to global capital. Opposition members raised strong objections, and the All India Bank Employees' Association said the bill would pave the way to privatisation. Sitharaman said she was happy for the committee to examine it."
    ],
    "points": [
-    "36 of 42 located bodies retrieved",
-    "20 miners still feared trapped",
-    "Ten accused arrested so far"
+    "FDI cap: 20% to 49%",
+    "Referred to Standing Committee on Finance",
+    "At least one woman independent director"
    ],
-   "source": "The Indian Express (via Kiosk News)",
-   "url": "https://kiosknews.app/article/acd940d95074b44f"
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/industry/banks/story/fm-introduces-banking-corporate-governance-reforms-bill-in-lok-sabha-referred-to-standing-committee-575611-2026-12-24"
   },
   {
-   "id": "india-premji-peace-prize",
+   "id": "india-chinakuri-dewatering",
    "cat": "india",
-   "title": "A Prize for Premji",
-   "headline": "Wipro founder Azim Premji named winner of the 2026 Indira Gandhi Prize for Peace, Disarmament and Development",
-   "sub": "An international jury chaired by Shivshankar Menon cited his ethical enterprise and his philanthropy",
-   "dek": "Recognition for a business life turned towards the public good",
+   "title": "Draining Chinakuri",
+   "headline": "Pumps set to start draining the flooded Chinakuri mine as rescuers try to reach six bodies still underground",
+   "sub": "Dewatering may take 48 to 50 hours; all 10 accused have been arrested and a DGMS inquiry is under way",
+   "dek": "Twelve days on, the water must go before the search can",
    "body": [
-    "Azim Premji, the founder of Wipro, will receive the 2026 Indira Gandhi Prize for Peace, Disarmament and Development, the Indira Gandhi Memorial Trust announced on Tuesday, PTI reported. The international jury, chaired by former national security adviser Shivshankar Menon, cited his ethical enterprise and transformative philanthropy, as well as his work on public education, healthcare, institution-building and social justice.",
-    "The prize carries a cash award of ₹1 crore along with a citation. Premji set up the Azim Premji Foundation in 2001 and has dedicated a substantial part of his personal wealth to its work, which includes the not-for-profit Azim Premji University. The trust's statement praised his leadership and his commitment to the public good."
+    "Three pumps were connected at the Chinakuri coal mine in West Bengal's Paschim Bardhaman district, with dewatering expected to begin on Thursday, the 12th day of rescue work, Deccan Herald reported. State minister Ajay Poddar said draining would take about 48 to 50 hours. Water had risen to about 68 feet in parts of the mine, reaching the roof and forcing divers to pull back.",
+    "Thirty-six bodies have been recovered and six more located but not yet brought up; none were recovered overnight. Chief Minister Suvendu Adhikari said DNA matching is complete for 32, and 25 have been handed to families. All 10 accused, including the operating firm's general manager and a director, are under arrest. The Centre and state have promised ₹99 lakh and jobs for each family."
    ],
    "points": [
-    "Cash award of ₹1 crore with a citation",
-    "Jury chaired by Shivshankar Menon",
-    "Azim Premji Foundation set up in 2001"
+    "36 bodies recovered; 6 more located",
+    "Dewatering to take 48-50 hours",
+    "DGMS has opened a statutory inquiry"
    ],
-   "source": "The Tribune (PTI)",
-   "url": "https://www.tribuneindia.com/news/india/azim-premji-to-receive-2026-indira-gandhi-prize-for-peace-disarmament-and-development"
+   "source": "Deccan Herald",
+   "url": "https://www.deccanherald.com/india/west-bengal/chinakuri-mine-blast-dewatering-likely-to-start-today-no-bodies-recovered-in-overnight-ops-4265961"
   },
   {
-   "id": "business-sensex-rebound",
+   "id": "india-north-fog",
+   "cat": "india",
+   "title": "Grounded by Fog",
+   "headline": "Dense fog across north India forces 70 domestic flight cancellations and leaves 34 trains running late",
+   "sub": "Very dense fog is expected to persist over east Uttar Pradesh; travellers were told to check with airlines",
+   "dek": "A grey blanket slows travel on Christmas Eve",
+   "body": [
+    "Dense fog over northern India disrupted air and rail travel on Thursday, News On AIR reported. The Civil Aviation Ministry recorded 16 flight delays since midnight and 70 domestic cancellations for the day, citing fog and poor visibility, and said passenger movement remained orderly. The Delhi Division of Railways said 34 trains were running more than an hour behind schedule.",
+    "Very dense fog was expected to continue over east Uttar Pradesh. Travellers were advised to check flight status with their airlines before setting out and could contact the ministry's Passenger Assistance Control Room for help. The report did not give visibility readings or temperatures."
+   ],
+   "points": [
+    "70 domestic flights cancelled",
+    "34 trains over an hour late, Delhi Division",
+    "Passenger Assistance Control Room open"
+   ],
+   "source": "News On AIR",
+   "url": "https://newsonair.gov.in/dense-fog-conditions-in-north-india-impact-train-and-flight-operations-very-dense-fog-to-continue-in-east-uttar-pradesh/"
+  },
+  {
+   "id": "business-sensex-slide",
    "cat": "business",
-   "title": "Back in the Green",
-   "headline": "Sensex snaps a two-day slide to close 134 points higher as crude falls over 3%; Nifty ends at 25,526",
-   "sub": "Realty, autos and PSU banks led while IT fell 1.28%; smallcaps rose 1.2% and the rupee eased to 92.845",
-   "dek": "A modest rebound as oil gives back some of its spike",
+   "title": "Red Before Christmas",
+   "headline": "Sensex sheds 780 points and Nifty ends at 25,280 as IT and FMCG lead a broad pre-Christmas sell-off",
+   "sub": "All 12 tracked sector indices fell; Tech Mahindra dropped 3.61% and Bharti Airtel was the biggest drag",
+   "dek": "Every sector in the red as the holiday approaches",
    "body": [
-    "Indian shares ended a two-session losing run on Wednesday, Kotak Neo reported. The Sensex rose 133.77 points, or 0.16%, to 82,965.33, and the Nifty 50 gained 60.80 points, or 0.24%, to 25,526. Thirteen of 16 sector indices advanced, led by realty, up 1.02%, autos, up 0.97%, and PSU banks, up 0.92%, while Nifty IT slipped 1.28%.",
-    "Cipla was the top Nifty gainer, rising 3.38% to ₹1,564.50, while Tech Mahindra fell 2.80% to ₹924.10. Smallcaps rose 1.2% and midcaps 0.3%. Crude retreated, with February Brent down 3.47% to $90.64 a barrel and WTI down 3.41% to $81.46. The rupee closed marginally weaker at 92.845 per dollar, against 92.79 previously."
+    "Indian shares fell sharply on Thursday, DSIJ reported. The Sensex lost 779.50 points, or 0.94%, to close at 82,185.83, and the Nifty 50 dropped 245.60 points, or 0.96%, to 25,280.40. All 12 tracked sector indices ended lower, led by Nifty IT, down 2.38%, FMCG, down 2.09%, and realty, down 1.95%.",
+    "Bharti Airtel, down 2.51%, was the biggest drag on the Nifty, followed by HDFC Bank and Infosys, while Tech Mahindra was the steepest percentage loser, sliding 3.61% to ₹890.70. Adani Enterprises led the few gainers with a 1.19% rise. The Midcap 100 fell 0.94% and the Smallcap 100 0.48%, and decliners outnumbered advancers 2,100 to 1,518."
    ],
    "points": [
-    "Sensex 82,965.33; Nifty 25,526",
-    "Brent down 3.47% to $90.64",
-    "13 of 16 sector indices rose"
+    "Sensex 82,185.83; Nifty 25,280.40",
+    "Nifty IT down 2.38%",
+    "199 stocks hit 52-week lows"
    ],
-   "source": "Kotak Neo",
-   "url": "https://www.kotakneo.com/news/market-news/closing-bell-23-december-2026-sensex-snaps-two-day-losing-streak-gains-134-points-nifty-above-25500/"
+   "source": "DSIJ",
+   "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-falls-over-800-points-nifty-50-ends-below-25300-it-and-fmcg-stocks-lead-losses-61198"
   },
   {
-   "id": "tech-openai-intel-macs",
+   "id": "business-us-china-truce",
+   "cat": "business",
+   "title": "Truce Until July",
+   "headline": "US and China extend their trade truce to July 10, 2027, keeping tariff caps in place and rare earths flowing",
+   "sub": "Chip export controls are not covered; Trump has until January 1 to act on a bill Beijing warns against",
+   "dek": "Six more months of calm, with chips still the sore point",
+   "body": [
+    "The United States and China have extended their trade truce by six months to July 10, 2027, The Next Web reported. Due to lapse on January 10, the arrangement caps tariffs and keeps Chinese rare earths moving to the US. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced it on Wednesday, and China's commerce ministry confirmed it on Thursday.",
+    "The deal does not cover AI chip export controls. The House passed a bill 331-0 on Monday to keep the most advanced chips out of China, and Trump has until January 1 to sign or veto it. China's foreign ministry warned of countermeasures if it is implemented. Chip stocks rose on the truce news, with Nvidia closing 4.4% higher on Wednesday."
+   ],
+   "points": [
+    "New end date: July 10, 2027",
+    "House passed the chip bill 331-0",
+    "Nvidia closed 4.4% higher on Wednesday"
+   ],
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/us-china-trade-truce-july-2027-chip-bill"
+  },
+  {
+   "id": "business-sk-hynix-fund",
+   "cat": "business",
+   "title": "Hynix's $10bn Bet",
+   "headline": "SK Hynix commits 13.4 trillion won, about $10 billion, to an outside fund investing in AI and chip companies",
+   "sub": "Payments will run quarterly through 2027 as record AI-memory profits push the firm beyond bonds",
+   "dek": "A memory maker with more cash than it can park",
+   "body": [
+    "South Korea's SK Hynix will commit 13.4 trillion won, about $10 billion, in cash to an external fund that invests in artificial intelligence and semiconductor companies, The Next Web reported. The board approved the plan, and the company disclosed it in a regulatory filing. Payments are due quarterly from January to December 2027 once the fund is set up, though amounts and timing may change.",
+    "Where the fund will be based and what it will target have not been decided. The move follows record third-quarter results of 104.6 trillion won in revenue and 83.3 trillion won in operating profit, a margin of about 80%. Bloomberg reported that cash from AI memory demand is pushing the company beyond traditional holdings such as bonds."
+   ],
+   "points": [
+    "13.4 trillion won committed",
+    "Quarterly payments through 2027",
+    "Q3 operating margin about 80%"
+   ],
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/sk-hynix-10b-ai-semiconductor-fund-2027"
+  },
+  {
+   "id": "tech-intel-china-chips",
    "cat": "tech",
-   "title": "Goodbye, Intel Macs",
-   "headline": "OpenAI will end official support for Intel Macs in its ChatGPT desktop app and Codex tools on January 15",
-   "sub": "Existing installations will keep working, but OpenAI will no longer guarantee compatibility or fixes",
-   "dek": "Another step in the long goodbye to Apple's Intel era",
+   "title": "Intel's China Opening",
+   "headline": "Chinese tech giants commit to buy over 2 million Intel AI chips worth more than $20 billion, Reuters reports",
+   "sub": "ByteDance, Alibaba and Tencent are said to be among buyers of the Crescent Island chip as Nvidia pauses",
+   "dek": "Where one chipmaker steps back, another steps in",
    "body": [
-    "OpenAI will stop officially supporting Intel-based Macs on January 15, 2027, 9to5Mac reported on December 23, citing ChatGPT release notes dated December 18. The change covers the ChatGPT desktop app, the Codex command-line tool, including automated codex exec jobs, and the Codex extension for code editors. The report did not give a reason for the decision.",
-    "Existing installations will not be disabled, and OpenAI may still release updated builds, but it will no longer promise compatibility or fixes. Users can check which version they have in Finder's Get Info panel and switch to the native Apple silicon build. Developers are advised to move Intel-based Codex jobs to Apple silicon Macs or compatible Linux runners."
+    "ByteDance, Alibaba and Tencent are reportedly among Chinese customers that have committed to buy more than 2 million of Intel's Crescent Island AI chips, now sold as the GPU D-Series, in deals potentially worth over $20 billion, Reuters reported via the Taipei Times, citing three people familiar with the matter. One source said no firm orders had yet been placed.",
+    "Intel is said to be pricing the chips at $8,000 to $11,000 each, below a comparable Nvidia product, and plans mass production in the second quarter. Nvidia has suspended shipments of several export-compliant AI chips to China. Intel declined to name customers, saying it follows applicable laws. It is unclear how a chip export bill now before Trump would affect such sales."
    ],
    "points": [
-    "Support ends January 15, 2027",
-    "Covers the ChatGPT app, Codex CLI and IDE extension",
-    "Existing installs will not be disabled"
+    "More than 2 million chips committed",
+    "Priced at $8,000-$11,000 each",
+    "Mass production due in Q2"
    ],
-   "source": "9to5Mac",
-   "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month"
+   "source": "Taipei Times (Reuters)",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/23/2003869932"
   },
   {
-   "id": "science-starship-double-catch",
+   "id": "tech-ny-datacentre-law",
+   "cat": "tech",
+   "title": "New York Hits Pause",
+   "headline": "New York Governor Kathy Hochul signs a law blocking construction of large data centres until the end of 2027",
+   "sub": "She signed on condition lawmakers set the size limit at 36 MW, down from 50 MW in her earlier order",
+   "dek": "A state draws a line under the AI building boom",
+   "body": [
+    "New York Governor Kathy Hochul on Wednesday signed a bill that blocks construction of large data centres in the state until the end of 2027, Gizmodo reported. Her earlier executive order had applied to facilities of 50 megawatts or more. The new law lowers that bar to 36 megawatts, roughly the power used by about 22,000 homes, according to an estimate cited by the outlet.",
+    "The bill as written sets the limit at 20 megawatts, but Hochul signed it on the condition that legislators pass a 36-megawatt version next year. Gizmodo described the measure as arguably the most successful statewide effort so far to restrict such facilities. The report did not include reaction from industry or environmental groups."
+   ],
+   "points": [
+    "Large data centre construction paused to end-2027",
+    "Threshold lowered to 36 MW",
+    "Earlier executive order covered 50 MW+"
+   ],
+   "source": "Gizmodo",
+   "url": "https://gizmodo.com/hochul-signs-one-of-nations-most-stringent-data-center-regulations-into-law-2000856660"
+  },
+  {
+   "id": "science-jwst-little-red-dot",
    "cat": "science",
-   "title": "Both Stages Home",
-   "headline": "SpaceX catches both Starship stages for the first time, the first full recovery of an orbital-class rocket",
-   "sub": "Ship 43 returned to the Starbase tower about 22.5 hours after launch, a day after Booster 23 was caught",
-   "dek": "A rocket that comes back whole, top to bottom",
+   "title": "The Earliest Red Dot",
+   "headline": "Webb spots the most distant 'Little Red Dot' yet, seen about 400-500 million years after the Big Bang",
+   "sub": "The compact object at redshift 10.36 may help explain how giant black holes grew so fast",
+   "dek": "A faint ember from the universe's first chapter",
    "body": [
-    "SpaceX's Starship upper stage, Ship 43, was caught by the launch tower's arms at Starbase, Texas, at about 2:46 pm EST on Tuesday, roughly 22.5 hours after liftoff, Spaceflight Now reported. Booster 23 had been caught about six and a half minutes after Monday's launch, making Flight 16 the first full recovery of an orbital-class rocket.",
-    "The ship flew 14 orbits at about 275 km and carried 24 Starlink V3 satellites. One of the booster's three centre engines failed to light for landing, and about two of roughly 19,000 heat-shield tiles were lost on ascent. SpaceX plans to refly both vehicles but has not said when; ship-to-ship propellant transfer, which NASA needs for Moon missions, is planned for 2027."
+    "Astronomers led by Takumi Tanaka of the Kavli Institute for the Physics and Mathematics of the Universe in Tokyo report a Little Red Dot candidate at a redshift of 10.36, the most distant such object found so far, ScienceDaily reported. Described in The Astrophysical Journal Letters, the object, CW-LRD-z10, dates to roughly 400 to 500 million years after the Big Bang.",
+    "The team found it by combining Webb's NIRCam and MIRI images from the COSMOS-Web programme, then studied it with spectroscopy. Little Red Dots may be an early stage of supermassive black hole formation; all previous examples dated from 600 million to 1.5 billion years after the Big Bang. The black hole interpretation remains a hypothesis that further study will test."
    ],
    "points": [
-    "Ship caught about 22.5 hours after liftoff",
-    "24 Starlink V3 satellites on board",
-    "Next Starship could fly from Florida in late January"
+    "Redshift z = 10.36",
+    "Found in COSMOS-Web data",
+    "Published in ApJ Letters"
    ],
-   "source": "Spaceflight Now",
-   "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
+   "source": "ScienceDaily (Kavli IPMU)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm"
   },
   {
-   "id": "science-tdp43-brain",
+   "id": "science-catfish-cancer",
    "cat": "science",
-   "title": "The TDP-43 Link",
-   "headline": "Weizmann study ties one misplaced protein, TDP-43, to splicing errors in Alzheimer's, ALS and dementia",
-   "sub": "Outside the nucleus the protein traps other splicing factors and may boost a form of APP linked to amyloid",
-   "dek": "A shared fault line beneath three brain diseases",
+   "title": "A Catching Cancer",
+   "headline": "Melanoma spreading between brown bullhead catfish is the first known contagious cancer in a freshwater fish",
+   "sub": "A Nature study traced the tumours to living cells passed from fish to fish; humans face no known risk",
+   "dek": "A rare kind of cancer, found because someone looked",
    "body": [
-    "Researchers at Israel's Weizmann Institute of Science report in Nature that TDP-43, a protein that normally helps regulate RNA splicing inside the cell nucleus, disrupts that process when it builds up outside the nucleus, where it traps other splicing proteins. Analysing hundreds of human brain samples, the team estimates that roughly a fifth of splicing errors in Alzheimer's brains may stem from TDP-43 buildup.",
-    "Many of the same errors appear in ALS and frontotemporal dementia. In lab-grown nerve cells, misplaced TDP-43 raised production of longer forms of APP, which promote amyloid beta, and brain samples with more long APP showed more amyloid. The work, led by Eran Hornstein, is largely correlational in human tissue and has not been tested in patients."
+    "Researchers led from the University of Vermont report in Nature that a melanoma affecting brown bullhead catfish in Lake Memphremagog, on the Vermont-Quebec border, spreads when living tumour cells pass between fish, ScienceDaily reported. It is the first transmissible cancer known in a freshwater fish and only the fourth in any animal. Tumours were genetically closer to one another than to their hosts.",
+    "Cases rose from 2012, and about 30% of the lake's bullheads are now estimated to be affected. Tumour cells carried unusually high arsenic levels, which researchers are investigating as a possible factor. How the cancer passes between fish is not yet confirmed, and the study says the cells cannot survive in other species and pose no known danger to humans."
    ],
    "points": [
-    "Published in Nature",
-    "About a fifth of Alzheimer's splicing errors linked to TDP-43",
-    "Human-tissue findings are correlational"
+    "Fourth transmissible cancer known in animals",
+    "About 30% of the lake's bullheads affected",
+    "Published in Nature"
    ],
-   "source": "BrightSurf (Weizmann Institute)",
-   "url": "https://www.brightsurf.com/news/LMJYOW4L/one-protein-three-neurodegenerative-diseases.html"
+   "source": "ScienceDaily (University of Vermont)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
   },
   {
-   "id": "health-kenya-ebola-over",
+   "id": "health-mers-who",
    "cat": "health",
-   "title": "Kenya Is Ebola-Free",
-   "headline": "Kenya declares its Ebola outbreak over after 42 days with no new case; nine people were infected and two died",
-   "sub": "The Bundibugyo-strain outbreak began with a traveller from Congo, where the WHO says transmission remains high",
-   "dek": "A short outbreak, held to one cluster, comes to a close",
+   "title": "MERS in Urumqi",
+   "headline": "WHO advisers call for wider human and camel testing after three unexplained MERS cases in China's Urumqi",
+   "sub": "None of the three patients travelled or had known camel contact; the source of infection is still unknown",
+   "dek": "An old virus, a new place and an open question",
    "body": [
-    "Kenya's Ministry of Health declared the country's Ebola outbreak over on Wednesday, after 42 consecutive days without a new confirmed infection, the WHO benchmark for ending transmission, Kenyans.co.ke reported. The Bundibugyo-strain outbreak was detected in October after an infected traveller entered Kenya from the Democratic Republic of Congo through Uganda. Nine cases were confirmed, all within a single cluster, and two people died.",
-    "The last patient was discharged on November 11, and the ministry said it would keep strengthening surveillance and preparedness. The regional picture remains serious: the WHO has reported 13,392 confirmed cases and 6,710 deaths in Congo, where transmission is still high. Uganda declared its outbreak over on August 27 and Nigeria on December 7."
+    "The WHO's Technical Advisory Group on Virus Evolution said on December 24 that the source of three laboratory-confirmed human MERS cases in Urumqi, Xinjiang, remains under investigation. China notified the WHO of the cases on December 18. None of the patients reportedly left Urumqi in the 14 days before falling ill, and no links between them or direct contact with camels have been found.",
+    "One near-complete genome is 99.87% identical to a camel-derived sequence from Kazakhstan, though the group said similarity alone does not prove a link. Bactrian camels, common in Xinjiang, can be infected, but their role is unproven. The advisers urged rapid sharing of genomic data, testing of contacts and health workers, and coordinated surveillance of camels across Central Asia."
    ],
    "points": [
-    "Nine confirmed cases, two deaths",
-    "Last patient discharged on November 11",
-    "Congo: 13,392 cases and 6,710 deaths, WHO says"
+    "Three lab-confirmed cases in Urumqi",
+    "Genome 99.87% similar to a Kazakh camel virus",
+    "WHO urges One Health surveillance"
    ],
-   "source": "Kenyans.co.ke",
-   "url": "https://www.kenyans.co.ke/news/130492-kenya-announces-end-ebola-outbreak-after-42-days-without-new-cases"
+   "source": "World Health Organization",
+   "url": "https://who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus"
   },
   {
-   "id": "health-hpylori-vaccine",
+   "id": "health-statins-young",
    "cat": "health",
-   "title": "Guarding the Stomach",
-   "headline": "Experimental H. pylori vaccine fully protects mice against stomach cancer in Umeå-led studies",
-   "sub": "It prompts antibodies that stop the bacterium from latching on to the lining of the stomach",
-   "dek": "Early animal results, with human trials still ahead",
+   "title": "Statins Before Forty?",
+   "headline": "High-risk adults under 40 who kept taking statins had fewer major heart events over five years, study finds",
+   "sub": "The observational Hong Kong study of 19,900 people also found a modest rise in muscle problems",
+   "dek": "Early prevention, weighed against early side effects",
    "body": [
-    "An international team led from Umeå University in Sweden has developed an experimental vaccine against Helicobacter pylori, the bacterium behind most stomach cancers, according to two studies published on December 23 in Science Translational Medicine. The vaccine prompts antibodies that block the bacteria from attaching to cells lining the stomach. A key step was stabilising the part of the vaccine that triggers the immune response.",
-    "In mice, it produced high levels of blocking antibodies, reduced stomach inflammation and fully protected against stomach cancer in the experimental model. The team also found blocking-antibody levels varied up to a hundredfold between people, with low levels associated with more ulcers and cancer. The vaccine has not yet been tested in humans."
+    "Young adults at high cardiovascular risk who consistently took statins had a lower risk of major cardiovascular events over five years than those who did not, according to a study in Annals of Internal Medicine reported by ScienceDaily. Researchers from the University of Hong Kong emulated a trial using health records of 19,900 people aged 18 to 39, enrolled between 2008 and 2021.",
+    "There was a trend towards fewer deaths from any cause, though it was less conclusive, and statin use was linked to a modest rise in myopathy, or muscle weakness and discomfort. Because the study is observational, it cannot show that statins caused the drop in events. The authors say longer studies are needed, and the findings are not a recommendation to start statins early."
    ],
    "points": [
-    "Tested in mice only so far",
-    "More than 70 co-authors from 15 countries",
-    "Published in Science Translational Medicine"
+    "19,900 adults aged 18-39",
+    "Five-year comparison window",
+    "Observational, so not proof of cause"
    ],
-   "source": "BrightSurf (Umeå University)",
-   "url": "https://www.brightsurf.com/news/8Y4G226L/new-vaccine-shows-promise-in-protecting-against-stomach-cancer.html"
+   "source": "ScienceDaily (American College of Physicians)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm"
   },
   {
-   "id": "sports-cuttack-t20i",
+   "id": "sports-india-sl-series",
    "cat": "sports",
-   "title": "Cuttack Calling",
-   "headline": "India aim to seal the T20I series against Sri Lanka in Cuttack tonight after a five-wicket win in Rajkot",
-   "sub": "The second of three matches starts at 7 pm IST at the Barabati Stadium, where batting first has tended to pay",
-   "dek": "One more win and the series belongs to India",
+   "title": "Series Sealed",
+   "headline": "Ishan Kishan's 82 powers India to a 30-run win over Sri Lanka in Cuttack and an unbeatable 2-0 series lead",
+   "sub": "India made 191 for 8 and held Sri Lanka to 161 for 7 in their 2,000th men's international match",
+   "dek": "A milestone night at Barabati, and the series wrapped up",
    "body": [
-    "India take on Sri Lanka in the second T20 International at the Barabati Stadium in Cuttack on Thursday, with play due to start at 7 pm IST, according to Cricket Addictor's preview. India lead the three-match series 1-0 after beating Sri Lanka by five wickets in Rajkot on Tuesday, when Axar Patel took a career-best 4-26 and the hosts finished the chase in 16.3 overs.",
-    "India hold a dominant head-to-head record against Sri Lanka in the format, with 39 wins to nine. The preview notes that sides batting first have generally scored better at Barabati across the last five T20s there. The match will be shown on the Star Sports Network and streamed on JioHotstar. A win would give India the series with a game to spare."
+    "India beat Sri Lanka by 30 runs in the second T20 International at Cuttack's Barabati Stadium on Thursday to take an unassailable 2-0 lead in the three-match series, ANI reported. Opener Ishan Kishan top-scored with 82 off 54 balls, hitting seven fours and two sixes, as India posted 191 for 8, with Tilak Varma adding 30.",
+    "Sri Lanka finished on 161 for 7 despite an unbeaten 50 off 32 balls from Tharindu Ratnayake. Arshdeep Singh and Shivam Dube took two wickets each. The match was India's 2,000th men's international, making them only the third team after England and Australia to reach the mark. The final T20I is on Sunday, December 27, at 7 pm."
    ],
    "points": [
-    "Starts 7 pm IST at Barabati Stadium",
-    "India lead the series 1-0",
-    "Head-to-head: India 39 wins, Sri Lanka 9"
+    "India 191/8; Sri Lanka 161/7",
+    "Kishan 82 off 54 balls",
+    "India's 2,000th men's international"
    ],
-   "source": "Cricket Addictor",
-   "url": "https://cricketaddictor.com/cricket-news/india-national-vs-sri-lanka-national-match-preview-51267/"
+   "source": "Asianet Newsable (ANI)",
+   "url": "https://newsable.asianetnews.com/sports/india-defeats-sri-lanka-by-30-runs-to-clinch-t20i-series-in-cuttack-articleshow-ndng6pr"
   },
   {
-   "id": "sports-santner-mcg",
+   "id": "sports-boxing-day-test",
    "cat": "sports",
-   "title": "Santner Returns",
-   "headline": "Mitchell Santner rejoins New Zealand's squad for the Boxing Day Test as the Kiwis lead Australia 1-0",
-   "sub": "The all-rounder is back from a broken hand; spinner Ajaz Patel leaves the 16-player squad to make room",
-   "dek": "A fit-again all-rounder for the MCG's biggest day",
+   "title": "Boxing Day Beckons",
+   "headline": "Australia take on series leaders New Zealand at the MCG on Boxing Day without Mitchell Starc or Matt Kuhnemann",
+   "sub": "It is New Zealand's first MCG Test in 39 years; Todd Murphy comes in for the injured Kuhnemann",
+   "dek": "A series lead to defend on the game's biggest stage",
    "body": [
-    "Left-arm all-rounder Mitchell Santner has joined New Zealand's squad in Melbourne for the third Test against Australia, which starts at the MCG on December 26, the ICC reported. Santner missed the first two Tests with a broken hand. Spinner Ajaz Patel drops out of the 16-player squad, although he could still be picked in the XI if New Zealand want a frontline spinner.",
-    "New Zealand lead the four-match series 1-0 after a draw in Perth and a 77-run win in Adelaide, their first Test victory over Australia there in 15 years. That result lifted them to second in the World Test Championship standings, ahead of Australia. Part-timers Rachin Ravindra and Glenn Phillips have handled most of the spin so far."
+    "The third Test between Australia and New Zealand starts at the MCG on December 26, with play from 10:30 am local time, cricket.com.au's preview said. New Zealand lead the four-match series 1-0 after a draw and a 77-run win in Adelaide. Australia will be without Mitchell Starc and spinner Matt Kuhnemann, both with hamstring injuries, and Todd Murphy has been called in for Kuhnemann.",
+    "Mitchell Santner is expected to return for New Zealand after a broken hand. It is the visitors' first Test at the MCG in 39 years, and they have never won there. Steve Smith needs 69 runs to pass Ricky Ponting as the second-highest Test run-scorer at the ground, behind Don Bradman. The fourth Test is in Sydney from January 4."
    ],
    "points": [
-    "Third Test at the MCG, December 26-30",
-    "Ajaz Patel leaves the 16-player squad",
-    "Fourth Test in Sydney from January 4"
+    "First ball 10:30 am AEDT (5 am IST)",
+    "New Zealand lead the series 1-0",
+    "Smith 69 runs from passing Ponting at the MCG"
    ],
-   "source": "ICC",
-   "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/new-zealand-add-key-all-rounder-to-squad-for-boxing-day-test"
+   "source": "cricket.com.au",
+   "url": "https://www.cricket.com.au/news/4627469/australia-v-new-zealand-third-test-match-preview-guide-ayntkg-melbourne-boxing-day-mcg-broadcast-details-how-to-watch-team-news-session-start-times-2026"
   },
   {
-   "id": "sports-anti-doping-bill",
+   "id": "sports-badminton-nationals",
    "cat": "sports",
-   "title": "Tougher on Doping",
-   "headline": "Rajya Sabha passes National Anti-Doping (Amendment) Bill to add penalties and match the revised world code",
-   "sub": "A new Chapter 6A brings penal provisions into India's anti-doping law, which now goes in step with WADA rules",
-   "dek": "Rules for clean sport get a firmer legal spine",
+   "title": "Kharb and Negi Reign",
+   "headline": "Anmol Kharb and Dhruv Negi win the singles titles at the 88th Senior National Badminton Championships",
+   "sub": "Second seed Kharb beat top seed Ashmita Chaliha 15-6, 15-9; sixth seed Negi beat Tankara Talasila",
+   "dek": "An upset in the women's final caps six days of play",
    "body": [
-    "The Rajya Sabha on Wednesday night passed the National Anti-Doping (Amendment) Bill, 2026, ETV Bharat reported. The amendment adds penal provisions to India's anti-doping law through a new Chapter 6A and brings the legislation in line with the revised World Anti-Doping Code. The House cleared the bill at around 9:10 pm and was then adjourned until 11 am on December 24.",
-    "The vote came on the third day of Parliament's Winter Session, during a long sitting in which the Upper House also took up the Appropriation (No. 4) Bill, which authorises about ₹1.10 lakh crore in additional spending for 2026-27. The live report did not give a vote count for the anti-doping bill."
+    "Anmol Kharb won the women's singles title at the 88th Senior National Badminton Championships at the Kalinga Stadium on Thursday, The Bridge reported, beating top seed Ashmita Chaliha 15-6, 15-9 as the second seed. In the men's final, sixth seed Dhruv Negi defeated junior national champion Tankara Gnana Dattu Talasila 15-8, 15-6. The event ran from December 19 to 24.",
+    "Diya Bheemaiah B. and Angel Punera took the women's doubles, beating Baruni Parshwal and Jiya Rawat 15-9, 15-6, after ousting the top seeds in the semi-finals. Seventh seeds Divyansh Rawat and Dianka Waldia won the mixed doubles in three games, and Bhargav Ram Arigela and Viswa Tej Gobburu claimed the men's doubles 15-12, 15-11."
    ],
    "points": [
-    "New Chapter 6A adds penal provisions",
-    "Aligns with the revised World Anti-Doping Code",
-    "Rajya Sabha adjourned to 11 am on December 24"
+    "Kharb beat Chaliha 15-6, 15-9",
+    "Negi beat Talasila 15-8, 15-6",
+    "Event ran December 19-24"
    ],
-   "source": "ETV Bharat",
-   "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-2026-live-updates-december-23-lok-sabha-rajya-sabha-india-us-trade-deal-nct-bill-fcra-bill-corporate-laws-amendment-bill-narendra-modi-rahul-gandhi-kiren-rijiju-enn26122300507"
+   "source": "The Bridge",
+   "url": "https://thebridge.in/badminton/national-cships-anmol-kharb-dhruv-negi-singles-titles-58776"
   },
   {
-   "id": "culture-eastwood-dies",
+   "id": "culture-avengers-400-crore",
    "cat": "culture",
-   "title": "Farewell, Clint",
-   "headline": "Clint Eastwood, Oscar-winning actor and director of Unforgiven and Million Dollar Baby, dies at 96",
-   "sub": "He died peacefully of natural causes at his ranch in Carmel, California, a family spokesperson said",
-   "dek": "Seven decades, two Best Pictures and a face the world knew",
+   "title": "Doomsday's Big Week",
+   "headline": "Avengers: Doomsday becomes the fastest Hollywood film to enter India's ₹400 crore net club, in seven days",
+   "sub": "Its first week totals ₹415.6 crore net, already past Avengers: Endgame's figure in India",
+   "dek": "Marvel's heroes rewrite the Indian box office in a week",
    "body": [
-    "Clint Eastwood died on Tuesday at the age of 96, peacefully and of natural causes, at his ranch in Carmel, California, family spokesperson Susie Arons said, Al Jazeera reported. Across a seven-decade career he appeared in more than 100 films, rising to stardom in 1960s westerns such as A Fistful of Dollars and later playing police inspector Harry Callahan in Dirty Harry.",
-    "He directed more than 30 feature films, starting with Play Misty for Me in 1971, and won four Academy Awards for producing and directing Unforgiven and Million Dollar Baby, both Best Picture winners. He was also elected mayor of Carmel in 1986. Arnold Schwarzenegger and Steven Spielberg were among those who paid tribute."
+    "Avengers: Doomsday collected ₹19.25 crore net in India on its seventh day, taking its first-week total to ₹415.6 crore net, or about ₹490.41 crore gross, Koimoi reported on Thursday. That makes it the fastest Hollywood release to cross ₹400 crore net in the country; Spider-Man: Brand New Day, the first to get there, took 11 days.",
+    "The day-seven figure was about 5.4% lower than day six's ₹20.35 crore. The film has already overtaken the ₹373.22 crore listed for Avengers: Endgame and sits second among Hollywood releases in India, behind Spider-Man: Brand New Day at ₹503.43 crore, a mark Koimoi expects it to pass."
    ],
    "points": [
-    "Born May 31, 1930, in San Francisco",
-    "Four Oscars and seven other nominations",
-    "Directed more than 30 feature films"
+    "Day 7: ₹19.25 crore net",
+    "Week one: ₹415.6 crore net",
+    "Top Hollywood grosser: Brand New Day, ₹503.43 crore"
    ],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96"
+   "source": "Koimoi",
+   "url": "https://www.koimoi.com/box-office/avengers-doomsday-india-box-office-day-7-becomes-fastest-hollywood-film-to-enter-400-crore-net-club/"
+  },
+  {
+   "id": "culture-pope-christmas-eve",
+   "cat": "culture",
+   "title": "Night at St Peter's",
+   "headline": "Pope Leo XIV tells Christmas Eve Mass that with Jesus' birth no one is left alone to face life's struggles",
+   "sub": "At St Peter's Basilica he urged humility and charity, as crowds outside followed on big screens",
+   "dek": "A homily of companionship for a weary world",
+   "body": [
+    "Pope Leo XIV celebrated the night Mass of Christmas Eve in St Peter's Basilica, telling worshippers that Jesus' birth means no one faces life's struggles alone, because God came to walk beside humanity, OSV News reported via The Catholic Sun. He said hope can untangle present difficulties and that love of God, felt within and in others, helps overcome evil.",
+    "He urged believers to approach God humbly, as the shepherds did, and to follow Christ through charity and self-giving, serving people wherever they are wounded. The Mass opened with the traditional Christmas proclamation, and the pope unveiled and kissed a figurine of the infant Jesus as children placed white flowers by the crib. People outside watched on large screens."
+   ],
+   "points": [
+    "Night Mass in St Peter's Basilica",
+    "Children laid white flowers by the crib",
+    "Crowds followed on screens in the square"
+   ],
+   "source": "The Catholic Sun (OSV News)",
+   "url": "https://www.catholicsun.org/2026/12/24/with-jesus-birth-no-one-is-alone-to-face-lifes-struggles-pope-says-on-christmas-eve/"
   }
  ],
  "briefs": [
   {
    "cat": "world",
-   "text": "The US-brokered 48-hour Christmas truce between Russia and Ukraine was due to begin at 2100 GMT on Wednesday.",
-   "url": "https://newswav.com/article/ukraine-russia-war-latest-christmas-ceasefire-begins-after-six-waves-of-rus-A2612_4pY5nj"
+   "text": "Houthis claimed strikes on Saudi refineries in Riyadh and Yanbu; the coalition said it downed a ballistic missile, with no injuries.",
+   "url": "https://thedefensepost.com/2026/12/24/houthis-strikes-saudi-refineries/"
   },
   {
    "cat": "world",
-   "text": "Finnish fighter jets shot down a suspected drone over central Finland; its origin is unknown and wreckage is being sought.",
-   "url": "https://morningstaronline.co.uk/article/world-brief-december-23"
+   "text": "A cross-country US storm left 5,010 flights delayed and 587 cancelled by mid-afternoon on Christmas Eve, FlightAware data showed.",
+   "url": "https://forbes.com/sites/alisondurkee/2026/12/24/christmas-eve-travel-nyc-airports-briefly-issue-ground-stop-as-storm-delays-over-2500-flights"
   },
   {
    "cat": "world",
-   "text": "A large Christmas tree in Beirut's Martyrs' Square was set alight as Hezbollah supporters blocked roads and clashed with police.",
-   "url": "https://morningstaronline.co.uk/article/world-brief-december-23"
+   "text": "France has moved its 2027 presidential election to April 11 and 25 to avoid holding the run-off the day after May Day.",
+   "url": "https://www.euronews.com/2026/12/23/france-reschedules-2027-presidential-election-following-may-day-concerns"
   },
   {
    "cat": "world",
-   "text": "Ecuador's military seized a cocaine shipment off the Galápagos and arrested 13; police valued the drugs at up to $100 million.",
-   "url": "https://morningstaronline.co.uk/article/world-brief-december-23"
-  },
-  {
-   "cat": "business",
-   "text": "The IMF approved about $1.6 billion in new funding for Ukraine but warned that the country's debt remains unsustainable.",
-   "url": "https://newswav.com/article/ukraine-russia-war-latest-christmas-ceasefire-begins-after-six-waves-of-rus-A2612_4pY5nj"
+   "text": "Trump signed the first US farm bill since 2018 at Mar-a-Lago; the 1,370-page law is projected to cost about $1.4 trillion.",
+   "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/"
   },
   {
    "cat": "india",
-   "text": "Delhi's AQI stood at 319, in the very poor band, on Wednesday morning, with Sonia Vihar, Narela and Wazirpur above 400.",
-   "url": "https://kiosknews.app/article/acd940d95074b44f"
+   "text": "Pakistan's Foreign Office rejected India's statement on its airstrikes in Afghanistan, calling it misleading and unwarranted.",
+   "url": "https://www.radio.gov.pk/24-12-2026/pakistan-rejects-indias-statement-on-counterterrorism-operations-in-afghanistan"
   },
   {
-   "cat": "india",
-   "text": "The IAF has inducted the indigenous HTT-40 Ankur basic trainer; the Air Chief said 60% of its components are made in India.",
-   "url": "https://www.nextias.com/ca/headlines-of-the-day/23-12-2026/91558"
-  },
-  {
-   "cat": "science",
-   "text": "A survey counted 510 gharial nests and 9,499 hatchlings along four rivers, flagging sand mining and river diversion as threats.",
-   "url": "https://www.nextias.com/ca/headlines-of-the-day/23-12-2026/91558"
+   "cat": "tech",
+   "text": "Japan plans to bring overseas rentals of computing power from its data centres under export controls, with a bill due in 2027.",
+   "url": "https://nglobenews.com/en/article/japan-meti-cloud-compute-export-controls-ai-military-2026-12-22"
   }
  ]
 }
