@@ -1,381 +1,500 @@
 {
- "date": "2026-12-27",
- "edition": 25,
- "updated": "2026-12-27T05:52:00+05:30",
+ "date": "2026-12-28",
+ "edition": 26,
+ "updated": "2026-12-28T05:51:00+05:30",
  "stories": [
   {
-   "id": "india-kashmir-avalanches",
-   "cat": "india",
-   "title": "Buried in Gurez",
-   "headline": "Avalanches in Kashmir's Gurez and on the Zojila axis kill at least five as heavy snow grounds Srinagar flights",
-   "sub": "Seven are missing; the Jammu-Srinagar highway stayed shut a second day, stranding some 1,000 heavy vehicles",
-   "dek": "The heaviest snow since 2021 turns deadly in the high valleys",
-   "body": [
-    "At least five people were killed and seven went missing after several avalanches struck mountainous Kashmir on Saturday, the Daily Excelsior reported. In Angaikote village in Gurez, Bandipora district, three people died, including a five-year-old boy, and a five-year-old girl is missing. In Badugam, Tulail, six people were trapped under snow; one was rescued and five were believed to be still buried.",
-    "On the Zojila axis near Drass, avalanches buried vehicles, and police evacuated 63 people and recovered one body. All Srinagar flights were cancelled on Saturday, and Sunday's morning flights were scrapped until 11 am. The IMD has a red alert for both divisions, with conditions expected to improve from December 29, after what the paper called the heaviest snowfall since 2021."
-   ],
-   "points": [
-    "At least 5 dead, 7 missing",
-    "All Srinagar flights cancelled Saturday",
-    "Red alert; easing expected from Dec 29"
-   ],
-   "source": "Daily Excelsior",
-   "url": "https://www.dailyexcelsior.com/heavy-snowfall-in-kashmir-triggers-avalanches-5-killed-several-trapped"
-  },
-  {
-   "id": "world-kyiv-after-truce",
+   "id": "world-hasina-benapole",
    "cat": "world",
-   "title": "Morning After Truce",
-   "headline": "Russian missiles and drones kill one and injure 13 in Kyiv as the 48-hour Christmas ceasefire ends",
-   "sub": "The Kremlin rejected Zelensky's proposal to extend the pause to January 8 as both sides alleged violations",
-   "dek": "The strikes return, along with the argument over who broke the pause",
+   "title": "The Road to Benapole",
+   "headline": "Sheikh Hasina plans to cross into Bangladesh by road at Benapole today as Dhaka warns of immediate arrest",
+   "sub": "The Awami League urged supporters to gather in Jashore; Hasina faces a death sentence passed in absentia",
+   "dek": "A homecoming by road, met by a promise of handcuffs",
    "body": [
-    "One person was killed and 13 were injured in Kyiv when Russian missile and drone strikes began shortly after the 48-hour Christmas ceasefire expired, ABC News reported on Saturday. The overnight attack cut power to parts of the capital and to users in the Volyn, Zhytomyr and Zaporizhzhia regions. Ukraine's air force said Russia launched ballistic missiles and 73 drones, of which 56 were downed.",
-    "Russia's defence ministry accused Ukraine of 3,210 ceasefire violations in the previous 24 hours, while Ukraine's General Staff counted 7,383 Russian breaches since the pause began. The Kremlin turned down President Zelensky's proposal to extend the truce through January 8, and Putin said Moscow had received no proposal beyond three two-day pauses. Two more short ceasefires are planned around New Year and Orthodox Christmas."
+    "Sheikh Hasina, 79, plans to re-enter Bangladesh on Monday through the Benapole crossing from India, where she has lived since 2024, Al Jazeera reported. Her Awami League urged supporters to gather in Jashore and argues that every citizen has a right to return home. A Dhaka tribunal convicted her in absentia in 2025 of crimes against humanity over the 2024 protest crackdown, and two counts carry the death penalty.",
+    "Chief prosecutor Aminul Islam warned on Sunday that she would be arrested immediately if she returns, and state minister Humaiun Kobir said she could come back only through extradition. Hasina rejects the tribunal as illegitimate. Authorities built a sandbag wall on the road to the crossing, and police and rights groups say at least 26 people have been killed in clashes since November."
    ],
    "points": [
-    "1 killed, 13 injured in Kyiv",
-    "56 of 73 drones downed",
-    "Extension to January 8 rejected"
-   ],
-   "source": "ABC News (Australia)",
-   "url": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256"
-  },
-  {
-   "id": "world-hasina-return-plan",
-   "cat": "world",
-   "title": "Plans on the Border",
-   "headline": "Hasina's return plan shifts again as Awami League leaders skip booked flights from Kolkata to Dhaka",
-   "sub": "Party leaders were discussing a bus trip to the Petrapole-Benapole crossing on Monday; Dhaka calls it a ploy",
-   "dek": "A homecoming announced many times, and still not settled",
-   "body": [
-    "Sheikh Hasina's planned return to Bangladesh remained uncertain on Saturday, News Karnataka reported, drawing on PTI, AFP and Prothom Alo. About 140 Awami League leaders had booked IndiGo flights from Kolkata to Dhaka for December 25 to 27, but two Kolkata-based leaders told Prothom Alo the air plan had been dropped and a bus trip to the Petrapole-Benapole border on Monday was under discussion.",
-    "On Friday, 15 of 177 booked passengers did not board, Prothom Alo reported. Bangladesh's High Commission in New Delhi called the bookings a publicity stunt, saying most leaders lacked valid passports or travel documents, and junior foreign minister Humaiun Kobir called the plan a ploy to incite violence. Hasina has lived in India since leaving Dhaka in August 2024."
-   ],
-   "points": [
-    "Air plan reportedly dropped",
-    "Bus to Petrapole-Benapole discussed",
-    "Dhaka calls bookings a publicity stunt"
-   ],
-   "source": "News Karnataka",
-   "url": "https://newskarnataka.com/world/hasina-return-mystery-deepens-as-leaders-skip-flight/26122026/"
-  },
-  {
-   "id": "world-serbia-blasts-trump",
-   "cat": "world",
-   "title": "Questions Over Barič",
-   "headline": "Trump questions suspected Russian sabotage behind the Serbian explosives-factory blasts that killed 20",
-   "sub": "Western sources told AP that the GRU is suspected; Moscow says the claims aim to split it from Belgrade",
-   "dek": "A preliminary intelligence finding meets a sceptical president",
-   "body": [
-    "President Trump on Thursday questioned whether Russia was behind the December 12 blasts at the Prva Iskra Barič explosives factory in Serbia, AP reported. Asked about Russian responsibility, he said he would not know, asked why it would be Russia and suggested it may have been an accident, adding that the US would soon make a determination. Serbia's Interior Ministry put the death toll at 20, with more than 1,700 injured.",
-    "A Western government official and another person familiar with the matter told AP that Russia's GRU military intelligence is suspected of directing the attack using drones, though both called the findings preliminary. Russia dismissed the suggestion as an attempt to drive a wedge between Moscow and Belgrade. Serbian officials have not ruled out sabotage. The factory was a rare European producer of TNT."
-   ],
-   "points": [
-    "Blasts on December 12; 20 dead",
-    "More than 1,700 injured",
-    "GRU suspected; findings preliminary"
-   ],
-   "source": "AP via Prescott eNews",
-   "url": "https://prescottenews.com/2026/12/25/trump-questions-suspected-russian-sabotage-behind-serbia-blasts-associated-press/"
-  },
-  {
-   "id": "world-gaza-strikes",
-   "cat": "world",
-   "title": "Beyond the Yellow Line",
-   "headline": "Israeli attacks kill at least four Palestinians in Gaza as near-daily strikes continue despite the ceasefire",
-   "sub": "Gaza's deputy health minister also set out the war's toll on women, including 28,560 widows",
-   "dek": "A truce on paper, and casualty counts that keep rising",
-   "body": [
-    "Israeli attacks killed at least four Palestinians in Gaza on Saturday, Al Jazeera reported, citing health officials. Two were killed west of Beit Lahiya in the north, where a girl was wounded by gunfire, and al-Shifa Medical Complex reported two killed in a drone strike on Shati refugee camp. Israel's military said troops killed two people it called terrorists who crossed the yellow line and approached them.",
-    "Since the October 2025 ceasefire, Israeli attacks have killed at least 1,833 people and wounded 6,637, according to the outlet, and the Health Ministry's wartime toll stands at 74,982 killed. Deputy health minister Maher Shamia said more than 38,000 women and girls have been killed, 28,560 women widowed, and female-headed households have risen from 12 to 23 percent."
-   ],
-   "points": [
-    "At least 4 killed on Saturday",
-    "1,833 killed since the ceasefire",
-    "74,982 killed in the war, ministry says"
+    "Planned crossing: Monday, via Benapole",
+    "Dhaka warns of immediate arrest",
+    "At least 26 killed in clashes since November"
    ],
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl"
+   "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence"
   },
   {
-   "id": "india-chinakuri-toll",
+   "id": "world-hezbollah-chief",
+   "cat": "world",
+   "title": "Strike Near Beirut",
+   "headline": "Israeli strike near Beirut kills Hezbollah's military chief of staff, the group confirms",
+   "sub": "Israel said Mohammad Ali Sharaf, or Abu Issa, posed an immediate threat; Hezbollah held his funeral Sunday",
+   "dek": "The third head of Hezbollah's military wing targeted in the war",
+   "body": [
+    "An Israeli strike on an apartment building in Dohet al-Hoss, south of Beirut, on Saturday killed Hezbollah's military chief of staff, Mohammad Ali Sharaf, also known as Hajj Abu Issa, Al Jazeera reported. Hezbollah confirmed his death on Sunday and held a public funeral in southern Lebanon. Israel's military said it struck him at a hideout in the Mount Lebanon area to remove an immediate threat.",
+    "An Israeli official described him as central to Hezbollah's efforts to rebuild its military strength. He took the post about a year ago, after an Israeli strike killed his predecessor, Haytham Ali Tabatabai. Israeli strikes have continued despite an April truce and a June US-brokered framework linking Israeli withdrawal to Hezbollah's disarmament, which Hezbollah leader Naim Qassem has rejected."
+   ],
+   "points": [
+    "Strike on Saturday in Dohet al-Hoss",
+    "Hezbollah confirmed his death Sunday",
+    "Third military chief targeted in the war"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
+  },
+  {
+   "id": "world-ukraine-new-year-warning",
+   "cat": "world",
+   "title": "Cold Nights in Kyiv",
+   "headline": "Zelensky warns of a massive Russian strike before New Year as 3,000 Kyiv apartment blocks lose heating",
+   "sub": "At least three were killed after the truce ended, as both sides traded thousands of violation claims",
+   "dek": "A second short pause is due, and a warning arrives first",
+   "body": [
+    "President Volodymyr Zelensky said in his nightly address on Saturday that Ukrainian intelligence had clear information Russia could launch a massive strike a few days before New Year, AFP reported via Malay Mail. Russia fired 11 ballistic missiles, some of them North Korean, and dozens of drones after the Christmas ceasefire ended, and at least 3,000 apartment blocks in Kyiv were left without heating.",
+    "At least three people were killed across Ukraine, including one in Zaporizhzhia, and Mayor Vitali Klitschko said 14 were wounded in the capital, four seriously. Ukraine accused Russia of more than 7,380 truce violations, while Russia accused Kyiv of 5,924. The pause was the first of three US-brokered two-day truces; the next two are set for New Year's Eve and Orthodox Christmas."
+   ],
+   "points": [
+    "11 ballistic missiles fired",
+    "3,000 Kyiv blocks without heating",
+    "Next truces: New Year, Orthodox Christmas"
+   ],
+   "source": "AFP via Malay Mail",
+   "url": "https://www.malaymail.com/news/world/2026/12/27/zelensky-warns-of-massive-new-year-attacks-as-russia-renews-assault-on-ukraine/248604"
+  },
+  {
+   "id": "world-cameroon-stampede",
+   "cat": "world",
+   "title": "Crush at Ngoa-Ekelle",
+   "headline": "Stampede outside a Yaoundé stadium before a Tiakola concert kills at least 21 people in Cameroon",
+   "sub": "Thirty-one were injured, and the French rapper's team cancelled the rest of his African tour",
+   "dek": "A night of music that ended at the stadium gates",
+   "body": [
+    "At least 21 people died in a stampede late on Saturday as thousands of fans headed to Ngoa-Ekelle Military Stadium in Yaoundé for a concert by French rapper Tiakola, AP reported. Cameroon's Prime Minister's Office said 31 people were injured, none of them in danger, and they are being discharged from hospital. State broadcaster CRTV carried the provisional toll on Sunday.",
+    "Minister Paul Atanga Nji said emergency measures were deployed and the government was preparing a statement on the circumstances; no cause has been confirmed. Tiakola's production company, M3lo World, said the team was deeply shaken and cancelled the rest of the tour. In 2022, a crush at Yaoundé's Olembe Stadium killed at least eight people."
+   ],
+   "points": [
+    "At least 21 dead, 31 injured",
+    "Cause not yet confirmed",
+    "Rest of African tour cancelled"
+   ],
+   "source": "AP via PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/world/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon"
+  },
+  {
+   "id": "world-chad-boko-haram",
+   "cat": "world",
+   "title": "Ambush at Lake Chad",
+   "headline": "Boko Haram attack on a patrol in the Lake Chad region kills 56 Chadian soldiers, the army says",
+   "sub": "The army said 145 soldiers were wounded and more than 200 militants killed, including four senior commanders",
+   "dek": "Among the deadliest attacks Chad's army has suffered",
+   "body": [
+    "Boko Haram fighters stormed a Chadian army patrol in the Lake Chad region on Thursday, killing 56 soldiers and wounding 145, three of them critically, army spokesperson Gen. Chanane Issakha Acheikh said on national television late on Friday, AP reported. He said more than 200 militants were killed, including four senior officers, and that dozens more were wounded.",
+    "The attack ranks among the deadliest against Chad's military; an assault on a base in the same region in October 2024 killed at least 40 soldiers. Lake Chad is shared by Nigeria, Chad, Cameroon and Niger, which formed a joint task force in 2015, though Niger announced last year that it was leaving."
+   ],
+   "points": [
+    "56 soldiers killed, 145 wounded",
+    "Army says 200+ militants killed",
+    "Attack on a patrol on Thursday"
+   ],
+   "source": "AP via CBS News",
+   "url": "https://www.cbsnews.com/news/boko-haram-attack-chad/"
+  },
+  {
+   "id": "india-expressway-crash",
    "cat": "india",
-   "title": "Water Below Chinakuri",
-   "headline": "Chinakuri mine toll put at 42 as pumps begin drawing water from the flooded West Burdwan colliery",
-   "sub": "Thirty-six bodies have been recovered and six remain underwater; an official called survival chances bleak",
-   "dek": "Two weeks on, the slow work of draining a disaster",
+   "title": "Crash Near Bidadi",
+   "headline": "Ten Tirupati pilgrims, including three children, killed as an SUV crashes on the Bengaluru-Mysuru Expressway",
+   "sub": "Police say the Innova hit a median and a concrete structure near Bidadi; a child was seriously injured",
+   "dek": "Three families on their way home from a temple visit",
    "body": [
-    "The death toll from the December 13 explosion at Chinakuri No. 3 Colliery in West Burdwan stands at 42, NationPress reported on Saturday. Thirty-six bodies have been recovered and six remain in the flooded section, while a further 19 miners are listed as missing. A district official said that, with 12 days gone since the blast, the chances of finding survivors are bleak.",
-    "Dewatering was set to begin on December 26 after technical fixes. A 500 GPM centrifugal pump is in place in the shaft, and a heavy-duty submersible pump has started, though teams are still sealing pipeline leaks. Clearing toxic gases to set up fresh air bases is the next challenge. DNA identification is complete for 35 bodies, which have been handed to families."
+    "Ten pilgrims, three men, four women and three children, were killed when the Toyota Innova they were travelling in struck a median and then a concrete structure near Ketaganahalli village in Bidadi, Ramanagara district, at about 1:30 am on Sunday, The Pioneer reported. The vehicle, carrying about 11 people from three Mysuru district families, was returning from the Tirupati temple.",
+    "Police described it as a single-vehicle accident with no other vehicle involved, and some occupants were reportedly thrown out on impact. A case has been registered at Bidadi police station. A child was seriously injured and is in hospital. Deputy Chief Minister D.K. Shivakumar offered condolences and prayed for the child's recovery."
    ],
    "points": [
-    "Toll 42; 36 bodies recovered",
-    "19 miners listed as missing",
-    "DNA identification done for 35"
-   ],
-   "source": "NationPress",
-   "url": "https://www.nationpress.com/national/chinakuri-mine-dewatering-to-begin-42-dead"
-  },
-  {
-   "id": "india-chief-secretaries",
-   "cat": "india",
-   "title": "Centre Meets States",
-   "headline": "PM Modi chairs the sixth National Conference of Chief Secretaries in New Delhi on December 26 and 27",
-   "sub": "Themes include developed states for Viksit Bharat, mining revenue, governance technology and infrastructure",
-   "dek": "Two days on how the states can carry the 2047 goal",
-   "body": [
-    "Prime Minister Narendra Modi is chairing the sixth National Conference of Chief Secretaries in New Delhi on Saturday and Sunday, IANS reported, citing a statement from the Prime Minister's Office. Chief secretaries and senior officials from all states and Union Territories, central ministries and domain experts are taking part, and NITI Aayog was involved in the preparations.",
-    "The four main themes are developed states for Viksit Bharat by 2047, mining for growth and stronger state finances, technology in governance, and faster linear infrastructure projects. Other sessions cover the states' role in free trade agreements, piped natural gas, fertiliser diversion, a second phase of deregulation and identifying 100 items for indigenisation. The first conference was held in Dharamshala in June 2022."
-   ],
-   "points": [
-    "Sixth edition, December 26-27",
-    "Four main themes",
-    "First held in Dharamshala in 2022"
-   ],
-   "source": "IANS via ap7am",
-   "url": "https://www.ap7am.com/en/142244/pm-modi-to-chair-sixth-national-conference-of-chief-secretaries-in-delhi"
-  },
-  {
-   "id": "business-chip-bill-china",
-   "cat": "business",
-   "title": "Chips and Countermoves",
-   "headline": "Trump says he will sign a bill curbing AI chip exports to China as Beijing vows resolute countermeasures",
-   "sub": "Reuters reports China is weighing rare earth curbs, even as the two sides extended their trade truce",
-   "dek": "A truce extended, and a fresh test arriving at the same time",
-   "body": [
-    "President Trump said on Thursday that he would read and then sign a bill tightening US export controls on advanced AI chips and chipmaking equipment to China, Reuters reported. The measure, passed unanimously by both chambers, gives Congress more say over advanced chip exports, requires companies to track chips to prevent smuggling and mandates tighter limits on equipment sales to China by US allies.",
-    "China's Commerce Ministry said Beijing would take resolute countermeasures if the bill becomes law, and Reuters reported that China is considering sweeping rare earth export restrictions. The bill could strain ties with Japan and the Netherlands and hurt sales at AMD, Broadcom and ASML. Separately, the US agreed to extend its trade truce with China by six months."
-   ],
-   "points": [
-    "Passed unanimously by Congress",
-    "China weighs rare earth curbs",
-    "Trade truce extended by six months"
-   ],
-   "source": "Reuters via Onmanorama",
-   "url": "https://www.onmanorama.com/news/world/2026/12/26/us-export-controls-microchip-legislation.html"
-  },
-  {
-   "id": "tech-rajasthan-ransomware",
-   "cat": "tech",
-   "title": "Rajasthan Reboots",
-   "headline": "Rajasthan restores more than 60% of its government digital services after a suspected ransomware attack",
-   "sub": "System logs went to CERT-In; Congress blamed a cyber security budget cut, which the minister rejected",
-   "dek": "A state pulls its websites offline to keep the data safe",
-   "body": [
-    "More than 60% of the Rajasthan government digital services shut down after a suspected ransomware attack on Thursday were running again by Saturday evening, The Pioneer reported. Security staff detected the attempt early and took systems offline as a precaution. Services including e-PDS, RajSSO, RajKaj, Rajasthan Sampark, RGHS and CM Jansunwai are fully operational, and the rest are being restored in phases.",
-    "The state IT department said services were returning to normal amid attacks on Microsoft-based platforms globally. System logs have been shared with CERT-In, and a National Informatics Centre team is checking applications before they go back online. State Congress chief Govind Singh Dotasra blamed a nearly 44% cut in the cyber security budget; minister Jawahar Singh Bedham said the attack was contained without data loss."
-   ],
-   "points": [
-    "60%+ of services restored",
-    "Logs shared with CERT-In",
-    "Government says no data was lost"
+    "10 killed, including 3 children",
+    "Crash at about 1:30 am Sunday",
+    "Police call it a single-vehicle accident"
    ],
    "source": "The Pioneer",
-   "url": "https://dailypioneer.com/india/rajasthan-govts-digital-services-returning-to-normal-after-cyber-threat-officials"
+   "url": "https://dailypioneer.com/india/ten-pilgrims-killed-bengaluru-mysuru-expressway-accident"
   },
   {
-   "id": "science-iss-second-spacewalk",
+   "id": "india-meghalaya-mine",
+   "cat": "india",
+   "title": "Blast at Thangsko",
+   "headline": "Meghalaya mine blast toll rises to 10 as CM Conrad Sangma orders officials to find those responsible",
+   "sub": "Police have formed an SIT; the NDRF says three linked mines were hit and the number trapped is unknown",
+   "dek": "Another illegal pit, and another search in hard terrain",
+   "body": [
+    "The death toll from Thursday's explosion at an illegal rat-hole coal mine near Thangsko in East Jaintia Hills has risen to ten, Siasat reported. The ten dead identified so far were workers from Assam: five from Darrang, three from Dhubri and two from South Salmara-Mankachar. Officials are still working out how many people were at the site.",
+    "On Sunday, Chief Minister Conrad K. Sangma directed officials to identify those responsible, and police have set up a Special Investigation Team. The NDRF said three more interconnected mines were affected, and rugged terrain, poor roads and no mobile network are slowing the search. Assam Chief Minister Himanta Biswa Sarma asked for adequate compensation for the families."
+   ],
+   "points": [
+    "Toll rises to 10",
+    "SIT formed to investigate",
+    "Three linked mines affected"
+   ],
+   "source": "Siasat",
+   "url": "https://www.siasat.com/meghalaya-mine-blast-toll-hits-10-cm-wants-culprits-booked-3609158/"
+  },
+  {
+   "id": "india-shami-rld",
+   "cat": "india",
+   "title": "Shami Takes Guard",
+   "headline": "Cricketer Mohammed Shami joins Jayant Chaudhary's RLD and is named its national general secretary",
+   "sub": "He joined at his village in Amroha district; the party has not said where he might contest in 2027",
+   "dek": "A fast bowler steps into Uttar Pradesh politics",
+   "body": [
+    "India pacer Mohammed Shami joined the Rashtriya Lok Dal on Sunday at his native village, Sahaspur Alinagar, in Uttar Pradesh's Amroha district, Siasat reported. RLD chief and Union minister Jayant Chaudhary, who was marking his 48th birthday at Shami's farm, named him the party's national general secretary. Shami said he would work under Chaudhary's guidance.",
+    "Chaudhary said Shami could guide young people and would decide his course depending on circumstances, declining to say whether he would contest from Amroha or Meerut since the 2027 Assembly polls have not been announced. The RLD is an ally of the BJP. Shami attended a Narendra Modi rally in Hapur on Wednesday and applied on Friday to move his voter registration to Amroha."
+   ],
+   "points": [
+    "Joined the RLD on Sunday",
+    "Named national general secretary",
+    "UP Assembly polls due in 2027"
+   ],
+   "source": "Siasat",
+   "url": "https://www.siasat.com/shami-joins-rld-made-national-general-secy-ahead-of-up-polls-3609234/"
+  },
+  {
+   "id": "india-kashmir-record-snow",
+   "cat": "india",
+   "title": "A Record December",
+   "headline": "Ten dead in Kashmir since Saturday as record December rain and snow keep the highway and airport shut",
+   "sub": "Qazigund logged 126.6 mm, its wettest December day; trains are now the Valley's only link to the rest of India",
+   "dek": "Rail lines carry the Valley while roads and runways stay shut",
+   "body": [
+    "Ten people have died in Kashmir since Saturday in weather-related incidents, officials said on Sunday, according to Kashmir Reader. A 62-year-old woman in Bandipora was struck by snow falling from a roof, and a woman in Ganderbal died when her house collapsed. Six people remain missing after an avalanche. Srinagar, Qazigund and Kokernag recorded their highest single-day December rainfall on Saturday.",
+    "Qazigund's 126.6 mm broke a record set a day earlier, and parts of Srinagar got nearly a foot of snow, the most in over a decade. All Srinagar flights were cancelled on Sunday, the 250-km Jammu-Srinagar highway stayed shut for a third day, and special trains are moving stranded tourists. The MeT department forecast more rain and snow."
+   ],
+   "points": [
+    "10 dead since Saturday",
+    "Qazigund: 126.6 mm in a day",
+    "Highway shut for a third day"
+   ],
+   "source": "Kashmir Reader",
+   "url": "https://kashmirreader.com/2026/12/28/record-december-snowfall-leaves-kashmir-reeling/"
+  },
+  {
+   "id": "business-markets-week",
+   "cat": "business",
+   "title": "Expiry Week Ahead",
+   "headline": "Sensex and Nifty enter the year's last week after a 1.7% weekly fall as foreign investors stay net sellers",
+   "sub": "November industrial output on Monday, monthly expiries and the Fed's minutes are the week's main triggers",
+   "dek": "The year ends with a test of nerves on Dalal Street",
+   "body": [
+    "India's benchmark indices ended last week lower, with the Nifty 50 at 25,280 and the Sensex at 82,179, each down 1.7%, according to Upstox. Foreign investors have sold ₹4,664 crore of shares in the cash market so far in December, while domestic institutions have bought a net ₹38,163 crore, cushioning the fall.",
+    "Monday brings India's November industrial production data, after October output grew 13.2% from a year earlier. The Nifty's monthly derivatives expiry falls on Tuesday and the Sensex's on Thursday, and minutes of the US Federal Reserve's December 8-9 meeting are due on Wednesday. Indian markets trade on January 1, when US markets are closed."
+   ],
+   "points": [
+    "Nifty 25,280; Sensex 82,179",
+    "FIIs sold ₹4,664 crore in December",
+    "IIP data due Monday"
+   ],
+   "source": "Upstox",
+   "url": "https://upstox.com/news/market-news/trading/week-ahead-nifty-50-monthly-expiry-auto-sales-us-fed-minutes-and-fi-is-activity-among-key-market-triggers-to-watch/article-205643/"
+  },
+  {
+   "id": "business-chip-law",
+   "cat": "business",
+   "title": "Unsigned, Still Law",
+   "headline": "Trump says he won't sign the AI chip export bill but will let it become law, calling it bad for China ties",
+   "sub": "The measure bans Nvidia Blackwell sales to China and requires chip location checks; it takes effect January 1",
+   "dek": "Objections on record, and the bill goes through anyway",
+   "body": [
+    "President Trump said on Sunday that he would not sign the Export Controls Modernization Act of 2026 but would allow it to become law without his signature, PBS NewsHour reported. He called the bill unnecessary and harmful to relations with China, blamed it for Beijing dropping a pledge to buy US farm goods such as wheat and soybeans, and said existing law already gives him the powers he needs.",
+    "Passed unanimously by Congress, the law bans sales of Nvidia's advanced Blackwell chips to China, requires location verification or other anti-diversion safeguards on exported chips, raises penalties and makes the administration notify Congress of certain approvals. It takes effect on January 1. China has warned of retaliation, while Senators Elizabeth Warren and Tim Scott praised the measure."
+   ],
+   "points": [
+    "Becomes law without a signature",
+    "Blackwell sales to China banned",
+    "Takes effect January 1"
+   ],
+   "source": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+  },
+  {
+   "id": "business-china-profits",
+   "cat": "business",
+   "title": "Profits Slow in China",
+   "headline": "China's industrial profits rise 14.8% in January-November, with November alone up 4.9%",
+   "sub": "Electronics profits roughly doubled and high-tech manufacturing rose 51.3%, while utilities fell 17.6%",
+   "dek": "New industries carry the gains as utilities slide",
+   "body": [
+    "Profits at China's major industrial firms rose 14.8% year on year from January to November, according to National Bureau of Statistics data reported by state broadcaster CGTN on Sunday. Profits in November alone grew 4.9%. Mining profits climbed 38.3% and manufacturing 16.4%, while electricity, heat, gas and water suppliers saw a 17.6% decline.",
+    "Electronics profits roughly doubled over the period, high-tech manufacturing rose 51.3% and equipment manufacturing 18.8%. Non-ferrous metal mining and smelting together added 4.1 percentage points to overall growth, which CGTN linked to demand from new energy and AI. Costs per 100 yuan of revenue fell to 85.08 yuan, and the operating margin rose to 5.68%."
+   ],
+   "points": [
+    "Jan-Nov profits up 14.8%",
+    "November alone up 4.9%",
+    "High-tech manufacturing up 51.3%"
+   ],
+   "source": "CGTN",
+   "url": "https://news.cgtn.com/news/2026-12-27/China-s-industrial-profits-rise-14-8-year-on-year--1Td5PoZE0ec/p.html"
+  },
+  {
+   "id": "tech-sk-hynix-hbm4e",
+   "cat": "tech",
+   "title": "Memory Race Heats Up",
+   "headline": "SK hynix starts mass production of HBM4E memory ahead of schedule, claiming an industry first",
+   "sub": "The 8-layer, 32GB chips run at 16Gbps per pin; Samsung plans HBM4E output in the first half of 2027",
+   "dek": "The AI boom's memory race enters its next lap",
+   "body": [
+    "SK hynix said on Sunday it has begun mass-producing HBM4E, the next generation of the high-bandwidth memory used in AI accelerators, ahead of schedule, Yonhap reported via The Korea Herald. The company described it as the industry's first HBM4E in mass production. The eight-layer stacks hold 32 GB, move data at 16 Gbps or more per pin and are at least 20% more power-efficient than HBM4.",
+    "The early start lets SK hynix ship production-grade units to multiple global customers for qualification, though none were named. Rival Samsung was first to mass-produce and supply HBM4, in February, sent 12-layer HBM4E samples to customers in May and said in October that it plans HBM4E mass production in the first half of 2027."
+   ],
+   "points": [
+    "8-layer, 32 GB stacks",
+    "At least 20% more efficient than HBM4",
+    "Samsung targets H1 2027"
+   ],
+   "source": "Yonhap via The Korea Herald",
+   "url": "https://www.koreaherald.com/article/10980844"
+  },
+  {
+   "id": "tech-china-payment-hacks",
+   "cat": "tech",
+   "title": "Breach at the Ledger",
+   "headline": "Hackers hit more than 50 Chinese payment firms through ERP flaws to issue fraudulent transfers, Caixin reports",
+   "sub": "Attackers tampered with bank links in Kingdee and Yonyou systems; one firm lost several million yuan",
+   "dek": "Office software turned into a back door to the bank",
+   "body": [
+    "More than 50 Chinese payment companies were hit by cyberattacks, with the latest wave on the evening of December 24, Security Affairs reported, citing Caixin. Attackers exploited weaknesses in enterprise resource planning and office automation systems to get into corporate networks, then altered code and manipulated bank-enterprise direct-connection interfaces to send fraudulent fund transfers.",
+    "Affected firms reportedly used ERP software from Kingdee and Yonyou, and an industry source told Caixin one company lost several million yuan. In at least one case, attackers broke into a fourth-party service provider's interface. Kingdee advised customers to add secondary approval for online banking, whitelist beneficiaries, set transaction limits and consider pausing direct-connection payments."
+   ],
+   "points": [
+    "50+ payment firms hit",
+    "Latest wave on December 24",
+    "One firm lost several million yuan"
+   ],
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html"
+  },
+  {
+   "id": "science-iss-pump-installed",
    "cat": "science",
-   "title": "Back Out the Hatch",
-   "headline": "Kutryk and Menon set out on a second spacewalk on Sunday to finish replacing the space station's failed pump",
-   "sub": "They will try to free the last fluid lines and fit a spare module; NASA says a third outing is possible",
-   "dek": "Unfinished work from Christmas Eve, picked up again",
+   "title": "New Pump in Place",
+   "headline": "Spacewalkers install a new cooling pump on the space station, leaving its fluid lines for a third outing",
+   "sub": "Anil Menon and Joshua Kutryk freed a stuck clamp and bolted in the spare during a six-hour spacewalk",
+   "dek": "The stubborn clamp gives way on the second try",
    "body": [
-    "Canadian astronaut Joshua Kutryk and NASA's Anil Menon are due to make a second spacewalk outside the International Space Station on Sunday, starting at 7:30 am, NASA said, according to AFP. Designated US spacewalk 103, it was first planned for Saturday but was rescheduled after Thursday's outing, and it will be streamed live on NASA.gov.",
-    "The pair aim to finish detaching the failed pump module's fluid lines, move it to temporary stowage, install a spare and reconnect its fluid lines and electrical cables. On Christmas Eve, a balky clamp stopped them removing one line. NASA said a third spacewalk would be scheduled if needed. The seven crew members are safe, and a second cooling loop is working normally."
+    "NASA's Anil Menon and Canadian astronaut Joshua Kutryk spent about six hours outside the International Space Station on Sunday, Spaceflight Now reported. They removed the stuck clamp's handle and screws, disconnected all four ammonia lines from the failed pump, stowed it on the robotic arm's platform and bolted the spare onto the P1 truss, making five electrical connections.",
+    "The new pump passed a brief start-up test after the hatch closed. Its four fluid lines still need connecting and thermal covers fitting, work planned for a third spacewalk that NASA's commentator said could come as soon as Tuesday. A jumper box kept ammonia flowing during the swap, though controllers noticed an unexpected pressure change while it was connected."
    ],
    "points": [
-    "US spacewalk 103 on Sunday",
-    "Goal: install a spare pump module",
-    "Third outing possible if needed"
+    "About six hours outside",
+    "Spare pump bolted to P1 truss",
+    "Third spacewalk as soon as Tuesday"
    ],
-   "source": "AFP via Free Malaysia Today",
-   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/26/astronauts-to-take-second-spacewalk-to-replace-iss-cooling-pump"
+   "source": "Spaceflight Now",
+   "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/"
   },
   {
-   "id": "science-greenland-whales",
+   "id": "science-record-quasar",
    "cat": "science",
-   "title": "Whales Head North",
-   "headline": "About 16,000 baleen whales now feed off East Greenland as warming waters draw their prey north, study finds",
-   "sub": "Aerial surveys in summer 2024 counted humpback, fin and minke whales as far north as 70 degrees north",
-   "dek": "A new Arctic feast, and questions for the species already there",
+   "title": "Light From the Dawn",
+   "headline": "Astronomers confirm the most distant quasar yet, seen about 630 million years after the Big Bang",
+   "sub": "J1504+6252, at redshift 8.13, hosts a black hole of about 360 million suns, posing a puzzle on early growth",
+   "dek": "A giant that grew up very fast, or started out big",
    "body": [
-    "Rising ocean temperatures and shrinking sea ice have turned East Greenland's coastal waters into a feeding ground for thousands of baleen whales, ScienceDaily reported. A study in Frontiers in Marine Science, led by Mads Peter Heide-Jørgensen of the Greenland Institute of Natural Resources, estimates about 16,000 whales there in summer 2024: at least 4,000 humpbacks, 6,000 fin whales and 6,000 minke whales.",
-    "The whales appear to be following capelin north into the Greenland Sea, reaching as far as 70°N. The team combined aerial surveys from 2015 and 2024, accounts from Inuit hunters, sighting records dating back to 1987 and satellite tags on 15 whales. Sea surface temperatures east of Greenland have risen about 2°C since the 1990s, and the shift may displace ice-associated species such as narwhals."
+    "An international team led by Julien Wolf of the Max Planck Institute for Astronomy has confirmed the most distant quasar observed so far, ScienceDaily reported. Formally J1504+6252 and nicknamed Dún Aonghasa, it is seen about 630 million years after the Big Bang, at redshift 8.13, some 40 million years earlier than the previous record holder.",
+    "First identified in the Euclid Wide Survey and confirmed with the James Webb Space Telescope, it is the first known quasar beyond redshift 8. Its black hole, about 360 million times the Sun's mass, is feeding well below its theoretical maximum, so the authors infer that it grew much faster earlier or began very massive."
    ],
    "points": [
-    "About 16,000 whales in summer 2024",
-    "Waters about 2°C warmer since the 1990s",
-    "Narwhals may be displaced"
+    "Redshift 8.13",
+    "Seen 630 million years after the Big Bang",
+    "Black hole of ~360 million suns"
    ],
    "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm"
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm"
   },
   {
-   "id": "health-semaglutide-cycling",
+   "id": "health-lung-blood-test",
    "cat": "health",
-   "title": "Stop, Start, Regain",
-   "headline": "Repeatedly stopping and restarting semaglutide made it less effective in overweight mice, a Penn study finds",
-   "sub": "Mice on an on-off schedule regained mostly fat and ended about 20% heavier than those dosed continuously",
-   "dek": "A mouse study raises a question that human trials must answer",
+   "title": "A $60 Blood Test",
+   "headline": "A $60 blood test spotted stage 2-4 lung cancer with 93% sensitivity in a small Tel Aviv University study",
+   "sub": "The test reads tumour signatures in cell-free DNA on a chip, without sequencing; larger studies are needed",
+   "dek": "An early result that still needs bigger trials",
    "body": [
-    "Researchers at the University of Pennsylvania's Perelman School of Medicine, led by Thomas H. Leung, gave overweight mice semaglutide, the active ingredient in Ozempic and Wegovy, for four months, ScienceDaily reported. One group was treated continuously, while another went through three cycles of two weeks on and two weeks off before two months of uninterrupted treatment.",
-    "Both groups first lost similar amounts of weight, but the intermittent group regained quickly off the drug and never returned to its earlier low. After 62 straight days of treatment it still weighed about 20% more, and the regained weight was almost all fat. The study, in JCI Insight, was in mice only, so the results may not apply to people and are not dosing advice."
+    "Researchers led by Prof. Yuval Ebenstein at Tel Aviv University, working with JaxBio Technologies and two Israeli hospitals, developed a blood test that reads lung cancer signatures in cell-free DNA, ScienceDaily reported. The DNA is tagged with a fluorescent marker, bound to a chip and read by an optical scanner, with no sequencing. It costs about $60 a sample, with results in two to three days.",
+    "In patients with stage 2 to 4 lung cancer, the test showed 93.1% sensitivity and 90.3% specificity against healthy people, and it could tell adenocarcinoma from squamous cell carcinoma. The study, in npj Precision Oncology, included 103 participants. Results on treatment monitoring are preliminary, and the team says larger studies are needed and sees the test complementing imaging, not replacing it."
    ],
    "points": [
-    "Mouse study in JCI Insight",
-    "On-off group about 20% heavier",
-    "Human studies still needed"
+    "Sensitivity 93.1%, specificity 90.3%",
+    "103 participants",
+    "About $60 per sample"
    ],
    "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm"
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035452.htm"
   },
   {
-   "id": "health-af-exercise-trial",
+   "id": "health-heart-regeneration",
    "cat": "health",
-   "title": "Exercise and Rhythm",
-   "headline": "A year of structured exercise cut time spent in atrial fibrillation by 45% in a Norwegian trial in The BMJ",
-   "sub": "The NEXAF trial followed 295 adults wearing continuous heart rhythm monitors over 12 months",
-   "dek": "Steady training, and a steadier heartbeat for some patients",
+   "title": "Why Hearts Don't Heal",
+   "headline": "Heart muscle cells trade the ability to divide for the ability to contract, a Spanish-led study finds",
+   "sub": "Pausing contractions let lab-grown human heart cells divide again; the authors say therapies remain far off",
+   "dek": "A biological trade-off at the root of lasting heart damage",
    "body": [
-    "A randomised trial of 295 adults with non-permanent atrial fibrillation found that a 12-month exercise programme reduced the share of time spent in AF, ScienceDaily reported. Participants, with an average age of 64, had missed activity targets. Half received supervised sessions plus home e-health training alongside standard care, the rest standard care alone, and all wore continuous rhythm monitors.",
-    "AF burden was 3.9% in the exercise group against 7.1% with usual care, a 45% relative reduction. The exercise group also had better fitness and fewer AF-related hospital admissions and rhythm procedures, though quality of life improved similarly in both. Participants were not blinded, and the authors say it is uncertain whether the results apply elsewhere; this is not a treatment recommendation."
+    "Heart muscle cells largely lose the ability to divide because the machinery that makes them contract also suppresses regeneration, researchers at Spain's CNIC report in Nature Cardiovascular Research, ScienceDaily said. When the team led by Dr. Florian Weinberger temporarily halted contractions, the cells' sarcomeres broke down, their metabolism shifted toward glycolysis and they began dividing again.",
+    "The changes reversed once contractions resumed. The work used human stem-cell-derived heart cells, engineered cardiac tissue, living heart slices and animal models. The authors stress it is still a long way from regenerative treatments, and a key open question is whether division can be unlocked briefly without harming how the heart pumps. It offers no basis for treatment yet."
    ],
    "points": [
-    "295 participants over 12 months",
-    "AF burden 3.9% vs 7.1%",
-    "Published in The BMJ"
+    "Published in Nature Cardiovascular Research",
+    "Pausing contraction restarted division",
+    "Therapies still a long way off"
    ],
    "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm"
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm"
   },
   {
-   "id": "sports-mcg-day-one",
+   "id": "sports-india-sl-sweep",
    "cat": "sports",
-   "title": "Rain at the MCG",
-   "headline": "Rain limits Boxing Day at the MCG to 29 overs as Australia reach 81 for 3 against New Zealand",
-   "sub": "Kyle Jamieson took his 100th Test wicket by removing Travis Head for 48 in Tom Latham's 100th Test",
-   "dek": "Grey skies, two milestones and a top order under pressure",
+   "title": "Sooryavanshi Lights Up",
+   "headline": "Vaibhav Sooryavanshi's 25-ball 66 powers India to 259 for 6 and a 3-0 T20I sweep of Sri Lanka in Pune",
+   "sub": "Sri Lanka fought back from 21 for 3 behind Dasun Shanaka's 76 but were all out for 242, 17 runs short",
+   "dek": "A teenager's blitz caps a clean sweep",
    "body": [
-    "Only 29 overs were possible on the first day of the third Test at the MCG on Saturday, with Australia 81 for 3 at stumps, ABC News reported. Cameron Green was 4 not out and Steve Smith 14. Rain forced an early lunch, and the covers came on for good at about 2:04 pm, with stumps called at 5:14 pm.",
-    "Kyle Jamieson took two wickets, including Travis Head caught by Tom Latham for 48, his 100th in Tests. Matt Henry removed Jack Clayton for 1, and Jake Weatherald fell to Jamieson for 4. Latham is playing his 100th Test. The day also marked 20 years since Shane Warne's 700th Test wicket, with a tribute at the ground."
+    "India beat Sri Lanka by 17 runs in the third and final T20I in Pune on Sunday to complete a 3-0 series sweep, Onmanorama reported. Batting first, India made 259 for 6, led by teenager Vaibhav Sooryavanshi's 66 off 25 balls with five fours and seven sixes. Tilak Varma added 54 off 31 balls and Shreyas Iyer 51 off 26.",
+    "Sri Lanka slipped to 21 for 3 before Sineth Jayawardena, with 41, and Dasun Shanaka, who hit 76 off 29 balls, revived the chase. Chamindu Wickramasinghe made 48 off 18, but they were bowled out for 242 in 19.4 overs. Mohammed Siraj, Shivam Dube, Varun Chakravarthy and Axar Patel took two wickets each. India had won the ODI series 2-1."
    ],
    "points": [
-    "Australia 81/3 in 29 overs",
-    "Jamieson's 100th Test wicket",
-    "Head out for 48"
+    "India won by 17 runs",
+    "Sooryavanshi 66 off 25 balls",
+    "Series sweep, 3-0"
    ],
-   "source": "ABC News (Australia)",
-   "url": "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586"
+   "source": "Onmanorama",
+   "url": "https://www.onmanorama.com/sports/cricket/2026/12/27/india-vs-sri-lanka-t20-series-sweep.html"
   },
   {
-   "id": "sports-centurion-day-one",
+   "id": "sports-mcg-day-two",
    "cat": "sports",
-   "title": "Bavuma Holds Firm",
-   "headline": "England bowl South Africa out for 247 on day one at Centurion despite a fighting 84 from Temba Bavuma",
-   "sub": "Dan Lawrence took 3 for 24; England reached 8 without loss, and Joe Root returned after an arm knock",
-   "dek": "A captain's resistance on a day England mostly controlled",
+   "title": "Cummins Digs In",
+   "headline": "Pat Cummins' 58 lifts Australia to 228 at the MCG before New Zealand reach 109 for 3 at stumps on day two",
+   "sub": "Rachin Ravindra took four wickets and is 23 not out; Devon Conway fell three short of a fifty",
+   "dek": "The bowlers share the spoils on a day of steady cricket",
    "body": [
-    "South Africa chose to bat in the second Test at Centurion on Saturday and were bowled out for 247 in 75.4 overs, Sky Sports reported. They slipped to 55 for 4 before captain Temba Bavuma and Ryan Rickelton, who made 43, added 94 for the fifth wicket. Bavuma's 84, his 29th Test fifty, ended with a catch at gully, and Marco Jansen added 36.",
-    "Dan Lawrence returned 3 for 24, while Ollie Robinson, Gus Atkinson and Jofra Archer took two wickets each. England closed on 8 for 0 after four overs, trailing by 239. Joe Root hurt his arm before tea when his elbow appeared to strike a metal bracket under the boundary rope, but he returned in the final session."
+    "Australia were bowled out for 228 on the second day of the third Test at the MCG on Sunday, The Hawk reported. Resuming on 81 for 3, Steve Smith made 27 and Cameron Green 18, and captain Pat Cummins top-scored with 58 off 125 balls. Rachin Ravindra took four wickets, Kyle Jamieson three, Matt Henry two and Michael Rae one.",
+    "New Zealand reached 109 for 3 in 45 overs, trailing by 119. Tom Latham and Devon Conway opened with a 56-run stand before Latham fell for 29, and Conway made 47 off 108 balls. Henry Nicholls went for 5. Ravindra was 23 not out and Rae 4 at stumps, and Josh Hazlewood, Scott Boland and Todd Murphy took a wicket each."
    ],
    "points": [
-    "South Africa 247 all out",
-    "Bavuma 84, Rickelton 43",
-    "England 8/0, trailing by 239"
+    "Australia 228 all out",
+    "Ravindra 4 wickets, 23 not out",
+    "New Zealand 109/3, trail by 119"
+   ],
+   "source": "The Hawk",
+   "url": "https://www.thehawk.in/news/sports/cricket/mcg-test-australia-bowled-out-for-228-as-new-zealand-reach-1093-trail-by-119-runs-at-stumps-on-day-two"
+  },
+  {
+   "id": "sports-centurion-day-two",
+   "cat": "sports",
+   "title": "Atkinson to the Rescue",
+   "headline": "Gus Atkinson's 75 gives England a 20-run lead at Centurion before South Africa reach 83 for 2 on day two",
+   "sub": "England recovered from 128 for 6 to make 267; Anrich Nortje took 4 for 82 and David Bedingham is 41 not out",
+   "dek": "A lower-order rescue, then a steady reply from the hosts",
+   "body": [
+    "England were bowled out for 267 on the second day of the second Test at Centurion on Sunday, a first-innings lead of 20, Sky Sports reported. They slipped to 37 for 3 and then 128 for 6 before Gus Atkinson struck 75 off 85 balls, his second Test score of 50 or more. Joe Root made 46, Jordan Cox 26 and Harry Brook 18.",
+    "Anrich Nortje took 4 for 82 and Kagiso Rabada 3 for 73. South Africa closed on 83 for 2 in their second innings, leading by 63, with David Bedingham unbeaten on 41 alongside captain Temba Bavuma, who is batting with a wrist problem. Jofra Archer and Atkinson took a wicket each. England lead the series 1-0."
+   ],
+   "points": [
+    "England 267, lead by 20",
+    "Atkinson 75 off 85 balls",
+    "South Africa 83/2, lead by 63"
    ],
    "source": "Sky Sports",
-   "url": "https://www.skysports.com/cricket/news/13627528/england-shred-south-africa-top-order-on-day-one-of-second-test-before-battling-temba-bavuma-fifty-and-joe-root-scare"
+   "url": "https://www.skysports.com/cricket/news/13627841/england-revived-by-gus-atkinson-fifty-on-day-two-of-second-test-before-south-africa-close-with-lead-of-63-runs"
   },
   {
-   "id": "sports-newcastle-city",
+   "id": "sports-palace-arsenal",
    "cat": "sports",
-   "title": "City Back in Second",
-   "headline": "Haaland and Doku score as Manchester City win 2-1 at Newcastle to move back into second place",
-   "sub": "Jacob Murphy levelled before Doku's winner; City now trail leaders Arsenal by three points",
-   "dek": "A Boxing Day win that keeps the chase alive",
+   "title": "Palace Hold Arsenal",
+   "headline": "Axel Disasi's late header earns Crystal Palace a 1-1 draw with leaders Arsenal at Selhurst Park",
+   "sub": "Kai Havertz had put Arsenal ahead; their lead over Manchester City is now four points",
+   "dek": "The leaders drop points and the chase tightens",
    "body": [
-    "Manchester City beat Newcastle 2-1 at St James' Park on Boxing Day, the club's match report said. Erling Haaland opened the scoring in the 17th minute, Jacob Murphy equalised for Newcastle in the 41st, and Jérémy Doku restored City's lead three minutes later. The first-half goals proved enough to settle the game.",
-    "The win lifts City to second with 34 points from 17 matches. Arsenal lead on 37 points and have played a game fewer, so the gap at the top of the table is three points heading into the turn of the year."
+    "Crystal Palace held Premier League leaders Arsenal to a 1-1 draw at Selhurst Park on Sunday, ESPN reported. Kai Havertz scored in the 71st minute from Odegaard's ball over the top, and the goal stood after a VAR check for handball. Axel Disasi equalised with a header from a Kamada free kick in the 80th minute.",
+    "Palace goalkeeper Dean Henderson made several saves, including from an Odegaard free kick and from Declan Rice, while Saliba made key blocks at the other end. Arsenal stay top on 38 points but lead Manchester City by four after 17 games, and they have gone nine matches without a clean sheet. Palace move to 13 points."
    ],
    "points": [
-    "Newcastle 1, Manchester City 2",
-    "Haaland 17', Murphy 41', Doku 44'",
-    "City 34 pts; Arsenal 37 from 16"
+    "Crystal Palace 1, Arsenal 1",
+    "Havertz 71', Disasi 80'",
+    "Arsenal 38 pts, four clear of City"
    ],
-   "source": "Manchester City",
-   "url": "https://www.mancity.com/news/mens/newcastle-v-city-boxing-day-2026-match-report-63933909"
+   "source": "ESPN",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401878735"
   },
   {
-   "id": "sports-india-women-t20i",
-   "cat": "sports",
-   "title": "Shafali Leads the Way",
-   "headline": "Shafali Verma's unbeaten 61 steers India Women to a five-wicket win over South Africa in the first T20I",
-   "sub": "Richa Ghosh sealed the chase with a six in her 100th T20I, and Renuka Singh took 2 for 23 at Benoni",
-   "dek": "A composed chase to open the series",
-   "body": [
-    "India Women beat South Africa Women by five wickets with 15 balls to spare in the first of three T20Is at Willowmoore Park, Benoni, on Saturday, Outlook reported. South Africa made 157 for 9, with Tazmin Brits scoring 51 and Annerie Dercksen 40 off 25 balls, and four of their batters were run out.",
-    "India lost Smriti Mandhana and Jemimah Rodrigues for 8 each and were 22 for 2 in the powerplay, but Shafali Verma anchored the chase with 61 not out from 45 balls. Richa Ghosh hit the winning six in her 100th T20I. The second match is in Potchefstroom on December 29."
-   ],
-   "points": [
-    "India won by five wickets",
-    "Shafali 61* off 45 balls",
-    "2nd T20I: Potchefstroom, Dec 29"
-   ],
-   "source": "Outlook India",
-   "url": "https://www.outlookindia.com/sports/cricket/india-vs-south-africa-womens-1st-t20i-2026-match-report"
-  },
-  {
-   "id": "culture-king-day-two",
+   "id": "culture-king-day-four",
    "cat": "culture",
-   "title": "The King's Second Day",
-   "headline": "King adds ₹45.25 crore net on Christmas Day, taking Shah Rukh Khan's film to ₹94.50 crore in India",
-   "sub": "Its Christmas haul beat Avengers: Doomsday's ₹17.75 crore, and its worldwide gross reached ₹188.30 crore",
-   "dek": "A small dip after the opening, and a big holiday total",
+   "title": "King's First Weekend",
+   "headline": "King holds steady on Sunday with ₹36.75 crore, taking Shah Rukh Khan's film to ₹168.30 crore net in India",
+   "sub": "Sacnilk puts the four-day worldwide gross at ₹326.82 crore, including ₹125 crore from overseas markets",
+   "dek": "A steady Sunday after the Christmas surge",
    "body": [
-    "King, Siddharth Anand's film starring Shah Rukh Khan, collected ₹45.25 crore net in India across languages on its second day, Christmas Day, according to Sacnilk figures cited by India TV. That was 8.1% below its ₹49.25 crore opening and took the two-day India net to ₹94.50 crore, or ₹113.30 crore gross.",
-    "With ₹75 crore gross from overseas, the worldwide total reached ₹188.30 crore. On the same day, Avengers: Doomsday earned ₹17.75 crore net in India, taking its total to ₹448.40 crore, while Dune: Part Three added ₹3.24 crore for an India net of ₹36.39 crore."
+    "King, starring Shah Rukh Khan, collected ₹36.75 crore net in India across languages on its fourth day, Sunday, according to Sacnilk. That was 0.5% above Saturday's ₹36.55 crore. Hindi accounted for ₹36.25 crore of the day's total, with Telugu adding ₹35 lakh and Tamil ₹15 lakh, the tracker said.",
+    "After four days, the film's India net stands at ₹168.30 crore and its India gross at ₹201.82 crore. With an estimated ₹125 crore gross from overseas, its worldwide total reaches ₹326.82 crore. The tracker's revised figures put the second day, Christmas, at ₹45.75 crore and the third day at ₹36.55 crore, a 20.1% drop."
    ],
    "points": [
-    "Day 2: ₹45.25 crore net",
-    "Two-day India net: ₹94.50 crore",
-    "Worldwide gross: ₹188.30 crore"
+    "Day 4: ₹36.75 crore net",
+    "India net: ₹168.30 crore",
+    "Worldwide gross: ₹326.82 crore"
    ],
-   "source": "India TV",
-   "url": "https://www.indiatvnews.com/entertainment/news/king-box-office-collection-day-2-did-shah-rukh-khan-s-film-beat-avengers-doomsday-and-dune-3-on-christmas-2026-12-26-1062904"
+   "source": "Sacnilk",
+   "url": "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_4"
+  },
+  {
+   "id": "culture-doomsday-christmas",
+   "cat": "culture",
+   "title": "A Crowded Christmas",
+   "headline": "Avengers: Doomsday adds $118 million in its second weekend as Jumanji: Open World sets a Christmas Day record",
+   "sub": "Doomsday has passed $1.5 billion worldwide; the three-day Christmas weekend is projected at $275 million",
+   "dek": "Holiday crowds return to the multiplex in force",
+   "body": [
+    "Avengers: Doomsday stayed top of the North American box office with $118 million over its second weekend, AP reported, citing studio estimates on Sunday. After 12 days, it has earned $637.2 million domestically and $1.5 billion worldwide. Jumanji: Open World opened second with an estimated $56 million from 3,757 locations, plus $58 million internationally.",
+    "Jumanji's $25.9 million on Christmas Day was the biggest ever for that day, not adjusted for inflation. Dune: Part Three placed third with $39.3 million, down about 50% from its opening, for $348.8 million worldwide. The industry's three-day total is projected at $275 million, the best Christmas weekend since the 2015 record of $296.7 million."
+   ],
+   "points": [
+    "Doomsday: $118M second weekend",
+    "$1.5 billion worldwide",
+    "Jumanji Christmas Day record: $25.9M"
+   ],
+   "source": "AP via WHIO",
+   "url": "https://www.whio.com/news/business/avengers-doomsday/ROCDEUITDY7DXMAM73FKV5NFPM/"
   }
  ],
  "briefs": [
   {
    "cat": "world",
-   "text": "Bangladesh's Awami League called a 48-hour nationwide shutdown for December 26 and 27 ahead of Sheikh Hasina's planned return.",
-   "url": "https://www.thehawk.in/news/world/south-asia/bangladesh-awami-league-announces-48-hour-nationwide-lockdown-ahead-of-hasinas-planned-return"
+   "text": "Debris from an intercepted Houthi cruise missile killed two women and injured 24 people in Riyadh, Saudi Civil Defense said.",
+   "url": "https://english.alarabiya.net/News/saudi-arabia/2026/12/26/two-killed-24-injured-after-houthi-missile-intercepted-over-riyadh-saudi-civil-defense-"
   },
   {
    "cat": "world",
-   "text": "After the post-truce strikes, water supply was disrupted on Kyiv's left bank and parts of the right bank, Mayor Klitschko said.",
-   "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+   "text": "Arson and violence have been reported in 28 Bangladesh districts since mid-November, including attacks on 22 Grameen Bank branches.",
+   "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence"
+  },
+  {
+   "cat": "world",
+   "text": "Leaders of the UK, France, Germany, Italy, Poland and the EU had called for Ukraine's Christmas truce to be extended.",
+   "url": "https://www.malaymail.com/news/world/2026/12/27/zelensky-warns-of-massive-new-year-attacks-as-russia-renews-assault-on-ukraine/248604"
   },
   {
    "cat": "india",
-   "text": "Srinagar got the season's first major snowfall on Christmas Day, with 2 to 6 inches in the plains and rare thundersnow.",
-   "url": "https://www.greaterkashmir.com/weather/seasons-first-major-snowfall-blankets-srinagar-kashmir-plains-12949301"
+   "text": "Electricity was suspended across many parts of Srinagar after heavy snow snapped wires and brought down trees.",
+   "url": "https://kashmirreader.com/2026/12/28/record-december-snowfall-leaves-kashmir-reeling/"
   },
   {
-   "cat": "business",
-   "text": "Fed minutes on Wednesday and China's official PMIs headline a holiday-shortened week for global markets.",
-   "url": "https://tradingeconomics.com/articles/12242026175241.htm"
+   "cat": "tech",
+   "text": "Singapore police and CSA said overseas attackers used AI-driven offensive tools in recent breaches, one exposing data of 1.1 million people.",
+   "url": "https://www.asiaone.com/singapore/csa-police-ai-data-breaches"
   },
   {
    "cat": "science",
-   "text": "A ScienceDaily explainer revisits UNESCO's warning that a metre-high Mediterranean tsunami within 30 years is close to certain.",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
+   "text": "Water just beneath Arctic sea ice serves as a winter refuge and nursery for zooplankton, an AWI study using MOSAiC data finds.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm"
   },
   {
    "cat": "health",
-   "text": "Gaza's deputy health minister said 74.4% of pregnant women there have complications and a third of pregnancies are high-risk.",
-   "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl"
+   "text": "Salt substitute use among US adults peaked at 5.4% in 2013-14 and fell to 2.5% by 2017-20, a UT Southwestern analysis found.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm"
   }
  ]
 }
