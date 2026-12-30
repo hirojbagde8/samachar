@@ -1,0 +1,448 @@
+{
+ "date": "2026-12-30",
+ "edition": 28,
+ "updated": "2026-12-30T05:50:00+05:30",
+ "stories": [
+  {
+   "id": "world-bangladesh-violence",
+   "cat": "world",
+   "title": "After Benapole",
+   "headline": "Violence spreads across Bangladesh after Hasina's failed return, with at least 17 people killed",
+   "sub": "The Awami League's Dhaka headquarters was bulldozed and set on fire as clashes hit several districts",
+   "dek": "A blocked homecoming leaves a country in turmoil",
+   "body": [
+    "At least 17 people have been killed and scores wounded in Bangladesh since Saturday, according to local media, as violence spread after former prime minister Sheikh Hasina was stopped from crossing at Benapole on Monday, Business Standard reported, citing PTI. The toll from a shooting at the Kalna Bridge between Gopalganj and Narail, where Awami League activists heading for the border were stopped, rose to eight.",
+    "Hasina, 79, went back to Petrapole and then to New Delhi. Dhaka says she can return only through formal extradition from India, while New Delhi says the request is being examined through a legal process. The Awami League's headquarters in Dhaka's Gulistan was demolished with bulldozers and set on fire, and the army, police and BGB were deployed at the Padma and Jamuna bridges."
+   ],
+   "points": [
+    "At least 17 killed since Saturday",
+    "Eight dead at the Kalna Bridge",
+    "Awami League HQ demolished in Dhaka"
+   ],
+   "source": "Business Standard (PTI)",
+   "url": "https://www.business-standard.com/world-news/violence-continues-across-bangladesh-after-hasina-s-failed-bid-to-return-126122900171_1.html"
+  },
+  {
+   "id": "world-cuba-un-council",
+   "cat": "world",
+   "title": "Cuba at the Council",
+   "headline": "Guterres calls the US strikes on Cuba a breach of international law as Waltz defends them at the UN",
+   "sub": "Britain and France criticised the action and China and Russia sided with Havana; Argentina praised it",
+   "dek": "The strikes move from the battlefield to the diplomatic floor",
+   "body": [
+    "UN Secretary-General António Guterres told an emergency Security Council meeting on Tuesday that the US strikes on Cuba violated international law, and urged both governments to make full use of diplomatic channels, CBS News reported. US Ambassador Mike Waltz said President Trump had done his duty, that the strikes were designed to avoid civilian and military casualties, and that Cuba's drones threatened shipping and Florida.",
+    "UK Prime Minister Andy Burnham said Britain had seen no evidence to justify the action, and President Emmanuel Macron called it a violation of international law. China called the strikes arbitrary, and Russia called them unprovoked. Colombia's president backed them and Argentina's government praised them. Senate Democrats have asked for written answers on the legal basis by January 4."
+   ],
+   "points": [
+    "Guterres: a breach of international law",
+    "UK says it saw no evidence to justify it",
+    "Democrats seek answers by January 4"
+   ],
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+  },
+  {
+   "id": "world-ukraine-nye-warning",
+   "cat": "world",
+   "title": "Eve of a Truce",
+   "headline": "Zelensky warns Russia has about 70 missiles ready for a mass strike before Wednesday's New Year truce",
+   "sub": "Both sides confirm a 700-for-700 prisoner exchange on Wednesday and Thursday, agreed in Abu Dhabi",
+   "dek": "A ceasefire and a prisoner swap, shadowed by a warning",
+   "body": [
+    "President Volodymyr Zelensky said Russia was preparing a massive missile attack on Ukrainian cities within 24 hours, just before a US-brokered New Year truce, and had about 70 missiles ready, citing Ukrainian intelligence, Al Jazeera reported. Russia launched 169 drones overnight, of which Ukraine's air force said 130 were shot down or suppressed. Attacks on Zaporizhzhia on Tuesday killed at least three people and wounded eight.",
+    "The 48-hour New Year truce is due to begin at 21:01 GMT on Wednesday, or 2:31 am IST on Thursday. Both sides confirmed a 700-for-700 prisoner exchange running from Wednesday to Thursday. Rolling blackouts have left many Kyiv residents without power for up to 21 hours a day. Russian Foreign Minister Sergey Lavrov accused Zelensky of trying to widen the conflict."
+   ],
+   "points": [
+    "About 70 missiles ready, Kyiv says",
+    "169 drones launched, 130 downed",
+    "700-for-700 swap on December 30-31"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike"
+  },
+  {
+   "id": "world-hormuz-tankers",
+   "cat": "world",
+   "title": "Mines in Hormuz",
+   "headline": "Iran's Revolutionary Guard says three oil tankers hit naval mines and caught fire near the Strait of Hormuz",
+   "sub": "The IRGC Navy says the ships had US fighter-jet cover; tanker names and any casualties were not disclosed",
+   "dek": "The world's busiest oil chokepoint grows more dangerous",
+   "body": [
+    "Iran's Revolutionary Guard Navy said on Monday that three oil tankers exploded and caught fire after hitting naval mines while trying to pass through the Strait of Hormuz, in a statement carried by state media, Iran International reported. It said one ship was north of Khasab port and the other two were west of the strait.",
+    "The IRGC said the tankers were moving under air cover from US fighter jets, and it rejected US Central Command's accounts of operations in the strait. The ships' names, flags and any casualties were not given. The Joint Maritime Information Center has kept its threat level for the strait at severe and says further attacks on shipping are highly likely."
+   ],
+   "points": [
+    "Three tankers hit, says the IRGC",
+    "Claims US jets escorted the ships",
+    "Maritime threat level: severe"
+   ],
+   "source": "Iran International",
+   "url": "https://www.iranintl.com/en/202612299619"
+  },
+  {
+   "id": "world-yemen-mokha-strike",
+   "cat": "world",
+   "title": "Strike on Mokha",
+   "headline": "A strike on Yemen's Houthi-held port city of Mokha kills at least 28, says the Houthi-run health ministry",
+   "sub": "The ministry blamed Saudi Arabia, which did not immediately comment; AP could not verify the claims",
+   "dek": "The Red Sea coast counts another deadly day",
+   "body": [
+    "A strike on the Yemeni port city of Mokha killed at least 28 people, according to the Houthi-run health ministry, which blamed Saudi Arabia, AP reported. The ministry said three children were affected but did not make clear whether they were killed or wounded. Saudi officials did not immediately comment, and AP said it could not independently verify the claims.",
+    "The Houthis seized Mokha, on the Red Sea coast, in September. In Gaza, a 10-year-old girl died in Beit Lahiya of gunshot wounds from Monday; the Palestinian news agency WAFA said Israeli forces shot her, while the Israeli military said it was not aware of the death. Gaza's Health Ministry says 1,851 Palestinians have been killed since the October 2025 ceasefire."
+   ],
+   "points": [
+    "At least 28 killed, Houthis say",
+    "Saudi Arabia did not comment",
+    "Claims not independently verified"
+   ],
+   "source": "AP via Audacy",
+   "url": "https://www.audacy.com/kdawn/news/world/mideast-israel-gaza-yemen-29-december-2026-14fe687d9650df92c03f78dee0b45b84"
+  },
+  {
+   "id": "india-jk-snow-toll",
+   "cat": "india",
+   "title": "The Toll in the Snow",
+   "headline": "Snow-related deaths in Jammu and Kashmir rise to 23 as six more bodies are recovered in Gurez",
+   "sub": "The Army and IAF airlifted residents and patients from Dawar, and supplies were airdropped to cut-off villages",
+   "dek": "Rescuers race to reach the north before fresh snow",
+   "body": [
+    "The death toll from heavy snow and rain across Jammu and Kashmir rose to 23 on Tuesday, Kashmir Observer reported. In Gurez, Bandipora, six more bodies were recovered, taking the avalanche toll there to 11, including a seven-year-old girl. Four people died when a boulder crushed a tourist taxi on the Jammu-Srinagar highway, and four soldiers were swept away by an avalanche in Machil, Kupwara.",
+    "More than two dozen avalanches have struck since Christmas Eve, mainly in Sonamarg and Gurez. The Army and IAF airlifted residents and patients from Dawar to Bandipora, and supplies were airdropped to Tulail and 10 Gurez villages. Chief Minister Omar Abdullah chaired a review meeting, and the chief secretary said helicopter services could resume as early as Wednesday."
+   ],
+   "points": [
+    "23 dead across J&K",
+    "11 killed in the Gurez avalanche",
+    "Fresh snow likely January 3-4"
+   ],
+   "source": "Kashmir Observer",
+   "url": "https://kashmirobserver.net/2026/12/29/snow-fury-jk-death-toll-rises-to-23/"
+  },
+  {
+   "id": "india-delhi-cloud-seeding",
+   "cat": "india",
+   "title": "Who Made It Rain?",
+   "headline": "Delhi officials credit cloud seeding for weekend rain and cleaner air; experts and AAP question the claim",
+   "sub": "The government's own document says observations cannot establish how much seeding contributed",
+   "dek": "A rainy night, a falling AQI and a debate over credit",
+   "body": [
+    "Delhi officials said rain between late Sunday night and early Monday followed a cloud-seeding sortie over Delhi-NCR and helped cut pollution, Business Standard reported, citing PTI. The ninth sortie, on December 27, made 12 releases over 97 minutes and fired 22 flares. Official figures show the AQI fell by 89 to 116 points at five northern Delhi stations within 24 hours.",
+    "The government document itself says the data cannot show that seeding caused the rain or measure its contribution. Meteorologist Mahesh Palawat attributed the rain to an active western disturbance and moisture from the Bay of Bengal and Arabian Sea, and CREA's Manoj Kumar called crediting seeding premature. AAP's Saurabh Bhardwaj said the IMD had already forecast the rain."
+   ],
+   "points": [
+    "12 releases, 22 flares on December 27",
+    "AQI fell 89-116 points at five stations",
+    "Seeding's share can't be established"
+   ],
+   "source": "Business Standard (PTI)",
+   "url": "https://www.business-standard.com/amp/india-news/delhi-officials-credit-cloud-seeding-for-rain-experts-question-claim-126122901376_1.html"
+  },
+  {
+   "id": "india-egi-press-freedom",
+   "cat": "india",
+   "title": "A Hard Year for Press",
+   "headline": "Editors Guild of India calls 2026 another difficult year for journalism, citing detentions and intimidation",
+   "sub": "It flagged coverage of protests in Arunachal Pradesh and Chhattisgarh and against the SIR of electoral rolls",
+   "dek": "The guild's year-end look at the climate for reporters",
+   "body": [
+    "The Editors Guild of India said 2026 had been another difficult year for journalism in the country, pointing to several troubling developments, Nagaland Post reported, citing PTI. It said reporters covering an anti-dam agitation in Arunachal Pradesh, the use of force against tribal protesters in Chhattisgarh and protests against the Special Intensive Revision of electoral rolls faced detention, violence and intimidation.",
+    "The guild said attempts to define who counts as a journalist were being used to restrict press freedom, and criticised government offices for selective access. It cited Meta's report that more than 5.4 million items were restricted in India on Facebook and Instagram in the first half of 2026. India ranked 157th of 180 in the 2026 RSF index. The report carried no government response."
+   ],
+   "points": [
+    "India 157th of 180 in RSF index",
+    "5.4 million items restricted by Meta",
+    "Concern over who counts as a journalist"
+   ],
+   "source": "Nagaland Post (PTI)",
+   "url": "https://nagalandpost.com/2026-another-difficult-year-for-press-freedom-egi/"
+  },
+  {
+   "id": "business-sensex-slips",
+   "cat": "business",
+   "title": "Year-End Selling",
+   "headline": "Sensex falls 337 points and Nifty slips below 25,300 as crude tops $91 and the rupee weakens",
+   "sub": "The Nifty is down 3.33% in 2026, on course for its first losing year in 11 years if the slide holds",
+   "dek": "Dalal Street gives back Monday's gains",
+   "body": [
+    "Indian shares gave up the previous session's gains on Tuesday, with the Sensex down 337.10 points, or 0.41%, at 82,181.98 and the Nifty 50 down 115.80 points, or 0.46%, at 25,274.85, Business Today reported. The Nifty Midcap 100 fell 0.22% and the Smallcap 100 0.14%. PSU banks, IT, metals, FMCG and realty saw selling, while pharma and autos held up.",
+    "Analysts cited Brent crude above $91 a barrel, a rupee that touched about 93.78 to the dollar intraday, high US bond yields, weak November factory data and monthly expiry selling in thin year-end trade. The Nifty is down 3.33% this year, and a negative finish would be its first in 11 years and its worst since 2015."
+   ],
+   "points": [
+    "Sensex 82,181.98, down 0.41%",
+    "Nifty 25,274.85, down 0.46%",
+    "Rupee near 93.78 intraday"
+   ],
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-give-up-previous-sessions-gains-what-lies-ahead-for-d-street-576239-2026-12-29"
+  },
+  {
+   "id": "business-nvidia-grip",
+   "cat": "business",
+   "title": "Nvidia Under Pressure",
+   "headline": "Nvidia's grip on AI chips loosens as Google widens TPU sales and scrutiny of its leadership persists",
+   "sub": "Nvidia still expects 75% revenue growth next fiscal year, likely taking it past $700 billion",
+   "dek": "Rivals circle the market leader at a difficult moment",
+   "body": [
+    "Nvidia's dominance of the AI chip market is weakening as rivals expand and the company faces scrutiny of its leadership, Reuters reported via BNN Bloomberg. Google is selling its TPU chips beyond its own data centres, and its contract-manufacturing volumes at TSMC are expected to roughly match Nvidia's next year. Meta has reportedly agreed to lease most of the 2027 TPU capacity held by Crux AI.",
+    "Chief executive Jensen Huang resigned after reports about his personal relationships and was reinstated by the board 11 days later. He testified before the Senate Banking Committee on December 3, and officials in California and New York are investigating the company or its board. Nvidia still expects revenue to rise 75% in its coming fiscal year, likely above $700 billion."
+   ],
+   "points": [
+    "Google's TSMC volumes near Nvidia's",
+    "Revenue seen up 75% next fiscal year",
+    "State and federal probes continue"
+   ],
+   "source": "Reuters via BNN Bloomberg",
+   "url": "https://bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist"
+  },
+  {
+   "id": "tech-gemini-code-theft",
+   "cat": "tech",
+   "title": "Breach at Christmas",
+   "headline": "Alphabet says a hacker stole copies of code from two Gemini 4 models in a December 24-25 cloud attack",
+   "sub": "The attacker exploited a flaw involving an employee credential; Google says customer data was not reached",
+   "dek": "The makers of AI models are now prime targets",
+   "body": [
+    "Alphabet disclosed in an SEC 8-K filing that an outside attacker exploited a vulnerability involving an employee credential and stole copies of code from its Gemini 4 Hydrogen and Gemini 4 Carbon models, Gizmodo reported. The attack, on December 24 and 25, hit a cloud testing environment that hosts Gemini models, and Google's security team blocked access after detecting it.",
+    "Google said it found no sign of model tampering, insider involvement or unauthorised access to customer, user or training data, nor of access to other models, and that its products work normally. It is working with law enforcement. In a blog post, security leaders Heather Adkins and Chris Betz said there have been many attempts to steal or distil AI model code."
+   ],
+   "points": [
+    "Code from two Gemini 4 models stolen",
+    "Attack on December 24-25",
+    "No customer data accessed, Google says"
+   ],
+   "source": "Gizmodo",
+   "url": "https://gizmodo.com/two-of-googles-most-powerful-ai-models-were-hacked-over-christmas-2000858369"
+  },
+  {
+   "id": "tech-greece-social-ban",
+   "cat": "tech",
+   "title": "Logged Out at 15",
+   "headline": "Greece will bar children under 15 from Instagram, Facebook and TikTok from January 1, Mitsotakis says",
+   "sub": "Meta and TikTok will start deactivating underage accounts in early January and aim to finish by end-February",
+   "dek": "A European first for the age of the feed",
+   "body": [
+    "Prime Minister Kyriakos Mitsotakis said on Tuesday that children under 15 will be banned from social media in Greece from January 1, 2027, Xinhua reported. Parliament passed the law on October 23. It covers platforms such as Instagram, Facebook and TikTok but not messaging apps, and it applies by birth year, so anyone born in 2013 or later is covered.",
+    "Platforms must enforce the rule through reliable age checks, and Meta and TikTok have pledged to start deactivating underage accounts in early January. Children and parents face no fines, but platforms breaching the EU Digital Services Act risk penalties of up to 6% of global annual turnover. Mitsotakis said minors' use of AI is likely the next area for rules."
+   ],
+   "points": [
+    "Starts January 1, 2027",
+    "Anyone born in 2013 or later covered",
+    "Messaging apps are exempt"
+   ],
+   "source": "Xinhua",
+   "url": "https://english.news.cn/europe/20261230/37436bba41e7438e80d4c04fb4b7efa1/c.html"
+  },
+  {
+   "id": "science-iss-spacewalk",
+   "cat": "science",
+   "title": "Fixing the Cooling",
+   "headline": "Two astronauts make a third spacewalk to finish repairing a failed pump in the ISS cooling system",
+   "sub": "Anil Menon and Joshua Kutryk swapped the pump on December 27 after a stuck clamp stalled the first attempt",
+   "dek": "Orbital housekeeping, done in three long shifts",
+   "body": [
+    "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk carried out a third spacewalk on Tuesday to complete repairs to the International Space Station's cooling system, Euronews reported. A pump on one of the station's two cooling loops shut down unexpectedly on December 21, though the station stayed stable and operational on the second loop.",
+    "A Christmas Eve spacewalk of 6 hours 20 minutes was cut short by a stuck clamp, and on December 27 the pair removed the faulty pump and bolted on a replacement in 6 hours 9 minutes. Tuesday's walk, the 289th for the station, was to stow the failed pump module and finish cleanup. NASA says restoring both loops gives vital redundancy."
+   ],
+   "points": [
+    "Pump failed on December 21",
+    "Replacement bolted on December 27",
+    "289th spacewalk at the ISS"
+   ],
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+  },
+  {
+   "id": "science-coastal-triple-threat",
+   "cat": "science",
+   "title": "Cities in Triple Peril",
+   "headline": "Coastal cities face combined threats from extreme heat, extreme rain and rising seas by 2100, study finds",
+   "sub": "The NYU-led study in Frontiers in Science mapped urban areas worldwide under high and low emission paths",
+   "dek": "Where people crowd together, climate risks pile up too",
+   "body": [
+    "Coastal cities face a combined threat from extreme heat, extreme rainfall and sea-level rise by 2100, according to a study led by Timon McPhearson, director of New York University's Urban Systems Lab, published on December 29 in Frontiers in Science. The team combined global climate models with urban population projections to map every urban area worldwide.",
+    "The researchers compared a high-emissions path, in which current emission levels continue, with a low-emissions path of aggressive cuts and large-scale carbon removal. Between 6.4 and 7.4 billion people are projected to live in urban areas by 2100, with most growth in Africa and Asia. Co-authors come from the US, UK, Singapore, the Netherlands and Spain."
+   ],
+   "points": [
+    "Heat, rain and sea-level rise combined",
+    "6.4-7.4 billion urban residents by 2100",
+    "Two emissions paths compared"
+   ],
+   "source": "Brightsurf (Frontiers release)",
+   "url": "https://www.brightsurf.com/news/LVDON5YL/coastal-cities-face-future-environmental-triple-threat-new-study-shows.html"
+  },
+  {
+   "id": "health-us-measles-23",
+   "cat": "health",
+   "title": "Measles Toll Climbs",
+   "headline": "US CDC raises its 2026 measles death toll to 23 as confirmed cases near 10,000",
+   "sub": "Cases reached 9,934 with 1,025 hospitalisations as of December 28, the worst outbreak in about 35 years",
+   "dek": "A disease once declared eliminated keeps spreading",
+   "body": [
+    "The US Centers for Disease Control and Prevention raised its count of measles-related deaths in 2026 to 23, up from 22 reported on December 18, Reuters reported via The Spokesman-Review. As of December 28 there were 9,934 confirmed cases and 1,025 related hospitalisations, in what the report called the country's worst outbreak in about 35 years.",
+    "The Pan American Health Organization revoked the US measles elimination status last month, and the CDC unveiled a five-point plan last week to regain it. Dr Amesh Adalja of Johns Hopkins said real infections could be at least double the official count and warned that the outbreak may worsen in 2027. No details of the latest death were given."
+   ],
+   "points": [
+    "23 deaths in 2026",
+    "9,934 confirmed cases",
+    "Elimination status revoked"
+   ],
+   "source": "Reuters via The Spokesman-Review",
+   "url": "https://www.spokesman.com/stories/2026/dec/29/cdc-reports-23rd-measles-related-death-in-2026/"
+  },
+  {
+   "id": "health-alberta-covid",
+   "cat": "health",
+   "title": "Alberta's Winter Wave",
+   "headline": "COVID-19 cases in Alberta pass the last two years' levels as doctors warn of strain on hospitals",
+   "sub": "Alberta logged 4,133 lab-confirmed cases, 794 hospitalisations and 40 deaths from August 30 to December 23",
+   "dek": "Flu peaks early, but COVID lingers",
+   "body": [
+    "Alberta recorded 4,133 lab-confirmed COVID-19 cases, 794 hospitalisations, 44 ICU admissions and 40 deaths between August 30 and December 23, Global News reported. Cases passed 2024 and 2025 levels by late November. Calgary had 1,425 cases and Edmonton 1,356, and wastewater data from December 16 showed high COVID activity in both cities.",
+    "Infectious disease specialist Dr Lynora Saxinger said flu peaked four to six weeks early and is declining, while COVID hospitalisation and ICU numbers are rising. Emergency physician Dr Raj Sherman said patients wait six to 12 hours in emergency rooms. The province said the season is less severe than last year, with lower hospitalisation rates."
+   ],
+   "points": [
+    "4,133 cases, 794 hospitalised",
+    "40 deaths since August 30",
+    "ER waits of 6 to 12 hours"
+   ],
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12209303/alberta-covid-19-cases-december-2026"
+  },
+  {
+   "id": "sports-sa-level-series",
+   "cat": "sports",
+   "title": "Proteas Strike Back",
+   "headline": "South Africa beat England by 191 runs at Centurion to level the Test series 1-1",
+   "sub": "Set 409, England were bowled out for 217 as Anrich Nortje and Kagiso Rabada took four wickets each",
+   "dek": "Bedingham set it up, and the quicks finished it",
+   "body": [
+    "South Africa beat England by 191 runs on the fourth day of the second Test at Centurion on Tuesday to level the series at 1-1, Al Jazeera reported. Set 409 to win, England were bowled out for 217, with fast bowlers Anrich Nortje and Kagiso Rabada each taking 4 for 59.",
+    "Gus Atkinson top-scored with 48 off 45 balls, Jordan Cox made 39 and Jofra Archer finished unbeaten on 34, while Joe Root made 24. Marco Jansen, unbeaten on 70 in South Africa's second innings, reached 1,000 Test runs and 100 Test wickets. The deciding third Test begins at Newlands, Cape Town, on Sunday."
+   ],
+   "points": [
+    "England 217 all out chasing 409",
+    "Nortje and Rabada 4-59 each",
+    "Series level at 1-1"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series"
+  },
+  {
+   "id": "sports-mcg-smith-fightback",
+   "cat": "sports",
+   "title": "Smith Holds the Fort",
+   "headline": "Steve Smith's unbeaten 64 lifts Australia to an 87-run lead over New Zealand before the final day at the MCG",
+   "sub": "Australia reached 233 for 4 at stumps after New Zealand were bowled out for 374, a first-innings lead of 146",
+   "dek": "A Test New Zealand led now hangs on day five",
+   "body": [
+    "Steve Smith's unbeaten 64 carried Australia to 233 for 4 at stumps on day four of the third Test at the MCG on Tuesday, a lead of 87 over New Zealand, Sky Sports reported. Smith survived a caught-behind decision on review six minutes before the close, and shares an unbroken stand of 64 with Josh Inglis, who is 30 not out.",
+    "Earlier, New Zealand were bowled out for 374, a lead of 146, with Tom Blundell out for 112 to Cameron Green. Kyle Jamieson bowled Travis Head for 44 and Jake Weatherald for 25. New Zealand won in Adelaide and drew in Perth, and victory here would bring their first Trans-Tasman Trophy win in Australia in 41 years."
+   ],
+   "points": [
+    "Australia 233/4, lead by 87",
+    "Smith 64 not out, Inglis 30 not out",
+    "New Zealand made 374"
+   ],
+   "source": "Sky Sports",
+   "url": "https://www.skysports.com/cricket/news/13628263/australia-battle-into-third-test-lead-over-new-zealand-as-steve-smith-makes-unbeaten-half-century-on-day-four"
+  },
+  {
+   "id": "sports-world-blitz-day-one",
+   "cat": "sports",
+   "title": "Pragg Topples Carlsen",
+   "headline": "Praggnanandhaa beats Magnus Carlsen on day one of the World Blitz as Hans Niemann takes the lead",
+   "sub": "Niemann leads on 10.5 after 13 of 19 rounds; Arjun Erigaisi is fourth and Praggnanandhaa sixth",
+   "dek": "Indian blitz firepower on show in Istanbul",
+   "body": [
+    "Praggnanandhaa R beat Magnus Carlsen with the black pieces in round six of the FIDE World Blitz Championship in Istanbul on Tuesday, finding tactics around move 24 of a Catalan and pushing a passed pawn until Carlsen resigned, IANS reported. After 13 of 19 rounds, Hans Niemann of the US leads alone on 10.5 points.",
+    "Ediz Gurel of Türkiye and Jeffery Xiong of the US share second on 10. Arjun Erigaisi is fourth and Carlsen fifth, both on 9.5, with Praggnanandhaa sixth on 9. In the women's event, Vaishali Rameshbabu and Koneru Humpy were tied for sixth on 7.5 after ten rounds. The championship concludes on Wednesday."
+   ],
+   "points": [
+    "Pragg beat Carlsen in round six",
+    "Niemann 10.5 after 13 rounds",
+    "Arjun fourth, Pragg sixth"
+   ],
+   "source": "IANS",
+   "url": "https://ianslive.in/praggnanandhaa-stuns-carlsen-placed-in-top-10-on-first-day-of-world-blitz-chess-championship--20261229234906"
+  },
+  {
+   "id": "sports-indw-second-t20i",
+   "cat": "sports",
+   "title": "Kapp Levels It",
+   "headline": "Marizanne Kapp's 71 and Chloe Tryon's five wickets help South Africa beat India by 29 runs in the 2nd T20I",
+   "sub": "India managed 150 for 9 chasing 179 for 6, setting up a series decider on Wednesday",
+   "dek": "All to play for in the final match",
+   "body": [
+    "South Africa beat India by 29 runs in the second women's T20I on Tuesday to level the series at 1-1, NerdSports reported. Marizanne Kapp scored 71 and took two wickets as the hosts made 179 for 6, and Chloe Tryon took five wickets and was named player of the match as India finished on 150 for 9.",
+    "Amanjot Kaur top-scored for India with 39, while Smriti Mandhana made 27 and Jemimah Rodrigues 17. Amanjot also took a wicket, and Prema Rawat and Nandani Sharma took two each. With the series tied, everything rides on the deciding T20I on Wednesday, December 30."
+   ],
+   "points": [
+    "SA 179/6 beat India 150/9",
+    "Kapp 71 and two wickets",
+    "Decider on December 30"
+   ],
+   "source": "NerdSports",
+   "url": "https://nerdsports.com/2026/12/29/south-africa-india-women-second-t20i/"
+  },
+  {
+   "id": "culture-king-day-six",
+   "cat": "culture",
+   "title": "King Nears 200",
+   "headline": "King collects about ₹10.37 crore on day six, taking its India net total to ₹195.27 crore, Sacnilk estimates",
+   "sub": "The makers put the worldwide gross at ₹375.45 crore, ahead of Dunki's first five days but behind Pathaan's",
+   "dek": "Weekday numbers ease, but the total keeps climbing",
+   "body": [
+    "Shah Rukh Khan's King earned an estimated ₹10.37 crore net in India on its sixth day, Tuesday, according to early figures from industry tracker Sacnilk, ETV Bharat reported. That takes its India net total to ₹195.27 crore and its India gross to ₹233.97 crore. Hindi shows contributed ₹10.09 crore of the day's takings, with Telugu and Tamil adding the rest.",
+    "Red Chillies Entertainment's poster put the worldwide gross at ₹375.45 crore. In first-five-day worldwide totals, King is ahead of Dunki's ₹256.40 crore but behind Pathaan and Jawan. Directed by Siddharth Anand, the film marks Suhana Khan's theatrical debut and also stars Deepika Padukone, Abhishek Bachchan and Rani Mukerji."
+   ],
+   "points": [
+    "Day 6: about ₹10.37 crore net",
+    "India net ₹195.27 crore",
+    "Worldwide ₹375.45 crore"
+   ],
+   "source": "ETV Bharat",
+   "url": "https://www.etvbharat.com/en/entertainment/king-box-office-collection-day-6-despite-weekday-slowdown-shah-rukh-khan-film-nears-rs-400-crore-worldwide-enn26122907036"
+  }
+ ],
+ "briefs": [
+  {
+   "cat": "world",
+   "text": "Hasina has said she will try again to return to Bangladesh in January; PM Tarique Rahman held an all-party meeting with 44 parties.",
+   "url": "https://www.indiatvnews.com/news/world/bangladesh-slips-towards-civil-war-after-sheikh-hasina-return-bid-17-killed-over-100-injured-2026-12-29-1063086"
+  },
+  {
+   "cat": "world",
+   "text": "Senator Mark Kelly said he had seen no evidence of an imminent threat from Cuba; Democrats plan a war powers resolution in the new Congress.",
+   "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+  },
+  {
+   "cat": "world",
+   "text": "Israel's attorney general said chants such as \"Death to Arabs\" are prohibited incitement and told staff to act to protect Arab citizens.",
+   "url": "https://www.audacy.com/kdawn/news/world/mideast-israel-gaza-yemen-29-december-2026-14fe687d9650df92c03f78dee0b45b84"
+  },
+  {
+   "cat": "world",
+   "text": "Kyiv's water utility advised residents to store at least three days of water per person in case of prolonged outages.",
+   "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike"
+  },
+  {
+   "cat": "india",
+   "text": "A fresh spell of snow is likely in Jammu and Kashmir on January 3-4, and Srinagar is salting roads amid sub-zero temperatures.",
+   "url": "https://kashmirobserver.net/2026/12/29/snow-fury-jk-death-toll-rises-to-23/"
+  },
+  {
+   "cat": "science",
+   "text": "AFP reported that NASA said the ISS cooling pump had been replaced successfully after Tuesday's third spacewalk.",
+   "url": "https://www.ctvnews.ca/sci-tech/article/astronauts-successfully-replace-cooling-pump-on-iss-nasa/"
+  },
+  {
+   "cat": "sports",
+   "text": "China's Song Yuxin leads the women's World Blitz with 9 from 10, and 11-year-old Bodhana Sivanandan is half a point behind.",
+   "url": "https://www.chess.com/news/view/2026-fide-world-blitz-chess-championship-day-1"
+  },
+  {
+   "cat": "sports",
+   "text": "The World Blitz Championships conclude on Wednesday, December 30, with play starting at 4:35 pm IST.",
+   "url": "https://www.chess.com/news/view/2026-fide-world-blitz-chess-championship-day-1"
+  }
+ ]
+}
