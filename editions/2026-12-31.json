@@ -1,0 +1,448 @@
+{
+ "date": "2026-12-31",
+ "edition": 29,
+ "updated": "2026-12-31T05:50:00+05:30",
+ "stories": [
+  {
+   "id": "world-ukraine-swap-strikes",
+   "cat": "world",
+   "title": "Swap at the Border",
+   "headline": "Russia and Ukraine begin a 1,400-prisoner swap after a heavy overnight barrage before the New Year truce",
+   "sub": "About 350 prisoners from each side crossed at the Belarus border in the first stage of the exchange",
+   "dek": "Prisoners come home as the missiles fall",
+   "body": [
+    "Russia and Ukraine began exchanging 1,400 prisoners of war on Wednesday, 700 from each side, with about 350 from each crossing at the Ukraine-Belarus border in the first stage, CBS News reported, citing AP. The swap, due to finish on Thursday, came after a night in which President Zelensky said Russia fired some 350 drones and about 55 missiles at energy, heating and water sites.",
+    "More than 420,000 households lost power. One person died in the Kyiv region, and 223 miners trapped in Kryvyi Rih by a power cut were all brought up safely. Russia's Defense Ministry said it hit military and energy targets. In Russia's Kursk region, the governor said a Ukrainian attack on Lgov killed 10 and wounded 27. A New Year truce runs from Thursday to January 2."
+   ],
+   "points": [
+    "1,400 POWs, 700 from each side",
+    "About 350 drones and 55 missiles",
+    "420,000+ households without power"
+   ],
+   "source": "CBS News (AP)",
+   "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+  },
+  {
+   "id": "world-cuba-shield-summit",
+   "cat": "world",
+   "title": "Shield of the Americas",
+   "headline": "Trump hosts Latin American allies at Mar-a-Lago and pledges a 'free Cuba' after the strikes on Havana",
+   "sub": "Milei, Bukele and four other regional leaders attended; Havana said it will not negotiate under pressure",
+   "dek": "Allies gather in Florida as the strikes' fallout spreads",
+   "body": [
+    "President Donald Trump hosted the Shield of the Americas summit, a regional security alliance aligned with his administration, at Mar-a-Lago on Tuesday evening, Reuters reported. He said the strike on Havana's harbour facilities was partly meant to push communism out of the hemisphere, and that the US would press on towards a free Cuba. Secretary of State Marco Rubio also attended.",
+    "Leaders present included Argentina's Javier Milei, El Salvador's Nayib Bukele, Trinidad and Tobago's Kamla Persad-Bissessar, the Dominican Republic's Luis Abinader, Bolivia's Rodrigo Paz Pereira and Panama's José Raúl Mulino, who rejected a Trump remark about the canal. Cuban President Miguel Díaz-Canel called the drone-threat justification a defamatory pretext. US officials said intelligence did not show Cuba could launch a drone attack on the US."
+   ],
+   "points": [
+    "Six regional leaders at Mar-a-Lago",
+    "Cuba rejects talks under coercion",
+    "Congress did not authorise the strike"
+   ],
+   "source": "Reuters via Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-vows-free-cuba-defends-060318758.html"
+  },
+  {
+   "id": "world-gulf-tanker-attacks",
+   "cat": "world",
+   "title": "Fire on the Water",
+   "headline": "Tankers are hit near Hormuz and Saudi Arabia's Jazan as an Indian sailor dies in a drone strike on a ship",
+   "sub": "Crews on both tankers were safe; Trump says Iran wants a deal, while Tehran sets conditions for any talks",
+   "dek": "The Gulf's shipping lanes stay perilous for Indian crews",
+   "body": [
+    "A tanker was hit by an unidentified projectile while heading into the Strait of Hormuz, and another was struck near Saudi Arabia's Jazan refinery early on Wednesday, Gulf News reported, citing UKMTO. Crews on both ships were safe. Indian crew member Tudar Bellarmine Fernando was killed in a drone attack on the MV Ocean Freedom, which carried 17 Indian nationals and diverted to Khor Fakkan.",
+    "Iran's navy separately claimed that a tanker hit a mine in the eastern strait and caught fire, a claim not independently verified. President Trump said Iran was desperate for a deal, while Tehran has ruled out talks unless the US lifts sanctions, ends its naval blockade and halts military operations. Brent crude slipped about 1.1% to $88.40 a barrel."
+   ],
+   "points": [
+    "Two tankers hit; crews safe",
+    "Indian sailor killed on MV Ocean Freedom",
+    "Brent near $88.40 a barrel"
+   ],
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225"
+  },
+  {
+   "id": "world-sudan-ethiopia-border",
+   "cat": "world",
+   "title": "The Eastern Front",
+   "headline": "Guterres voices grave concern over RSF attacks into Sudan's Gedaref as Sudan and Ethiopia trade blame",
+   "sub": "Sudan closed the Gallabat-Metema crossing and recalled its envoy; Ethiopia denies it backs the RSF",
+   "dek": "A civil war threatens to spill across a border",
+   "body": [
+    "UN Secretary-General António Guterres expressed grave concern about cross-border ground offensives and drone strikes by the paramilitary Rapid Support Forces in Sudan's eastern Gedaref state, Anadolu Agency reported. He called for an immediate halt to hostilities and an end to military and financial support for the warring sides, and offered, with the African Union, to help Sudan and Ethiopia talk directly.",
+    "Sudan's army accuses the RSF of attacking from Ethiopian territory, and Sudan has closed the Gallabat-Metema border crossing and recalled its ambassador from Addis Ababa. It accuses Ethiopia of giving the RSF military and logistical support. Ethiopia rejects this and says Sudan backs armed groups fighting its federal government. The war since April 2023 has displaced around 13 million people."
+   ],
+   "points": [
+    "UN offers good offices with the AU",
+    "Gallabat-Metema crossing closed",
+    "Around 13 million displaced since 2023"
+   ],
+   "source": "Anadolu Agency",
+   "url": "https://aa.com.tr/en/africa/un-chief-expresses-grave-concern-over-rsf-cross-border-attacks-in-sudan-s-gedaref-state/4173892"
+  },
+  {
+   "id": "world-truth-social-ruling",
+   "cat": "world",
+   "title": "Paying for a Preview",
+   "headline": "US judge says Trump is likely breaching the Constitution by selling early access to his Truth Social posts",
+   "sub": "Firms pay $100,000 a month for the feed; no posts were blocked, and the White House plans to appeal",
+   "dek": "A courtroom test of who sees the president's words first",
+   "body": [
+    "Federal Judge J. Paul Oetken ruled in Manhattan on Tuesday that President Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month to see market-moving Truth Social posts before the public, AP reported. The lawsuit was brought by The Intercept Media Inc. and the Freedom of the Press Foundation.",
+    "Oetken did not immediately block any posts and asked both sides for more written arguments before going further. The White House said it would appeal the ruling and predicted that the president would ultimately win the case."
+   ],
+   "points": [
+    "$100,000 a month for early access",
+    "No posts blocked for now",
+    "White House to appeal"
+   ],
+   "source": "AP via WHAV",
+   "url": "https://whav.net/2026/12/30/dec-30-national-world-news-summary/"
+  },
+  {
+   "id": "india-modi-year-review",
+   "cat": "india",
+   "title": "The Year in Slides",
+   "headline": "PM Modi calls 2026 'the year India delivered' in a year-end review and urges a bolder push in 2027",
+   "sub": "A 17-slide Instagram post lists the government's claims, from six trade deals to 7.9% GDP growth",
+   "dek": "The government's own scorecard as the year closes",
+   "body": [
+    "Prime Minister Narendra Modi described 2026 as the year India delivered in a 17-slide year-in-review post on Instagram, and called for a more ambitious push in 2027, Business Standard reported, citing PTI. The government's claims include real GDP growth of 7.9% in the second quarter of 2026-27 and six trade deals, among them agreements with the US, Canada and the EU.",
+    "The post also cites one-third reservation for women in the Lok Sabha and state assemblies, 126 Naxal-free districts, completion of the 1,506-km Western Dedicated Freight Corridor, first criticality at the Kalpakkam prototype fast breeder reactor and Sarnath's listing as India's 45th UNESCO World Heritage Site. All the figures are the government's own."
+   ],
+   "points": [
+    "17-slide year-in-review post",
+    "7.9% GDP growth in Q2 claimed",
+    "Six trade deals listed"
+   ],
+   "source": "Business Standard (PTI)",
+   "url": "https://www.business-standard.com/india-news/pm-modi-describes-2026-as-year-india-delivered-sets-tone-for-new-year-126123000237_1.html"
+  },
+  {
+   "id": "india-neutrino-observatory",
+   "cat": "india",
+   "title": "A Lab Never Built",
+   "headline": "India's ₹1,583-crore Neutrino Observatory is as good as dead after years of delays, Indian Express finds",
+   "sub": "A closure report has been filed with the Department of Atomic Energy; the last funding came in March 2023",
+   "dek": "A flagship physics dream fades in the Theni hills",
+   "body": [
+    "The India-based Neutrino Observatory, approved by the Modi government at ₹1,583 crore and planned beneath a mountain at Pottipuram in Tamil Nadu's Theni district, is effectively finished, an Indian Express investigation found. It has not been formally cancelled, but a closure report has been filed with the Department of Atomic Energy, which did not respond to questions.",
+    "The last DAE funding came in March 2023, and the TIFR-led collaboration of about ten institutions no longer functions. The project faced court cases, a suspended clearance and opposition over forests and tiger corridors; scientists said it had no nuclear component. China's JUNO observatory, planned at least a decade later, is already producing key results."
+   ],
+   "points": [
+    "₹1,583 crore approved",
+    "Last DAE funding in March 2023",
+    "Closure report filed"
+   ],
+   "source": "The Indian Express",
+   "url": "https://kiosknews.app/article/e79a390327d65d45"
+  },
+  {
+   "id": "india-himachal-avalanche-alert",
+   "cat": "india",
+   "title": "Red Alert in Lahaul",
+   "headline": "Avalanche red alert shuts schools in Lahaul and Spiti as snow blocks 326 roads across Himachal Pradesh",
+   "sub": "Lahaul and Spiti alone had 154 blocked roads, and Manali got its first snowfall of the season",
+   "dek": "The hills turn white, and the roads close",
+   "body": [
+    "The Defence Geo-informatics Research Establishment issued a red avalanche warning for Lahaul and Spiti, covering areas above 2,800 metres until 5 pm on December 30, Business Standard reported. Deputy Commissioner Nivedita Negi shut all schools, colleges, ITIs, polytechnics and anganwadi centres in the Lahaul, Udaipur and Kaza sub-divisions for the day under the Disaster Management Act.",
+    "The State Emergency Operations Centre counted 326 blocked roads statewide, including 154 in Lahaul and Spiti, 66 in Kinnaur and 46 in Chamba, and the Rohtang Pass-Darchu and Losar-Gramphu highways were shut. Trekking, skiing and mountaineering were halted. Manali had its first snowfall of the season, and dense-fog warnings run until January 1."
+   ],
+   "points": [
+    "Red alert above 2,800 metres",
+    "326 roads blocked statewide",
+    "Fog warning until January 1"
+   ],
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/education/news/schools-shut-in-lahaul-spiti-326-roads-blocked-himachal-avalanche-alert-nc-126123000504_1.html"
+  },
+  {
+   "id": "india-dhaka-summons-envoy",
+   "cat": "india",
+   "title": "Summons in Dhaka",
+   "headline": "Bangladesh summons India's envoy over Hasina's border appearance, says she can return only by extradition",
+   "sub": "Dhaka says India assured it such an incident would not be repeated; a Rahman visit to India is still possible",
+   "dek": "A neighbourly relationship under strain",
+   "body": [
+    "Bangladesh's foreign ministry summoned Indian High Commissioner Dinesh Trivedi on Tuesday to protest the alleged use of Indian government resources to help former prime minister Sheikh Hasina appear near the Benapole-Petrapole border on Monday, Dhaka Tribune reported. State Minister for Foreign Affairs Humaiun Kobir delivered the protest and described the episode as staged.",
+    "Kobir said Hasina could return only under the Bangladesh-India extradition treaty, which Dhaka will not amend. He said India had assured Dhaka that similar incidents would not be facilitated and had raised concerns about Hasina's safety. Talks will continue, and a January visit to India by Prime Minister Tarique Rahman remains possible, though no date is set. The report carried no direct Indian statement."
+   ],
+   "points": [
+    "Envoy Dinesh Trivedi summoned",
+    "Return only via extradition, Dhaka says",
+    "Rahman visit to India still possible"
+   ],
+   "source": "Dhaka Tribune",
+   "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/428980/indian-envoy-summoned-dhaka-lodges-strong-protest"
+  },
+  {
+   "id": "business-sensex-second-fall",
+   "cat": "business",
+   "title": "A Second Day Lower",
+   "headline": "Sensex sheds 636 points and Nifty ends at 25,079 as metal stocks and small caps lead the decline",
+   "sub": "The Nifty Smallcap 100 fell 1.8% and the rupee closed at 93.60 to the dollar after volatile trade",
+   "dek": "Year-end trade turns choppy on Dalal Street",
+   "body": [
+    "Indian shares fell for a second straight session on Wednesday, with the Sensex down 635.56 points, or 0.77%, at 81,546.42 and the Nifty 50 down 196.20 points, or 0.78%, at 25,078.65, Univest reported. The Nifty swung between 25,027.25 and 25,496.30 after opening at 25,322.30. Nifty Metal was the worst sector, down 2.24%.",
+    "The Nifty Midcap 100 lost 0.8% and the Smallcap 100 1.8%, with many stocks at 52-week lows. HDFC Bank, BSE and Adani Enterprises were among the biggest Nifty losers, while TCS, Trent and InterGlobe Aviation gained. Patanjali Foods fell as much as 26% on buyback uncertainty. The rupee closed at 93.60 to the dollar."
+   ],
+   "points": [
+    "Sensex 81,546.42, down 0.77%",
+    "Nifty 25,078.65, down 0.78%",
+    "Metal index down 2.24%"
+   ],
+   "source": "Univest",
+   "url": "https://univest.in/blogs/stock-market-closing-today-sensex-falls-636-points-81546-nifty-ends-25079-metals-pharma-smallcaps-drag-closing-bell-30-december-2026"
+  },
+  {
+   "id": "business-naver-dunamu-blocked",
+   "cat": "business",
+   "title": "Deal Denied in Seoul",
+   "headline": "South Korea's antitrust regulator blocks Naver Financial's takeover of Upbit operator Dunamu",
+   "sub": "The Fair Trade Commission cited 10 possible harms in eight markets, four tied to a future won stablecoin",
+   "dek": "A payments-and-crypto giant that will not be",
+   "body": [
+    "South Korea's Fair Trade Commission on Wednesday blocked Naver Financial's planned acquisition of all shares in Dunamu, operator of the crypto exchange Upbit, Korea JoongAng Daily reported. The stock-swap deal, at about 2.54 Naver Financial shares per Dunamu share, was reported to the regulator in November 2025, and the review took about 13 months.",
+    "The commission identified 10 possible harms across eight markets, chiefly the linking of Naver Pay points with Upbit, which it said could squeeze rivals such as Kakao Pay, Toss and Bithumb. Four concerns related to a future won-based stablecoin. The companies expressed deep regret and said they would study the decision; the firms can still partner separately."
+   ],
+   "points": [
+    "First block on vertical grounds alone",
+    "10 harms in eight markets cited",
+    "Companies weighing next steps"
+   ],
+   "source": "Korea JoongAng Daily",
+   "url": "https://www.koreajoongangdaily.com/business/naverupbit-deal-blocked-over-market-dominance-stablecoin-risks/13046809"
+  },
+  {
+   "id": "tech-chip-export-law",
+   "cat": "tech",
+   "title": "Chips Law, Unsigned",
+   "headline": "US chip export law takes effect January 1 without Trump's signature, barring Blackwell sales to China",
+   "sub": "Congress passed the Export Controls Modernization Act unanimously; Trump called the controls unnecessary",
+   "dek": "Silicon becomes statecraft on New Year's Day",
+   "body": [
+    "The Export Controls Modernization Act of 2026, which passed Congress unanimously, is due to become law on January 1 after President Trump said he would not sign it but would let it go ahead, Global News reported, citing AP. It requires advanced chips sold abroad to carry location verification or other safeguards against diversion, and raises penalties for violations.",
+    "The law bans sales of Nvidia's more advanced Blackwell chips to China, requires notice to Congress when certain chips are approved for China, and calls for closer work with allies on chipmaking equipment. Trump called the bill unnecessary and blamed it for China ending a pledge to buy US farm goods, without giving details. Beijing has warned of retaliation."
+   ],
+   "points": [
+    "Takes effect January 1",
+    "Blackwell sales to China banned",
+    "Passed Congress unanimously"
+   ],
+   "source": "Global News (AP)",
+   "url": "https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/"
+  },
+  {
+   "id": "tech-wyoming-cyber-emergency",
+   "cat": "tech",
+   "title": "Wyoming's Cyber Siege",
+   "headline": "Wyoming declares a cyberattack emergency and activates National Guard cyber staff after repeated hacks",
+   "sub": "Personal data was stolen in attacks between December 8 and 25; Wyoming is the fourth state to declare",
+   "dek": "State governments find themselves on the front line",
+   "body": [
+    "Wyoming Governor Mark Gordon declared a state of emergency on Monday over a string of cyberattacks on state systems, Cowboy State Daily reported. Five National Guard cyber specialists were put on state active duty for an operation called Bison Shield, working with about six staff from the federal cybersecurity agency CISA. Some personal information was stolen, and affected people will be told directly.",
+    "The attacks began on December 8 at the data centre of CGI, the state's payroll and finance vendor, followed by intrusions on December 20 and 25 that exploited web servers. Wyoming follows Maryland, Missouri and Kansas in declaring an emergency. The state's adjutant general said it was too early to say who was behind the attacks."
+   ],
+   "points": [
+    "Emergency declared December 28",
+    "Five Guard cyber staff activated",
+    "Fourth state to declare"
+   ],
+   "source": "Cowboy State Daily",
+   "url": "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/"
+  },
+  {
+   "id": "science-mars-salt-microbes",
+   "cat": "science",
+   "title": "Life Under the Salt",
+   "headline": "Any life on Mars may hide a millimetre or two below salt crusts, two scientists argue in PNAS Nexus",
+   "sub": "A perspective paper sets out five survival strategies and three places to look for living microbes",
+   "dek": "Where to search if anything still lives on the red planet",
+   "body": [
+    "Any microbes on Mars might survive one to two millimetres beneath a salt crust, active for fewer than 100 hours a Martian year, according to a perspective article by Dirk Schulze-Makuch and Kai Waldemar Finster in PNAS Nexus, ScienceDaily reported. The estimate uses a hypothetical organism and draws on water availability at NASA's Phoenix landing site.",
+    "The authors outline five survival strategies, including sheltering underground or in lava tubes, long dormancy, salts that draw water from the air and tolerance of perchlorate brines. They name moisture-absorbing salt deposits, lava tubes and the deep subsurface as the best targets, while noting that no known Earth microbe has every trait they consider necessary."
+   ],
+   "points": [
+    "1-2 mm below a salt crust",
+    "Under 100 active hours a Martian year",
+    "Three search targets named"
+   ],
+   "source": "ScienceDaily (PNAS Nexus)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
+  },
+  {
+   "id": "science-supernova-ngc1433",
+   "cat": "science",
+   "title": "A Star Blows Nearby",
+   "headline": "Gemini South images SN 2026ahvu, one of the nearest Type Ia supernovae seen in more than a decade",
+   "sub": "The explosion in galaxy NGC 1433, about 50 million light-years away, was caught weeks before its peak",
+   "dek": "A cosmic yardstick, seen up close",
+   "body": [
+    "The Gemini South telescope in Chile has imaged SN 2026ahvu, a Type Ia supernova in the galaxy NGC 1433 about 50 million light-years away, Astronomy reported. The ATLAS survey first spotted it on November 2. It is among the nearest such explosions in a long time, and the closest since one in the galaxy M101 in 2011.",
+    "Type Ia supernovae reach a consistent peak brightness, which makes them useful for measuring cosmic distances; astronomers used them to show that the universe's expansion is speeding up. Catching this one more than two weeks before peak brightness should help researchers refine their use as cosmic rulers."
+   ],
+   "points": [
+    "About 50 million light-years away",
+    "Found by ATLAS on November 2",
+    "Closest Type Ia since 2011"
+   ],
+   "source": "Astronomy",
+   "url": "https://www.astronomy.com/science/gemini-south-spots-a-nearby-supernova-in-ngc-1433/"
+  },
+  {
+   "id": "health-us-respiratory-season",
+   "cat": "health",
+   "title": "No Mystery Bug",
+   "headline": "US doctors say there is no mystery illness this winter, just high levels of flu and other viruses",
+   "sub": "Flu tests ran 19.4% positive, and 34 states plus New York City reported high or very high flu-like illness",
+   "dek": "A busy season, not an unknown one",
+   "body": [
+    "Respiratory viruses are circulating at high levels across the US, but doctors say there is no evidence of a mystery virus, CBS News reported. CDC data show 19.4% of flu tests came back positive, and 34 states and New York City reported high or very high levels of flu-like illness. There have been 27 pediatric flu deaths this season.",
+    "About 16% of tests were positive for rhinovirus or enterovirus and about 6.8% for COVID-19, while RSV positivity topped 11% in Texas and Louisiana. CBS medical correspondents said negative home tests do not point to an unknown illness. The CDC recommends flu vaccination for everyone aged six months and older; the shot takes about two weeks to work."
+   ],
+   "points": [
+    "19.4% of flu tests positive",
+    "27 pediatric flu deaths",
+    "COVID positivity about 6.8%"
+   ],
+   "source": "CBS News",
+   "url": "https://cbsnews.com/news/respiratory-virus-winter-mystery-illness"
+  },
+  {
+   "id": "health-alzheimers-blood-test",
+   "cat": "health",
+   "title": "A Test for Memory",
+   "headline": "Blood test flags many Alzheimer's misdiagnoses, pointing to the right answer in about 75% of wrong calls",
+   "sub": "A JAMA Neurology study of more than 3,300 people tested the FDA-cleared PrecivityAD2 in four countries",
+   "dek": "A simple blood draw may sharpen a hard diagnosis",
+   "body": [
+    "A blood test for brain amyloid pointed to the correct diagnosis in about 75% of cases that clinicians had initially got wrong, according to a study in JAMA Neurology led by WashU Medicine and Lund University, ScienceDaily reported. In 1,194 Swedish patients, clinical evaluation alone misjudged whether Alzheimer's was causing symptoms in about 26% of cases.",
+    "The study covered more than 3,300 people with symptoms in the US, Sweden, Taiwan and South Korea using PrecivityAD2, made by WashU startup C2N Diagnostics. Clear positive results were right 94% of the time and negatives 92%. The test is meant for people already showing symptoms, and the authors noted that participants were mostly white."
+   ],
+   "points": [
+    "About 26% misjudged by exam alone",
+    "Positives correct 94% of the time",
+    "More than 3,300 people studied"
+   ],
+   "source": "ScienceDaily (WashU Medicine)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm"
+  },
+  {
+   "id": "sports-carlsen-tenth-blitz",
+   "cat": "sports",
+   "title": "Ten for Carlsen",
+   "headline": "Magnus Carlsen wins a record 10th World Blitz title in Istanbul as Zhu Jiner beats Bodhana Sivanandan",
+   "sub": "Carlsen beat Ediz Gurel 2.5-0.5 in the final; Arjun Erigaisi was the top Indian in the Swiss, in sixth",
+   "dek": "The old master reclaims the speed crown",
+   "body": [
+    "Magnus Carlsen beat Türkiye's Ediz Gurel 2.5-0.5 in the final of the FIDE World Blitz Championship in Istanbul on Wednesday to win his 10th blitz world title and 22nd world title overall, Chess.com reported. He took home €70,000. Carlsen had finished second in the Swiss stage on 14 points, behind Hans Niemann's 15.",
+    "Among Indians, Arjun Erigaisi finished sixth on 13 points and Praggnanandhaa ninth on 12.5. In the women's event, China's Zhu Jiner won her first blitz world title, beating 11-year-old International Master Bodhana Sivanandan 3-1 in the final. Koneru Humpy was seventh and Vaishali Rameshbabu ninth in the women's Swiss."
+   ],
+   "points": [
+    "Carlsen beat Gurel 2.5-0.5",
+    "Arjun sixth, Pragg ninth",
+    "Zhu Jiner wins women's title"
+   ],
+   "source": "Chess.com",
+   "url": "https://www.chess.com/news/view/carlsen-zhu-win-2026-fide-world-blitz-chess-championships"
+  },
+  {
+   "id": "sports-mcg-rain-draw",
+   "cat": "sports",
+   "title": "Washed Out at the MCG",
+   "headline": "Rain ends the MCG Test in a draw, leaving New Zealand 1-0 up with the Sydney Test still to come",
+   "sub": "New Zealand were 1 for 27 chasing 201 in 45 overs when rain stopped play; the SCG Test starts January 4",
+   "dek": "Australia can now do no better than draw the series",
+   "body": [
+    "The third Test between Australia and New Zealand at the MCG ended in a draw on Wednesday after rain cut short the final day, cricket.com.au reported. Set 201 in 45 overs after Australia made 346 in their second innings, with Steve Smith scoring 84, New Zealand were 1 for 27 after 6.2 overs when the rain arrived.",
+    "Play was called off at 5 pm. New Zealand lead the series 1-0 after winning the second Test by 77 runs, so Australia's best outcome is a drawn series. The fourth Test at the SCG runs from January 4 to 8. Nathan Smith has 14 wickets in the series, and the Boxing Day Test drew a total crowd of 255,430."
+   ],
+   "points": [
+    "NZ 1-27 chasing 201",
+    "New Zealand lead 1-0",
+    "SCG Test from January 4"
+   ],
+   "source": "cricket.com.au",
+   "url": "https://www.cricket.com.au/news/4629240/match-report-australia-v-new-zealand-day-five-mcg-boxing-day-test-series-stats-highlights-latest-news"
+  },
+  {
+   "id": "sports-indw-sa-decider",
+   "cat": "sports",
+   "title": "Proteas Take Series",
+   "headline": "Sune Luus and Laura Wolvaardt steer South Africa past India by seven wickets to win the T20I series 2-1",
+   "sub": "India made 134 for 7, Tumi Sekhukhune took four wickets, and the hosts won with 16 balls to spare",
+   "dek": "A 120-run stand settles the decider",
+   "body": [
+    "South Africa beat India by seven wickets in the third and deciding women's T20I on Wednesday to take the series 2-1, NerdSports reported. India were held to 134 for 7 in 20 overs, with Smriti Mandhana top-scoring on 37, Deepti Sharma making 29 and Amanjot Kaur 23. Tumi Sekhukhune took four wickets and was named player of the match.",
+    "Chasing 135, South Africa reached 136 for 3 in 17.2 overs. Sune Luus made 66 and Laura Wolvaardt 54, the pair contributing 120 of the runs. Deepti Sharma took two wickets and Renuka Singh one. India had won the first match before South Africa levelled the series with a 29-run win on Tuesday."
+   ],
+   "points": [
+    "India 134/7, SA 136/3",
+    "Luus 66, Wolvaardt 54",
+    "Sekhukhune takes four wickets"
+   ],
+   "source": "NerdSports",
+   "url": "https://nerdsports.com/2026/12/30/south-africa-india-women-t20i-decider/"
+  },
+  {
+   "id": "culture-king-day-seven",
+   "cat": "culture",
+   "title": "King Crosses 200",
+   "headline": "King passes ₹200 crore net in India in its first week as Wednesday takings slip to about ₹8.54 crore",
+   "sub": "Sacnilk's early estimate puts the India net at ₹207.24 crore, with the worldwide gross past ₹400 crore",
+   "dek": "A big first week, with weekday numbers easing",
+   "body": [
+    "Shah Rukh Khan's King earned an estimated ₹8.54 crore net in India on its seventh day, Wednesday, according to early Sacnilk figures, ETV Bharat reported. That takes its India net total to ₹207.24 crore and its India gross to ₹248.36 crore. Hindi shows brought in ₹8.29 crore, with Telugu and Tamil adding the rest.",
+    "The day's estimate is about 38% below Tuesday's ₹13.80 crore. The film, which opened on December 24, earned ₹49.25 crore on day one and ₹38 crore on Sunday before weekday takings eased. The worldwide gross has crossed ₹400 crore, and the Wednesday figures may change once night shows are counted."
+   ],
+   "points": [
+    "Day 7: about ₹8.54 crore net",
+    "India net ₹207.24 crore",
+    "Worldwide past ₹400 crore"
+   ],
+   "source": "ETV Bharat",
+   "url": "https://www.etvbharat.com/en/entertainment/king-box-office-collection-day-7-srk-film-passes-rs-200-cr-mark-in-india-but-weekday-numbers-fall-further-enn26123004994"
+  }
+ ],
+ "briefs": [
+  {
+   "cat": "world",
+   "text": "A brush fire on Hawaii's Big Island grew to about 1,200 acres north of Kailua-Kona; evacuees were allowed home on Tuesday evening.",
+   "url": "https://whav.net/2026/12/30/dec-30-national-world-news-summary/"
+  },
+  {
+   "cat": "world",
+   "text": "US envoy Tom Barrack said no date or format has been set for new US-mediated talks between Syria and Israel.",
+   "url": "https://whav.net/2026/12/30/dec-30-national-world-news-summary/"
+  },
+  {
+   "cat": "world",
+   "text": "The Sudan Doctors Network reported at least 69 deaths in one week this month at the RSF-run Daqris prison in South Darfur.",
+   "url": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-30-2026/"
+  },
+  {
+   "cat": "world",
+   "text": "Chile ordered Anglo American to clean up spills from its Los Bronces copper mine that disrupted water for about 500,000 people.",
+   "url": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-30-2026/"
+  },
+  {
+   "cat": "world",
+   "text": "A Betting Intelligence report said more than 60 new Polymarket accounts won over $140,000 betting that the US would strike Cuba.",
+   "url": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-30-2026/"
+  },
+  {
+   "cat": "india",
+   "text": "PM Modi was set to chair a meeting of the full Council of Ministers on Wednesday, with the EU, US and Canada trade deals on the agenda.",
+   "url": "https://ianslive.in/pm-modi-to-chair-meeting-of-council-of-ministers-today--20261230061616"
+  },
+  {
+   "cat": "business",
+   "text": "Kaynes Technology fell about 10% to a three-year low on Wednesday, while Ashoka Buildcon rose as much as 8% on metro orders.",
+   "url": "https://univest.in/blogs/stock-market-closing-today-sensex-falls-636-points-81546-nifty-ends-25079-metals-pharma-smallcaps-drag-closing-bell-30-december-2026"
+  },
+  {
+   "cat": "sports",
+   "text": "Hans Niemann topped the Swiss stage of the World Blitz with 15 points; Yangyi Yu and Ediz Gurel also reached the knockout on 13.5.",
+   "url": "https://www.chess.com/news/view/carlsen-zhu-win-2026-fide-world-blitz-chess-championships"
+  }
+ ]
+}
