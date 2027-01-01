@@ -1,0 +1,462 @@
+{
+ "date": "2027-01-01",
+ "edition": 30,
+ "updated": "2027-01-01T05:53:00+05:30",
+ "stories": [
+  {
+   "id": "india-gurez-avalanche",
+   "cat": "india",
+   "title": "Snow over Tulail",
+   "headline": "Avalanche at a Gurez village in Kashmir leaves dozens dead and many missing as heavy snow halts rescue",
+   "sub": "Police say 31 bodies have been recovered and 25 people are missing in GG Sheikh village in Bandipora",
+   "dek": "A remote valley counts its losses under fresh snow",
+   "body": [
+    "An avalanche struck GG Sheikh village in the Tulail area of north Kashmir's Gurez valley, in Bandipora district about 168 km from Srinagar, ETV Bharat reported. Officials believe it hit around December 27 and became known only when survivors reached a spot with mobile signal. J&K Police said 31 bodies had been recovered and 25 people were still missing; a child, Suhail, was rescued alive.",
+    "Estimates of the toll differed: Deputy Chief Minister Surinder Choudhary put it at 28 dead and 60 missing, while Chief Minister Omar Abdullah expected around 60 deaths. Heavy snow made helicopter landings impossible and rescue work was put on hold. The IAF evacuated 36 people. PM Modi announced ₹2 lakh from the PMNRF for each victim's family and ₹50,000 for the injured."
+   ],
+   "points": [
+    "31 bodies recovered, 25 missing",
+    "IAF evacuated 36 people",
+    "₹2 lakh PMNRF aid per family"
+   ],
+   "source": "ETV Bharat",
+   "url": "https://www.etvbharat.com/en/bharat/massive-snow-avalanche-hits-gurez-in-jammu-kashmir-dozens-dead-missing-enn26123103313"
+  },
+  {
+   "id": "world-iran-locked-loaded",
+   "cat": "world",
+   "title": "Locked and Loaded",
+   "headline": "Iran warns of a swift response as a report says Trump is seriously weighing renewed strikes with Israel",
+   "sub": "Foreign Minister Araghchi said any US threat is aimed at the whole region; no final US decision has been made",
+   "dek": "Ten months into the war, talk turns to another round",
+   "body": [
+    "Iranian Foreign Minister Abbas Araghchi wrote on X on Thursday that Iran was \"locked and loaded\" and that any aggression would draw a prompt and decisive answer, Middle East Eye reported. He said any US threat was effectively aimed at the whole region. His remarks followed a New York Times report late on Wednesday that President Trump is seriously weighing a renewed war alongside Israel.",
+    "Trump met senior officials on Iran on Wednesday but has not made a final decision, and Israel's military is reportedly on high alert. Vice President JD Vance met Israel's national security adviser, Nitzan Alon, earlier in the week. An April ceasefire is barely holding, Iran still largely controls the Strait of Hormuz, and tankers face near-daily attacks amid a US blockade of Iranian ports."
+   ],
+   "points": [
+    "NYT: Trump weighing new strikes",
+    "No final decision yet",
+    "April ceasefire barely holding"
+   ],
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/iran-warns-it-locked-and-loaded-us-weighs-renewed-attacks"
+  },
+  {
+   "id": "world-cuba-havana-troops",
+   "cat": "world",
+   "title": "Tanks in the Square",
+   "headline": "Cuba posts soldiers and tanks around Havana after the US strikes and orders American diplomats to leave",
+   "sub": "Tanks guarded Revolution Square as Havana cut its remaining diplomatic ties with Washington",
+   "dek": "A capital braces for whatever comes next",
+   "body": [
+    "The Cuban military stepped up its presence on Havana's streets on Thursday, with soldiers on patrol and tanks stationed at key sites such as Revolution Square, AP reported. The deployment followed US airstrikes early on Monday on a naval shipyard in Havana, which President Trump said targeted a missile and drone programme posing a direct threat to the US. He offered no evidence. One person was injured.",
+    "AP called the raid the most significant known US military action against Cuba since the 1961 Bay of Pigs invasion. President Miguel Díaz-Canel called it an international crime, and Cuba denies having offensive weapons that threaten the US. Havana has cut its remaining diplomatic ties and ordered US diplomats out; Deputy Foreign Minister Carlos Fernández de Cossío said he knew of no US plan to fly embassy staff out."
+   ],
+   "points": [
+    "Tanks at Revolution Square",
+    "One injured in Monday's strike",
+    "US diplomats ordered out"
+   ],
+   "source": "AP via KPRC Click2Houston",
+   "url": "https://www.click2houston.com/news/world/2026/12/31/cuban-military-increases-havana-presence-days-after-trump-ordered-strikes/"
+  },
+  {
+   "id": "world-ukraine-truce-kharkiv",
+   "cat": "world",
+   "title": "A Truce Under Strain",
+   "headline": "A Russian drone kills a child in Kharkiv on the first full day of the 48-hour New Year truce, mayor says",
+   "sub": "Ukraine counted 674 Russian violations by early afternoon, while Moscow accused Kyiv of 420",
+   "dek": "Both sides claim restraint as the front never falls silent",
+   "body": [
+    "A Russian Molniya drone hit a private car in Kharkiv's Nemyshlianskyi district on December 31, killing a child and wounding the father, who was driving, and another child, Mayor Ihor Terekhov said, Euromaidan Press reported. About an hour later another drone struck the same spot. The 48-hour pause, one of three holiday truces brokered by Washington, runs until 23:01 Kyiv time on January 1.",
+    "Hours before it began, Russian shelling in central Kherson left a baby girl in critical condition, regional head Oleksandr Prokudin said. Russia's Defense Ministry said its troops were strictly observing the truce and accused Ukraine of 420 violations. Ukraine's military said Russia fired no missiles, glide bombs or mass drone attacks from the start of December 31, but counted 674 violations by early afternoon."
+   ],
+   "points": [
+    "Truce ends 23:01 Kyiv time Jan 1",
+    "Ukraine alleges 674 violations",
+    "Russia alleges 420"
+   ],
+   "source": "Euromaidan Press",
+   "url": "https://euromaidanpress.com/2026/12/31/russian-drone-kills-child-in-kharkiv-on-first-full-day-of-new-year-truce-mayor-says-hours-before-the-pause-russian-shelling-left-a-newborn-in-critical-condition-in-kherson/"
+  },
+  {
+   "id": "world-xi-new-year-message",
+   "cat": "world",
+   "title": "Xi's New Year Message",
+   "headline": "Xi says China's new five-year plan is off to a good start and calls for unity in his 2027 New Year message",
+   "sub": "He put 2026 GDP at about 148 trillion yuan and repeated Beijing's goal of national reunification",
+   "dek": "Beijing's account of the year, in its leader's telling",
+   "body": [
+    "Chinese President Xi Jinping said in his New Year message, delivered in Beijing on December 31, that the 15th Five-Year Plan had got off to a good start in 2026, Xinhua reported. He put China's 2026 GDP at about 148 trillion yuan, roughly $22 trillion, and said the economy grew despite headwinds, pointing to advances in core technologies and AI, including domestic computing clusters and large models.",
+    "On Taiwan, Xi called for peaceful development of cross-Strait ties and for the cause of national reunification, and pledged strong backing for Hong Kong and Macao. He cited a 2026 meeting of the leaders of China, Russia and the US that issued a Declaration Toward Peace. He also noted that the Communist Party's 21st National Congress and the PLA's centenary both fall in 2027."
+   ],
+   "points": [
+    "2026 GDP put at about 148 trillion yuan",
+    "15th Five-Year Plan under way",
+    "Party congress due in 2027"
+   ],
+   "source": "People's Daily (Xinhua)",
+   "url": "https://en.people.cn/n3/2026/1231/c90000-20535643.html"
+  },
+  {
+   "id": "world-unifil-drawdown",
+   "cat": "world",
+   "title": "Blue Helmets Step Back",
+   "headline": "UN peacekeeping mandate in southern Lebanon expires at year's end as a year-long UNIFIL drawdown begins",
+   "sub": "About 7,500 personnel from 45 countries will wind down over 2027, keeping some demining and liaison roles",
+   "dek": "Nearly five decades of peacekeeping enter a final chapter",
+   "body": [
+    "The mandate of UNIFIL, the UN force deployed in southern Lebanon since 1978, ends on December 31, 2026, and a phased withdrawal of its roughly 7,500 personnel from 45 contributing countries is due to finish by the end of 2027, Al-Monitor reported. A compromise resolution brought by France lets the force keep some functions while it winds down.",
+    "Those include helping with demining, supporting Lebanon's navy, keeping the Security Council informed and liaising between the Lebanese and Israeli militaries. The Council set a March 31 deadline to decide what support Lebanon gets afterwards. Lebanon and France welcomed the resolution and Hezbollah called it dangerous, while Israel's UN ambassador, Danny Danon, called the mission a failure and said Israel expects a swift withdrawal from January 1."
+   ],
+   "points": [
+    "About 7,500 personnel, 45 nations",
+    "Drawdown ends by late 2027",
+    "Next-steps decision by March 31"
+   ],
+   "source": "Al-Monitor",
+   "url": "https://al-monitor.com/originals/2026/12/lebanon-peacekeepers-continue-missions-during-2027-drawdown-un-security-council"
+  },
+  {
+   "id": "india-delimitation-commission",
+   "cat": "india",
+   "title": "Redrawing the Map",
+   "headline": "Centre notifies a Delimitation Commission led by retired SC judge Satish Chandra Sharma, with the CEC on it",
+   "sub": "The panel has two years to redraw Lok Sabha and assembly seats under the Delimitation Act, 2026",
+   "dek": "The work that will shape India's next electoral map begins",
+   "body": [
+    "The Centre notified a Delimitation Commission on December 30, with retired Supreme Court judge Satish Chandra Sharma as chairperson, Bar & Bench reported. Chief Election Commissioner Gyanesh Kumar and the State Election Commissioners of the states concerned are ex-officio members. The commission has a two-year term from the notification and will redraw the boundaries of Lok Sabha and state assembly constituencies.",
+    "It works under the Delimitation Act, 2026, part of a three-bill package that received presidential assent on December 12. The Act raises Lok Sabha and assembly seats by 50%, with the Lok Sabha capped at 850, freezes each state's seat share at 1971 Census levels until 2051, lets boundaries be drawn from the 2011 Census and brings in one-third reservation for women for 15 years."
+   ],
+   "points": [
+    "Two-year term",
+    "Lok Sabha capped at 850 seats",
+    "One-third of seats for women"
+   ],
+   "source": "Bar & Bench",
+   "url": "https://www.barandbench.com/news/former-supreme-court-justice-satish-chandra-sharma-appointed-chairperson-of-delimitation-commission"
+  },
+  {
+   "id": "india-bjp-donations",
+   "cat": "india",
+   "title": "The Donations Ledger",
+   "headline": "BJP declares ₹2,414 crore in donations for 2025-26, down about 60% but still 18 times Congress's total",
+   "sub": "Election Commission data on gifts above ₹20,000 show Congress at ₹131 crore and AAP at ₹12.10 crore",
+   "dek": "Party funding cools after an election year",
+   "body": [
+    "The BJP declared ₹2,414 crore in donations above ₹20,000 for 2025-26, according to Election Commission data reported by The Tribune. That is roughly 60% below the ₹6,074 crore it reported in 2024-25, a Lok Sabha election year, and a little above the ₹2,244 crore it declared in 2023-24.",
+    "Congress declared ₹131 crore, making the BJP's total about 18.5 times larger, and AAP ₹12.10 crore, while the BJD reported none. Prudent Electoral Trust was the largest single donor in 2025-26 at ₹727.30 crore, down from ₹2,180.71 crore a year earlier. Lodha Developers gave ₹76.60 crore and Rungta Sons ₹75 crore."
+   ],
+   "points": [
+    "BJP ₹2,414 crore, down about 60%",
+    "Congress ₹131 crore",
+    "AAP ₹12.10 crore"
+   ],
+   "source": "The Tribune",
+   "url": "https://tribuneindia.com/news/india/despite-60-dip-bjp-donations-dwarf-congress-aap-receipts"
+  },
+  {
+   "id": "india-maldives-aide-chennai",
+   "cat": "india",
+   "title": "Turned Back at Chennai",
+   "headline": "Maldivian President's aide says he was held for six hours at Chennai airport and refused entry to India",
+   "sub": "The MEA says it is looking into the case; an Indian source suggested he may have used the wrong visa",
+   "dek": "A small airport episode in a delicate relationship",
+   "body": [
+    "Mohamed Ikram Abdul Latheef, Under Secretary for Strategic Communications in Maldivian President Mohamed Muizzu's office, says Indian immigration officials stopped him at Chennai airport on Sunday after he arrived from Sri Lanka, PTI reported from Male. He says he was kept in a separate room for six hours, his phone was handed to officials, and he was then sent back to the Maldives.",
+    "He called the trip a private family holiday and his first visit to India, and said he was asked about his government role, his past work and a Maldivian diplomat arrested in a child abuse case. An Indian government source suggested he was likely trying to enter on the wrong visa. MEA spokesperson Randhir Jaiswal said on Tuesday that the government was looking into the matter."
+   ],
+   "points": [
+    "Held six hours, he says",
+    "MEA examining the case",
+    "Wrong visa suspected, source says"
+   ],
+   "source": "The Week (PTI)",
+   "url": "https://www.theweek.in/wire-updates/international/2026/12/29/maldivian-presidential-aide-says-denied-entry-to-india-held-at-chennai-airport-for-six-hours.html"
+  },
+  {
+   "id": "business-sensex-year-end",
+   "cat": "business",
+   "title": "A Green Goodbye",
+   "headline": "Sensex jumps 703 points on the last day of 2026, but both benchmarks end the year down more than 3%",
+   "sub": "Metal and auto stocks led the rally; the rupee closed at 93.46 per dollar, its ninth straight yearly fall",
+   "dek": "A strong final session cannot rescue a difficult year",
+   "body": [
+    "Indian shares ended 2026 on a high on Thursday, with the Sensex up 702.77 points, or 0.86%, at 82,249.19 and the Nifty 50 up 231.25 points, or 0.92%, at 25,309.90, Kotak Neo reported. Even so, both indices finished the year down more than 3%. Nifty Metal rose 2.15% and Nifty Auto 1.46%, while Nifty Pharma fell 1.05%.",
+    "BSE, Bajaj Auto, Hindalco, TCS and Kotak Mahindra Bank were among the top gainers; UltraTech Cement, Sun Pharma, Grasim, Titan and IndusInd Bank lagged. The rupee closed at 93.46 per dollar, down about 4% for the year, after a record low of 96.96 in May. Higher oil prices and foreign capital outflows weighed on it."
+   ],
+   "points": [
+    "Sensex 82,249.19, up 0.86%",
+    "Nifty 25,309.90, up 0.92%",
+    "Both down 3%+ for 2026"
+   ],
+   "source": "Kotak Neo",
+   "url": "https://www.kotakneo.com/news/market-news/closing-bell-31-december-2026-sensex-jumps-703-points-and-nifty-50-crosses-25300-as-market-ends-2026-on-a-strong-note/"
+  },
+  {
+   "id": "business-oil-iran-surge",
+   "cat": "business",
+   "title": "Crude Leaps 6%",
+   "headline": "Oil jumps about 6% as a report says Trump is weighing fresh strikes on Iran, taking Brent close to $90",
+   "sub": "Brent is up about 45% in 2026 and on course for its biggest annual gain since 2021",
+   "dek": "Markets price in the risk of a wider war",
+   "body": [
+    "Brent crude rose 6.05% to $89.42 a barrel and US crude gained a similar amount to $80.95 on Thursday, Invezz reported, after The New York Times said President Trump was seriously weighing a return to major military strikes on Iran. The paper, citing US and Israeli officials, said the scale and timing were unclear and that Trump had not made a final decision.",
+    "US officials are frustrated by Iranian attacks on shipping in the Strait of Hormuz and by stalled diplomacy, the report said. Brent is up about 45% this year and US crude close to 40%, both heading for their biggest annual gains since 2021. Separately, Iran-aligned Houthis claimed attacks on Saudi energy sites, and UKMTO said a projectile hit a tanker at the Jazan refinery."
+   ],
+   "points": [
+    "Brent $89.42, up 6.05%",
+    "US crude $80.95",
+    "Brent up about 45% in 2026"
+   ],
+   "source": "Invezz",
+   "url": "https://invezz.com/news/2026/12/31/oil-prices-jump-6-after-report-says-trump-seriously-weighing-fresh-iran-strikes/"
+  },
+  {
+   "id": "tech-france-id-breach",
+   "cat": "tech",
+   "title": "France's ID Site Down",
+   "headline": "France pulls its ID and passport website offline after a breach, as a hacker claims 120 million data rows",
+   "sub": "Paris prosecutors say 12 to 18 million lines of data are for sale; the same site was hacked in April",
+   "dek": "Europe's identity systems face a fresh test",
+   "body": [
+    "France suspended France Titres, the ANTS website that handles ID cards, passports and driving licences, as a precaution on Thursday after the interior ministry confirmed that personal data from its online services appeared to have been compromised, AFP reported. The breach-tracking account FrenchBreaches said a hacker claimed 120.4 million rows from the licence system and 70,000 ID and passport scans.",
+    "Paris prosecutor Laure Beccuau said 12 to 18 million lines of data were being offered on cybercrime forums by a hacker using the name breach3d. The same site was hit in April, when data on about 12 million people was stolen and a 15-year-old suspect was arrested. Prime Minister Sébastien Lecornu had warned on Wednesday of an unprecedented wave of AI-powered cyberattacks."
+   ],
+   "points": [
+    "Site suspended as a precaution",
+    "12-18 million lines on sale",
+    "Second breach this year"
+   ],
+   "source": "CP24 (AFP)",
+   "url": "https://www.cp24.com/news/world/2026/12/31/france-id-card-website-offline-after-data-breach-ministry-says/"
+  },
+  {
+   "id": "tech-snap-states-settlement",
+   "cat": "tech",
+   "title": "Snap's Teen Settlement",
+   "headline": "Snap agrees to pay about $350 million to 34 states over claims that Snapchat was built to hook teenagers",
+   "sub": "The deal also covers four territories and DC, and brings teen time limits, private accounts and parent tools",
+   "dek": "Another social platform pays up over young users",
+   "body": [
+    "Snap announced a settlement of about $350 million with 34 states, four territories and Washington, DC, to be paid in eight yearly instalments, KOMO News reported. The states alleged that Snapchat was designed to be addictive for minors and that the company misled the public about it. If the remaining states and territories join, the payout would rise to about $500 million.",
+    "Snap must set teen defaults including daily time limits, night-time restrictions and a quiet mode during school hours, plus break reminders, private-by-default accounts, on-device nudity detection and stronger age checks. Parents get more visibility and controls. Meta settled a similar case with nearly every state for more than $18 billion in August. Snap said it would keep working with more states."
+   ],
+   "points": [
+    "About $350 million over eight years",
+    "Could reach about $500 million",
+    "Teen time limits by default"
+   ],
+   "source": "KOMO News",
+   "url": "https://komonews.com/news/nation-world/snap-reaches-350m-settlement-with-34-states-over-snapchat-addiction-claims-meta-attorneys-general-rrt"
+  },
+  {
+   "id": "science-sweet-protein",
+   "cat": "science",
+   "title": "The Sweetest Key",
+   "headline": "Cryo-EM shows how thaumatin, a fruit protein far sweeter than sugar, switches on the human sweet receptor",
+   "sub": "Columbia researchers found it clamps the receptor shut from outside instead of slipping into its pocket",
+   "dek": "A molecular puzzle that could lead to new sweeteners",
+   "body": [
+    "Scientists at Columbia University's Zuckerman Institute used cryo-electron microscopy to image thaumatin, a sweet protein from a West African fruit, bound to the human sweet taste receptor, in a study published in Cell on December 31. Molecule for molecule, the protein is more than 100,000 times sweeter than table sugar.",
+    "The team found that thaumatin is too large to enter the receptor's binding pocket, where sugars and artificial sweeteners sit. Instead it grips several parts of the receptor and forces the pocket closed from outside. Co-lead authors Zhengyuan Lu and Juen Zhang worked with Charles Zuker, the corresponding author, and Anthony Fitzpatrick. They say the work could help engineer new protein-based sweeteners."
+   ],
+   "points": [
+    "Published in Cell",
+    "Imaged with cryo-EM",
+    "Could inspire new sweeteners"
+   ],
+   "source": "Brightsurf (Columbia Zuckerman Institute)",
+   "url": "https://www.brightsurf.com/news/1GRY2KX8/much-sweeter-than-sugar-fruit-protein-gives-up-secrets.html"
+  },
+  {
+   "id": "science-multi-ion-clocks",
+   "cat": "science",
+   "title": "Keeping Better Time",
+   "headline": "Weizmann team compares two multi-ion optical clocks to 17 decimal places, a step toward redefining the second",
+   "sub": "The strontium and calcium clocks reached a caesium clock's precision in about five minutes",
+   "dek": "More ions, steadier ticks",
+   "body": [
+    "Researchers at Israel's Weizmann Institute of Science built two optical clocks that each use several ions and directly compared their ticking rates, in a study in Physical Review Letters. One clock used six strontium ions in a line; the other used one, three or nine calcium ions. Over about 170 hours of measurements, they fixed the clocks' frequency ratio to 17 decimal places.",
+    "The team from Prof. Roee Ozeri's lab, led by Nitzan Akerman and Yosef Sokolik, says the clocks match a caesium clock's precision in about five minutes instead of many hours. The result let them pin down the calcium frequency three times more precisely than before. Such clocks could help redefine the second, possibly as early as 2030, and map Earth's gravity in finer detail."
+   ],
+   "points": [
+    "Ratio measured to 17 decimals",
+    "About 170 hours of data",
+    "Second could be redefined by 2030"
+   ],
+   "source": "Brightsurf (Weizmann Institute)",
+   "url": "https://www.brightsurf.com/news/1EOM6YQL/just-a-second.html"
+  },
+  {
+   "id": "health-resolutions-study",
+   "cat": "health",
+   "title": "Resolutions That Stick",
+   "headline": "Nearly six in ten people were still keeping their New Year's resolutions after a year, a Swedish study finds",
+   "sub": "Setting SMART goals gave the best result, about 70%, in a PLOS One study led by Stockholm University",
+   "dek": "Good news for anyone making fresh promises today",
+   "body": [
+    "A Stockholm University study in PLOS One followed people through a year of New Year's resolutions with monthly check-ins, ScienceDaily reported. Of 554 people who filled in the first questionnaire, 453 answered the final survey. Adherence faded but held up: 81% were following through fully or partly at the end of January, 67% by April and 59.4% by December.",
+    "Participants received one of four kinds of advice. Those told to set SMART goals had the highest success rate, about 70%, against 57.8% for those given no advice; support-person and intermediate-goal advice did no better. Exercise, weight loss and healthier eating were the most common resolutions, and men and women did almost equally well. The team plans a 2027 study with an AI coach."
+   ],
+   "points": [
+    "59.4% on track in December",
+    "SMART goals: about 70% success",
+    "453 people finished the study"
+   ],
+   "source": "ScienceDaily (Stockholm University)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+  },
+  {
+   "id": "health-medicaid-work-rules",
+   "cat": "health",
+   "title": "Medicaid's Work Test",
+   "headline": "US Medicaid work requirements take effect on January 1, though at least 26 states are delaying enforcement",
+   "sub": "Adults aged 19 to 64 in the expansion group must log 80 hours a month of work, study or volunteering",
+   "dek": "A major change to American health coverage begins",
+   "body": [
+    "Work requirements for Medicaid, created by the 2025 One Big Beautiful Bill Act, officially take effect on January 1, 2027, FactCheck.org reported. They apply to adults aged 19 to 64 in the Affordable Care Act expansion group, who must show 80 hours a month of work, volunteering or job training, or half-time study. Parents of children under 14, veterans with a total disability and the medically frail are among those exempt.",
+    "States may hold off on removals for up to six months, and at least 26 said they would, according to a Georgetown tracker, while 19 states plus DC sought waivers to delay the start. The Congressional Budget Office projects about 2 million fewer people insured in 2027 and about 5 million fewer by 2030. Nebraska, Montana and Iowa began early."
+   ],
+   "points": [
+    "80 hours a month required",
+    "CBO: 2 million fewer insured in 2027",
+    "At least 26 states delaying"
+   ],
+   "source": "FactCheck.org",
+   "url": "https://www.factcheck.org/2026/12/medicaid-work-requirements-are-coming-soon-heres-what-to-know/"
+  },
+  {
+   "id": "sports-premier-league-dec30",
+   "cat": "sports",
+   "title": "Six Clear at the Top",
+   "headline": "Arsenal go six points clear with a 2-1 win at Fulham as Liverpool hit back from 2-0 down to beat Villa 5-2",
+   "sub": "Manchester United beat Sunderland 2-0 and Chelsea won 4-0 at Ipswich on a busy night",
+   "dek": "A wild night to close the football year",
+   "body": [
+    "Arsenal came from behind to beat Fulham 2-1 on Wednesday and end 2026 six points clear at the top of the Premier League, AP reported. Calvin Bassey put Fulham ahead before Piero Hincapie and Christos Tzolis scored, the winner coming from a quick counter started by a David Raya long throw. At Villa Park, Aston Villa led Liverpool 2-0 through Pau Torres and a John McGinn penalty.",
+    "The game turned when Tyrone Mings was sent off before half-time. Trey Nyoni pulled one back in stoppage time, and Alexis Mac Allister, Federico Chiesa, Lewis Koumas and Florian Wirtz scored after the break. Marcus Rashford scored and set up Bruno Fernandes as Manchester United beat Sunderland 2-0, and Chelsea won 4-0 at Ipswich, with Moises Caicedo scoring twice."
+   ],
+   "points": [
+    "Arsenal six points clear",
+    "Liverpool win 5-2 from 2-0 down",
+    "Villa's Mings sent off"
+   ],
+   "source": "AP via KSAT",
+   "url": "https://www.ksat.com/sports/2026/12/30/man-united-wins-again-arsenal-extends-lead-at-top-of-the-premier-league-liverpool-victorious/"
+  },
+  {
+   "id": "sports-williamson-knighthood",
+   "cat": "sports",
+   "title": "Arise, Sir Kane",
+   "headline": "Kane Williamson is knighted in the New Year Honours for his contribution to cricket",
+   "sub": "The former New Zealand captain, 36, played 110 Tests, 175 ODIs and 93 T20Is over a 16-year career",
+   "dek": "A quiet great receives one of his country's top honours",
+   "body": [
+    "Former New Zealand captain Kane Williamson has been knighted in the New Year Honours and will now be known as Sir Kane, Willow Sports reported on Yahoo Sports. The honour recognises his contribution to the game. The 36-year-old played 110 Tests, 175 ODIs and 93 T20Is across a 16-year international career before retiring in June after the opening Test of New Zealand's series against England.",
+    "Williamson led New Zealand to the 2019 ODI World Cup final, which they lost to England in a Super Over, and was named Player of the Tournament after scoring 578 runs with two centuries and two half-centuries. He is widely regarded as one of the finest batters of his generation."
+   ],
+   "points": [
+    "Now Sir Kane Williamson",
+    "110 Tests, 175 ODIs, 93 T20Is",
+    "578 runs at the 2019 World Cup"
+   ],
+   "source": "Willow Sports via Yahoo Sports",
+   "url": "https://sports.yahoo.com/cricket/articles/sir-kane-williamson-former-zealand-094300632.html"
+  },
+  {
+   "id": "sports-bbl-stokes-strikers",
+   "cat": "sports",
+   "title": "Stokes Sets the Pace",
+   "headline": "Ben Stokes hits 59 and takes 3 for 28 as Adelaide Strikers thrash Melbourne Stars by 64 runs in the BBL",
+   "sub": "The win, the Strikers' third of the season, took them to the top of the table on New Year's Eve",
+   "dek": "An all-round night at Adelaide Oval",
+   "body": [
+    "Ben Stokes made 59 off 46 balls as an opener and then took 3 for 28 as the Adelaide Strikers beat the Melbourne Stars by 64 runs in the Big Bash League at Adelaide Oval on December 31, Onmanorama reported. Sent in after losing the toss, the Strikers made 167 for 5, with Mark Chapman adding a quick 23 not out off eight balls.",
+    "Stokes fell to Peter Siddle in the 16th over, then dismissed Finn Allen for 13 and bowled Matthew Spoors and Craig Overton in his second spell. Haris Rauf took four wickets. Stokes was player of the match, and the win lifted the Strikers to the top of the table. He is captain of Kolkata Knight Riders in the IPL."
+   ],
+   "points": [
+    "Stokes 59 off 46 and 3 for 28",
+    "Strikers 167 for 5",
+    "Strikers go top"
+   ],
+   "source": "Onmanorama",
+   "url": "https://www.onmanorama.com/sports/cricket/2026/12/31/ben-stokes-inspires-adelaide-strikers-victory-bbl.html"
+  },
+  {
+   "id": "culture-world-welcomes-2027",
+   "cat": "culture",
+   "title": "Hello, 2027",
+   "headline": "The world begins welcoming 2027, with Auckland and Sydney the first major cities to light up the sky",
+   "sub": "Sydney fired more than nine tonnes of fireworks while armed police patrolled the harbour crowds",
+   "dek": "Fireworks and firm security mark the turn of the year",
+   "body": [
+    "Kiritimati in the Pacific was among the first places to greet 2027, and Auckland and Sydney were the first major cities to do so, ITV News reported, citing AP. Auckland marked midnight with fireworks around its Sky Tower. Sydney launched more than nine metric tonnes of fireworks from the Harbour Bridge, the Opera House, other landmarks and barges in a 12-minute show, its biggest ever.",
+    "Some spectators camped at harbourside spots from Wednesday night, and large crowds gathered despite light rain. Hundreds of police carrying semiautomatic rifles patrolled the streets, part of an Armed Response Command formed after the December 14, 2025 Bondi Beach shooting that killed 15 people. New York's Times Square ball drop comes 16 hours after Sydney's display."
+   ],
+   "points": [
+    "9+ tonnes of fireworks in Sydney",
+    "A 12-minute harbour display",
+    "Armed police on patrol"
+   ],
+   "source": "ITV News (AP)",
+   "url": "https://www.itv.com/news/2026-12-31/fireworks-light-up-auckland-and-sydney-as-the-world-bids-farewell-to-2026"
+  },
+  {
+   "id": "culture-rose-parade-postponed",
+   "cat": "culture",
+   "title": "Rain on the Roses",
+   "headline": "Rose Parade moves to January 2 as a powerful storm hits Southern California, a first in its 138-year history",
+   "sub": "Organisers said a New Year's Day parade was not safe; the Rose Bowl game was still set for Friday",
+   "dek": "A century-old tradition bows to the weather",
+   "body": [
+    "The Tournament of Roses has moved the 2027 Rose Parade in Pasadena from Friday, January 1, to Saturday, January 2, on the same route, CBS Los Angeles reported. Organisers said holding it on Friday was not a safe or viable option after reviewing National Weather Service forecasts with Pasadena's city, fire and police departments. It is the first weather postponement in the parade's 138-year history.",
+    "The parade has been cancelled only four times, three during the Second World War and once in 2021 because of COVID-19. Forecasters gave a more than 90% chance of rain in every six-hour period through Friday evening. The Rose Bowl playoff game between Texas and Wake Forest was still set for 5 pm on Friday as of Wednesday, and several Los Angeles New Year's Eve events were called off."
+   ],
+   "points": [
+    "Moved to Saturday, January 2",
+    "First weather delay in 138 years",
+    "Rose Bowl still set for Friday"
+   ],
+   "source": "CBS Los Angeles",
+   "url": "https://www.cbsnews.com/losangeles/news/rose-parade-postponed-2027-new-years-day-southern-california-storm/"
+  }
+ ],
+ "briefs": [
+  {
+   "cat": "world",
+   "text": "Russia and Ukraine each freed 350 servicemen on Thursday, taking the week's prisoner swaps to 1,400; another is planned for January 7.",
+   "url": "https://www.lbc.co.uk/article/putin-issues-chilling-new-year-message-5Hjdq9f_2/"
+  },
+  {
+   "cat": "world",
+   "text": "In his New Year address, Putin said Russia would prevail in Ukraine, while Zelensky voiced hope that a peace deal could come in 2027.",
+   "url": "https://www.lbc.co.uk/article/putin-issues-chilling-new-year-message-5Hjdq9f_2/"
+  },
+  {
+   "cat": "world",
+   "text": "Iran's military claimed seven more tankers hit mines east of Hormuz overnight; CENTCOM has disputed such claims, and none were verified.",
+   "url": "https://signalscv.com/2026/12/iran-says-its-more-ready-than-ever-for-war-amid-reports-trump-weighing-new-strikes/"
+  },
+  {
+   "cat": "india",
+   "text": "IAF helicopters evacuated 195 civilians and airlifted 580 kg of rations across avalanche-hit Jammu and Kashmir and Ladakh, officials said.",
+   "url": "https://kiosknews.app/article/4197c184aa6baa2f"
+  },
+  {
+   "cat": "india",
+   "text": "Parliament's Winter Session ended on December 30 after seven sittings over 10 days, with both Houses passing seven Bills.",
+   "url": "https://english.dainikjagranmpcg.com/top-stories/december-31-news-itr-deadline-global-updates-new-year/article-55431"
+  },
+  {
+   "cat": "sports",
+   "text": "India's 15-year-old opener Vaibhav Sooryavanshi climbed 27 places to a career-best 14th in the ICC men's T20I batting rankings.",
+   "url": "https://www.mykhel.com/more-sports/december-31-sports-bulletin-2026-nathan-lyon-sooryavanshi-carlsen-history-463507.html"
+  },
+  {
+   "cat": "health",
+   "text": "A UK Biobank preprint, not yet peer reviewed, tied healthy habits to lower risk of cataract, AMD and diabetic retinopathy, not glaucoma.",
+   "url": "https://www.news-medical.net/news/20261231/Healthier-habits-linked-to-lower-risk-of-three-eye-diseases-with-one-surprising-exception.aspx"
+  }
+ ]
+}
