@@ -1,0 +1,505 @@
+{
+ "date": "2027-01-02",
+ "edition": 31,
+ "updated": "2027-01-02T05:50:00+05:30",
+ "stories": [
+  {
+   "id": "world-iran-strikes-resume",
+   "cat": "world",
+   "title": "The War Resumes",
+   "headline": "US and Israel resume major strikes on Iran, hitting Tehran and other cities, as Iran fires missiles at Israel",
+   "sub": "An Israeli official called it Operation True Alliance; Trump warned Iran against striking regional energy",
+   "dek": "After months of skirmishes, the Iran war returns in full",
+   "body": [
+    "The US and Israeli militaries struck multiple targets in Iran on Friday, Axios reported. A US official said President Trump decided on Thursday evening to resume fighting, and the strikes followed a meeting with his national security team. Iranian state media reported strikes in Tehran, Qom, Isfahan, Karaj and several other cities. An Israeli official called the campaign Operation True Alliance.",
+    "IDF spokesperson Brig. Gen. Effie Defrin said the aim was to degrade Iran's nuclear programme and that Israel was prepared for a prolonged campaign. The IDF detected ballistic missiles launched from Iran; sirens sounded and Israeli airspace closed. Trump warned that Iran's energy and infrastructure would be destroyed if it hit regional energy sites. Democratic leaders, about to take control of Congress, said they would push to end the war."
+   ],
+   "points": [
+    "Tehran, Qom, Isfahan, Karaj hit",
+    "Iran fires ballistic missiles",
+    "Israeli airspace closed"
+   ],
+   "source": "Axios",
+   "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+  },
+  {
+   "id": "world-ukraine-truce-ends",
+   "cat": "world",
+   "title": "The Truce Runs Out",
+   "headline": "Ukraine and Russia's 48-hour New Year truce expires as Ukraine's Air Force warns of a ballistic missile threat",
+   "sub": "Six civilians were killed and 15 injured in Ukraine during the pause; a Christmas truce starts January 5",
+   "dek": "A pause that quieted the skies but never the front line",
+   "body": [
+    "The 48-hour New Year truce between Ukraine and Russia ended at 23:01 Kyiv time on January 1, LB.ua reported. A minute before it expired, Ukraine's Air Force warned of a ballistic missile threat and reported a missile over the Chernihiv region. By 23:04, the first drones were being reported over Kharkiv, Ukraine's second-largest city.",
+    "Six civilians were killed and 15 injured in Ukraine during the pause. Ukrainian figures counted 5,726 Russian violations by 08:00 on January 1, including 4,681 drone strikes, 990 shellings and 55 assaults, with 96 front-line clashes on December 31 alone. Moscow has accused Kyiv of breaches of its own. The next phase, an Orthodox Christmas truce, is due to run from 23:01 on January 5 to 23:01 on January 7."
+   ],
+   "points": [
+    "Truce ended 23:01 on January 1",
+    "6 civilians killed, 15 hurt",
+    "Next truce January 5-7"
+   ],
+   "source": "LB.ua",
+   "url": "https://en.lb.ua/news/2027/01/01/57216_ukraine-russia_new_year_truce.html"
+  },
+  {
+   "id": "world-cuba-dialogue-offer",
+   "cat": "world",
+   "title": "Havana Opens a Door",
+   "headline": "Cuba says serious dialogue with the US is possible after the Havana strike, as Trump orders a legal review",
+   "sub": "Trump asked the attorney general to weigh using a 1954 anti-communist law against groups tied to Havana",
+   "dek": "Talk of talks, only days after the bombs fell",
+   "body": [
+    "Cuban Deputy Foreign Minister Carlos Fernández de Cossío told AP on Thursday that a structured and serious dialogue with Washington was possible, provided the US respects Cuba and international law, Al Jazeera reported. He called Monday's US strike on a Havana military facility and naval shipyard an act of brutal aggression. President Miguel Díaz-Canel had earlier ruled out talks under coercion.",
+    "President Trump, who says the strike targeted an offensive drone and missile programme, issued a memorandum on Thursday asking the attorney general to assess whether the Communist Control Act of 1954 could be used against people and groups linked to Cuba's government. He says Secretary of State Marco Rubio is in frequent contact with Cuban leaders, which Havana denies. France, Russia and China have denounced the strike."
+   ],
+   "points": [
+    "Havana open to structured talks",
+    "Trump orders review of 1954 law",
+    "Cuba denies contacts with Rubio"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want"
+  },
+  {
+   "id": "world-lithuania-eu-presidency",
+   "cat": "world",
+   "title": "Lithuania's Turn",
+   "headline": "Lithuania takes over the EU Council presidency from Ireland and puts European security first",
+   "sub": "Its six-month term runs to June 30 and also targets competitiveness and the next long-term EU budget",
+   "dek": "A frontline state now sets the pace in Brussels",
+   "body": [
+    "Lithuania took over the rotating presidency of the Council of the European Union from Ireland on January 1 and will hold it until June 30, LB.ua reported. Its priorities include the EU taking more responsibility for its own security, stronger economic competitiveness, and green and digital transitions that make Europe safer, more competitive and more socially responsible.",
+    "Vilnius also wants the EU's 2028-2034 multiannual financial framework to be fit for purpose. Lithuania says it has given Ukraine more than €1 billion in military aid and sets aside at least 0.25% of GDP a year for such support. From January 1, Russian and Belarusian citizens organising scientific, educational, cultural or sporting events in Lithuania must sign a declaration condemning the war."
+   ],
+   "points": [
+    "Term runs January 1 to June 30",
+    "Security tops the agenda",
+    "€1 billion+ in aid to Ukraine"
+   ],
+   "source": "LB.ua",
+   "url": "https://en.lb.ua/news/2027/01/01/57114_lithuania_takes_over_eu_council.html"
+  },
+  {
+   "id": "world-yemen-airstrikes",
+   "cat": "world",
+   "title": "Strikes Across Yemen",
+   "headline": "Airstrikes in Yemen kill at least 17 people, Houthi-run officials say, blaming Saudi Arabia",
+   "sub": "The Saudi-led coalition says it intercepted Houthi attacks, including a cruise missile aimed at Riyadh",
+   "dek": "A four-year truce is now a memory",
+   "body": [
+    "Airstrikes in Yemen have killed at least 17 people, Houthi-run officials said, AP reported; the agency could not independently verify the figures. A strike on al-Salif port in Hodeida on Thursday evening killed at least six, and another in Amran, about 50 km from Sanaa, killed 11 on Friday, including a child. The Houthis blamed Saudi Arabia for both.",
+    "Yemen's military said a mosque in Taiz was struck during prayers on Friday, killing or wounding dozens, but gave no exact toll. The Saudi-led coalition said it intercepted Houthi attacks on Thursday, including a cruise missile aimed at Riyadh and an explosive boat in the Red Sea. Saudi Arabia did not immediately respond to requests for comment. Fighting has escalated since the summer of 2026, ending a four-year truce."
+   ],
+   "points": [
+    "At least 17 killed, officials say",
+    "Houthis blame Saudi Arabia",
+    "Coalition reports interceptions"
+   ],
+   "source": "CP24 (AP)",
+   "url": "https://www.cp24.com/news/world/2027/01/02/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
+  },
+  {
+   "id": "india-gurez-toll-probe",
+   "cat": "india",
+   "title": "Counting in Gurez",
+   "headline": "Gurez avalanche toll rises to 72 as Omar Abdullah orders an inquiry into delayed avalanche-protection works",
+   "sub": "Ten people are still missing; Gund Gul Sheikh has 47 dead and neighbouring Abdulahan 13",
+   "dek": "Grief turns to hard questions in a snowbound valley",
+   "body": [
+    "The death toll from avalanches in north Kashmir's Gurez valley has risen to 72, with 10 people still missing, Onmanorama reported. Gund Gul Sheikh, a village of 163 people, was hit on December 27 and has 47 dead and eight missing; neighbouring Abdulahan, struck a day later, lost 13. About 120 survivors have been airlifted out, and the area had its heaviest snowfall since 1990.",
+    "Chief Minister Omar Abdullah ordered an inquiry, due within seven days, into an alleged delay in forest clearance for avalanche-mitigation works in Gund Gul Sheikh that were sought on October 10. Lieutenant Governor Manoj Sinha ordered the district forest officer attached to the forest chief's office. The first alert reached officials only on December 31, when a resident trekked to mobile range."
+   ],
+   "points": [
+    "72 dead, 10 missing",
+    "Inquiry due within seven days",
+    "About 120 survivors airlifted"
+   ],
+   "source": "Onmanorama",
+   "url": "https://www.onmanorama.com/news/india/2027/01/01/gurez-avalanche-death-toll-rises.html"
+  },
+  {
+   "id": "india-delimitation-begins",
+   "cat": "india",
+   "title": "The Commission Begins",
+   "headline": "Delimitation Commission starts work, asking Speakers to nominate associate members for each state and UT",
+   "sub": "Chair Satish Chandra Sharma wrote to the Lok Sabha Speaker and assembly presiding officers on January 1",
+   "dek": "The first paperwork of India's next electoral map",
+   "body": [
+    "The Delimitation Commission has begun functioning, PTI reported. On January 1, its chairperson, retired Supreme Court judge Satish Chandra Sharma, wrote to the Lok Sabha Speaker and to the presiding officers of state and Union Territory assemblies seeking nominations of associate members. He also welcomed the State Election Commissioners as ex-officio members, alongside Chief Election Commissioner Gyanesh Kumar.",
+    "Under Section 5 of the Delimitation Act, 2026, each state or UT gets 10 associate members, five from the Lok Sabha and five from its assembly, who join deliberations but cannot vote. The commission has two years to redraw parliamentary and assembly constituencies ahead of the planned 33% reservation for women in 2029. It has opened social media accounts and an official email address."
+   ],
+   "points": [
+    "10 associate members per state",
+    "Associates cannot vote",
+    "Two years to redraw seats"
+   ],
+   "source": "Free Press Journal (PTI)",
+   "url": "https://www.freepressjournal.in/india/delimitation-commission-begins-functioning-chairperson-writes-to-lok-sabha-state-assembly-speakers-to-nominate-associate-members"
+  },
+  {
+   "id": "india-bangladesh-reset",
+   "cat": "india",
+   "title": "A Reset from Dhaka",
+   "headline": "Bangladesh PM Tarique Rahman seeks a fresh start with India in a New Year message, and Modi replies on X",
+   "sub": "He also sent greetings to five other South Asian leaders; India's MEA called his gift a diplomatic courtesy",
+   "dek": "Neighbours trade greetings and a hint of thaw",
+   "body": [
+    "Bangladesh Prime Minister Tarique Rahman sent New Year messages to the leaders of India, Pakistan, Nepal, Bhutan, Sri Lanka and the Maldives, calling for closer regional cooperation, The Daily Star reported. In his note to Narendra Modi, he said he hoped 2027 would bring a reset in Bangladesh-India relations. Modi thanked him on X.",
+    "Modi said he looked forward to advancing shared aspirations for peace, progress and prosperity. Rahman's gift to Modi was a Jamdani kurta, which MEA spokesperson Randhir Jaiswal described as a diplomatic courtesy, without saying whether India would reciprocate. Jaiswal also said India was monitoring Bangladesh's military purchases from China and Türkiye."
+   ],
+   "points": [
+    "Messages to six SAARC leaders",
+    "Modi replies on X",
+    "A Jamdani kurta as a gift"
+   ],
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/news/bangladesh/diplomacy/news/tarique-modi-exchange-new-year-greetings-4375536"
+  },
+  {
+   "id": "india-pakistan-nuclear-lists",
+   "cat": "india",
+   "title": "Lists Across the Line",
+   "headline": "India and Pakistan swap lists of nuclear installations for the 36th straight year despite strained ties",
+   "sub": "The exchange under a 1988 agreement took place through diplomatic channels in New Delhi and Islamabad",
+   "dek": "An old habit of restraint survives a hard year",
+   "body": [
+    "India and Pakistan exchanged lists of their nuclear installations and facilities on January 1, the 36th consecutive annual exchange, Deccan Herald reported, citing the Ministry of External Affairs. The lists were handed over at the same time through diplomatic channels in New Delhi and Islamabad, under the Agreement on the Prohibition of Attack against Nuclear Installations and Facilities.",
+    "The agreement was signed on December 31, 1988, and came into force on January 27, 1991, with the first exchange taking place on January 1, 1992. It requires both countries to share the lists every New Year's Day. This year's swap came amid strained relations following the four-day military confrontation between the neighbours in May 2025."
+   ],
+   "points": [
+    "36th consecutive exchange",
+    "Pact signed in 1988",
+    "In force since January 1991"
+   ],
+   "source": "Deccan Herald",
+   "url": "https://www.deccanherald.com/india/india-pakistan-exchange-lists-of-nuclear-installations-amid-strained-ties-4274273"
+  },
+  {
+   "id": "business-gst-december",
+   "cat": "business",
+   "title": "GST Jumps 24%",
+   "headline": "Gross GST collections rise 24% to over ₹2.16 lakh crore in December, with import receipts up 38%",
+   "sub": "Net GST after refunds was ₹1.75 lakh crore, up 19.9%, as refunds climbed 44%",
+   "dek": "A strong tax month, helped along by a low base",
+   "body": [
+    "Gross GST collections rose 24% in December 2026 to more than ₹2.16 lakh crore, from ₹1.75 lakh crore a year earlier, government data released on Friday showed, The Tribune reported. Domestic collections rose 17.9% to ₹1.44 trillion, while GST on imports jumped 38.3% to ₹71,887 crore. Net collections after refunds were ₹1.75 lakh crore, up 19.9%.",
+    "Refunds rose 44.2% to ₹41,795 crore, taking 19.3% of gross collections against 16.6% a year earlier. December's figures largely reflect November's domestic transactions. Ikesh Nagpal of AKM Global attributed part of the growth to higher taxable prices and a low base, since domestic collections grew only 1.2% in December 2025."
+   ],
+   "points": [
+    "Gross GST over ₹2.16 lakh crore",
+    "Imports up 38.3%",
+    "Refunds up 44.2%"
+   ],
+   "source": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/business/gst-revenue-rises-24-to-over-2-16-lakh-crore"
+  },
+  {
+   "id": "business-markets-first-day",
+   "cat": "business",
+   "title": "A Flat First Day",
+   "headline": "Sensex and Nifty recover from early losses to end the first trading session of 2027 almost flat",
+   "sub": "Auto and FMCG stocks gained while PSU banks and metals slipped, with Brent crude near $90",
+   "dek": "Markets open the year on a cautious note",
+   "body": [
+    "Indian shares clawed back most of their early losses on January 1 to end the first trading day of 2027 nearly unchanged, ANI reported. The Sensex closed at 82,154.09, down 95.10 points or 0.12%, and the Nifty 50 at 25,275.50, down 34.40 points or 0.14%. Both had opened sharply lower amid geopolitical worries and elevated crude prices.",
+    "Nifty Auto rose 0.6% and Nifty FMCG 0.5%, while Nifty PSU Bank fell 0.8%, Nifty Metal 0.7% and Nifty IT 0.4%. Brent crude was around $90.15 a barrel and the rupee near 93.65 to the dollar. Vikram Kasat of PL Capital said crude, geopolitics, currency stability and institutional flows would set the market's direction."
+   ],
+   "points": [
+    "Sensex 82,154.09, down 0.12%",
+    "Nifty 25,275.50, down 0.14%",
+    "Brent about $90.15"
+   ],
+   "source": "Public TV English (ANI)",
+   "url": "https://english.publictv.in/sensex-nifty-erase-opening-losses-end-flat-on-first-trading-day-of-2027-amid-geopolitical-concerns-elevated-crude/"
+  },
+  {
+   "id": "business-pv-sales-2026",
+   "cat": "business",
+   "title": "Five Million Cars",
+   "headline": "India's passenger vehicle dispatches cross 5 million in 2026, though December slips on a fall at Maruti",
+   "sub": "A fire at a supplier hit Maruti's output, while Mahindra rose 23% and Hyundai 8.6% in December",
+   "dek": "A record year for cars ends with a stumble",
+   "body": [
+    "Domestic passenger vehicle dispatches crossed 50 lakh units in 2026, PTI reported. Maruti Suzuki's Partho Banerjee estimated the total at 53.5 lakh, up about 18% from 45.05 lakh in 2025, crediting GST 2.0, income tax changes and a lower repo rate. December dispatches were estimated at about 3.9 lakh, slightly below 4.04 lakh a year earlier.",
+    "Maruti's domestic dispatches fell 27.5% to nearly 1.30 lakh units in December after a fire at a component supplier hit production, though its 2026 sales were a record 27,43,338. Mahindra & Mahindra's domestic sales rose 23% to 62,612 units and Hyundai's 8.6% to 46,084, while JSW MG Motor grew 54% to 10,028."
+   ],
+   "points": [
+    "2026 dispatches above 50 lakh",
+    "Maruti down 27.5% in December",
+    "Mahindra up 23%"
+   ],
+   "source": "Deccan Herald (PTI)",
+   "url": "https://www.deccanherald.com/business/indias-passenger-vehicle-dispatches-cross-5-million-mark-in-2026-december-sales-decline-4274354"
+  },
+  {
+   "id": "tech-upi-december-record",
+   "cat": "tech",
+   "title": "UPI's Record December",
+   "headline": "UPI handles a record 25.85 billion transactions in December, worth ₹32.37 lakh crore, NPCI data show",
+   "sub": "Volumes rose 20% from a year earlier, averaging 834 million payments a day",
+   "dek": "India's payment rail keeps setting new marks",
+   "body": [
+    "The Unified Payments Interface processed a record 25.85 billion transactions in December 2026, up 20% from a year earlier, according to NPCI data reported by Millennium Post. Their value rose 16% to ₹32.37 lakh crore. Daily averages reached 834 million transactions and ₹1.04 lakh crore, topping October's previous monthly high of 25.47 billion transactions.",
+    "November saw 24.72 billion transactions worth ₹31.13 lakh crore. FASTag transactions rose 12% to 496 million, worth ₹8,451 crore, while AePS volumes fell 4% to 92 million. The Finance Ministry says UPI, launched in August 2016, now makes up 84% of India's digital payments by volume and operates in 11 countries."
+   ],
+   "points": [
+    "25.85 billion transactions",
+    "₹32.37 lakh crore, up 16%",
+    "834 million a day"
+   ],
+   "source": "Millennium Post",
+   "url": "https://www.millenniumpost.in/business/upi-transactions-hit-record-2585-billion-in-dec-total-value-rises-16-to-rs-3237-lakh-crore-npci-689175"
+  },
+  {
+   "id": "tech-california-ai-laws",
+   "cat": "tech",
+   "title": "California's New Rules",
+   "headline": "California laws on addictive feeds, AI chatbots and AI-generated ad performers take effect with the new year",
+   "sub": "Several face tech-industry lawsuits, including a ban on infinite scroll and autoplay for users under 16",
+   "dek": "The biggest US tech state tightens rules for kids and bots",
+   "body": [
+    "A batch of California laws on social media and artificial intelligence takes effect on January 1, among more than 1,000 new state laws, ABC7 reported. SB 976 requires parental consent before minors are shown addictive feeds, AB 1709 bars infinite scroll, autoplay and algorithmic recommendations for users under 16, and AB 56 adds mental-health warning labels for under-18s.",
+    "On AI, SB 1119 restricts what companion chatbots aimed at minors may say, SB 867 bars toys with companion chatbots for children under 16, and AB 1609 makes large businesses disclose when customers are talking to a bot. SB 1050 requires ads with AI-generated performers to say so. Meta, Google and TikTok have sued to block AB 1709, and NetChoice is challenging AB 56."
+   ],
+   "points": [
+    "Limits on addictive feeds",
+    "Chatbot rules for minors",
+    "Lawsuits pending"
+   ],
+   "source": "ABC7 Los Angeles",
+   "url": "https://abc7.com/post/new-california-laws-take-aim-social-media-addiction-ai-use-ticket-sales-workers-bathroom/20133671/"
+  },
+  {
+   "id": "science-quadrantids-peak",
+   "cat": "science",
+   "title": "Shooting Stars Ahead",
+   "headline": "The Quadrantid meteor shower, the year's first major display, peaks early on January 4 under dark skies",
+   "sub": "The peak is predicted for 03:30 UTC, about 9 am IST, and can briefly exceed 100 meteors an hour",
+   "dek": "A brief, bright show for early risers",
+   "body": [
+    "The Quadrantids, the first major meteor shower of 2027, are predicted to peak at 03:30 UTC on January 4, or about 9 am IST, according to EarthSky, citing the American Meteor Society and the International Meteor Organization. The timing could shift by several hours. Under dark skies with the radiant high, the shower can briefly produce more than 100 meteors an hour.",
+    "The peak is narrow, lasting only a few hours, and the best viewing is before dawn, when the radiant near the Big Dipper and the bright star Arcturus stands highest in the north-northeast. A waning crescent moon should not interfere, with new moon on January 7. The shower's chief parent is asteroid 2003 EH1, thought to be a dormant comet."
+   ],
+   "points": [
+    "Peak 03:30 UTC, January 4",
+    "Up to 100+ meteors an hour",
+    "Best seen before dawn"
+   ],
+   "source": "EarthSky",
+   "url": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/"
+  },
+  {
+   "id": "science-mars-salt-life",
+   "cat": "science",
+   "title": "Life Under the Salt",
+   "headline": "Microbes on Mars could survive a millimetre or two beneath salt crusts, two scientists argue in a new paper",
+   "sub": "The PNAS Nexus perspective suggests such life might be active for fewer than 100 hours per Martian year",
+   "dek": "Where to look if anything still lives on the red planet",
+   "body": [
+    "Any present-day life on Mars might shelter 1 to 2 millimetres below a salt crust, which would shield it while letting some light through, Dirk Schulze-Makuch and Kai Waldemar Finster argue in a Perspective in PNAS Nexus, ScienceDaily reported. Such a microbe might be active for fewer than 100 hours per Martian year and dormant the rest of the time.",
+    "Surface temperatures range from minus 150°C to 25°C, liquid water is very rare and radiation is intense. The authors set out five survival strategies, from living underground to tolerating perchlorate brines, and say life would likely need several at once; no known Earth microbe has all of them. They suggest future missions target salt deposits, lava tubes and the deep subsurface."
+   ],
+   "points": [
+    "1-2 mm beneath salt crusts",
+    "Active under 100 hours a year",
+    "A theoretical perspective"
+   ],
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
+  },
+  {
+   "id": "health-dementia-risk-years",
+   "cat": "health",
+   "title": "Thirteen More Years",
+   "headline": "Adults free of midlife high blood pressure, diabetes and smoking had nearly 13 more dementia-free years",
+   "sub": "A US study of 12,409 adults followed for about 26 years found 30.1 versus 17.5 dementia-free years",
+   "dek": "Heart health in midlife, brain health later",
+   "body": [
+    "Adults who had none of three vascular risk factors in midlife, namely high blood pressure, diabetes and smoking, lived an average of 30.1 years free of dementia after entering a study, against 17.5 years for those with all three, researchers report in Neurology Open Access. The study, led by Jiaqi Hu, followed 12,409 adults with an average age of 56 for about 26 years.",
+    "During follow-up, 3,008 participants developed dementia and 5,238 died without it. Among those with all three risk factors, women had 18.1 dementia-free years and men 16.6. The authors note the risk factors were measured only once and that the study shows an association, not proof that avoiding them delays dementia. It was funded by the NIH and China's National Natural Science Foundation."
+   ],
+   "points": [
+    "12,409 adults, 26-year follow-up",
+    "30.1 vs 17.5 dementia-free years",
+    "Association, not proof"
+   ],
+   "source": "ScienceDaily (American Academy of Neurology)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075928.htm"
+  },
+  {
+   "id": "health-ayushman-50-crore",
+   "cat": "health",
+   "title": "Ayushman at 50 Crore",
+   "headline": "Ayushman cards cross 50 crore as PM-JAY covers 15.14 crore families, a government year-end factsheet says",
+   "sub": "West Bengal joined the scheme in 2026, and more than 1 crore HPV vaccine doses were given to girls",
+   "dek": "The government's account of a year in public health",
+   "body": [
+    "More than 50 crore Ayushman cards have been issued under the Ayushman Bharat PM-JAY health insurance scheme, which covers 15.14 crore families, according to a government year-end factsheet released on Friday, IANS reported. The scheme offers cashless hospital care of up to ₹5 lakh a year at 39,790 empanelled hospitals. West Bengal joined in 2026, and half the cards went to women.",
+    "Under Ayushman Vay Vandana for people aged 70 and over, 1.41 crore cards had been issued by November. More than 1 crore HPV vaccine doses were given to 14-year-old girls in under nine months, and full immunisation coverage was 98% from April to October. The factsheet also cited the WHO Global TB Report 2026, which estimates TB deaths down 38% since 2015."
+   ],
+   "points": [
+    "50 crore+ Ayushman cards",
+    "15.14 crore families covered",
+    "1 crore+ HPV doses"
+   ],
+   "source": "SocialNews.XYZ (IANS)",
+   "url": "https://www.socialnews.xyz/2027/01/01/indias-expansion-of-healthcare-coverage-wins-global-praise-ayushman-cards-cross-50-crore-milestone/"
+  },
+  {
+   "id": "sports-notre-dame-cotton-bowl",
+   "cat": "sports",
+   "title": "Irish Into the Semis",
+   "headline": "Notre Dame beats Iowa 34-21 in the Cotton Bowl to reach the College Football Playoff semi-finals",
+   "sub": "CJ Carr threw for 311 yards and three touchdowns, and unbeaten Utah awaits on January 15",
+   "dek": "A second-half surge in Arlington",
+   "body": [
+    "Third seed Notre Dame beat No. 11 Iowa 34-21 in a College Football Playoff quarter-final at the Cotton Bowl in Arlington, Texas, on January 1, in front of 80,928 fans. Quarterback CJ Carr completed 29 of 37 passes for 311 yards and three touchdowns, with one interception, and was named offensive player of the game.",
+    "Iowa linebacker Cam Buffington forced two turnovers, and his 27-yard interception return tied the game at 21 in the third quarter. Notre Dame answered with a 13-play, 56-yard drive finished by Elijah Burress's 4-yard touchdown catch, and Spencer Porath added two fourth-quarter field goals. Notre Dame, now 12-1, meets second seed Utah, 14-0, in the Sugar Bowl semi-final on January 15."
+   ],
+   "points": [
+    "Notre Dame 34, Iowa 21",
+    "Carr: 311 yards, 3 TDs",
+    "Utah next, January 15"
+   ],
+   "source": "College Football Playoff",
+   "url": "https://collegefootballplayoff.com/sports/2027/1/1/QF-cotton-recap"
+  },
+  {
+   "id": "sports-leeds-everton",
+   "cat": "sports",
+   "title": "Leeds Strike Early",
+   "headline": "Leeds beat Everton 3-1 at Elland Road as Okafor, Longstaff and Calvert-Lewin score in the first half",
+   "sub": "It was the only Premier League game on New Year's Day; Charly Alcaraz replied for Everton",
+   "dek": "A first-half blitz settles a lone holiday fixture",
+   "body": [
+    "Leeds United beat Everton 3-1 at Elland Road on January 1, according to theScore's match record. Noah Okafor opened the scoring in the ninth minute, Sean Longstaff added a second in the 24th and Dominic Calvert-Lewin made it 3-0 in first-half stoppage time, leaving Everton with a mountain to climb after the break.",
+    "Charly Alcaraz pulled one back for Everton in the 80th minute, but Leeds held on. Everton had three players booked, Mykolenko early in the second half and Armstrong and Garner late on, and there were no red cards. With 14 clubs having played on December 30, it was the only Premier League fixture of New Year's Day."
+   ],
+   "points": [
+    "Leeds 3, Everton 1",
+    "Three first-half goals",
+    "Only PL game on January 1"
+   ],
+   "source": "theScore",
+   "url": "https://www.thescore.com/epl/event/98448"
+  },
+  {
+   "id": "sports-india-zimbabwe-odis",
+   "cat": "sports",
+   "title": "Zimbabwe Come Calling",
+   "headline": "Zimbabwe play their first bilateral ODI series in India since 2002, opening at Eden Gardens on Sunday",
+   "sub": "Shreyas Iyer leads India in the three-match series, and Rohit Sharma is set for his 300th ODI in Kolkata",
+   "dek": "A long-awaited tour begins in Kolkata",
+   "body": [
+    "Zimbabwe will play India in a three-match ODI series beginning at Eden Gardens, Kolkata, on Sunday, January 3, their first bilateral ODI tour of India since 2002, the Free Press Journal reported. The second match is in Hyderabad on January 6 and the third in Mumbai on January 9. Shreyas Iyer captains India and Sikandar Raza leads Zimbabwe.",
+    "Rohit Sharma is set to play his 300th ODI in the opener. Zimbabwe's last ODI in India was in Guwahati on March 19, 2002, when Sourav Ganguly's side beat them by 101 runs. The visitors' squad includes Blessing Muzarabani, Brad Evans, Ryan Burl and Brendan Taylor."
+   ],
+   "points": [
+    "First bilateral tour since 2002",
+    "Opener at Eden Gardens Jan 3",
+    "Rohit's 300th ODI"
+   ],
+   "source": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/sports/zimbabwe-return-to-india-for-bilateral-series-after-nearly-25-years-eden-gardens-to-host-opening-odi-on-january-3"
+  },
+  {
+   "id": "sports-boro-hit-seven",
+   "cat": "sports",
+   "title": "Boro Hit Seven",
+   "headline": "Middlesbrough thrash Preston 7-1 to go six points clear at the top of the Championship",
+   "sub": "Stoke lost 1-0 at West Brom, while West Ham won 2-1 at Bristol City on New Year's Day",
+   "dek": "A New Year's Day rout on Teesside",
+   "body": [
+    "Middlesbrough beat Preston North End 7-1 on January 1 to open a six-point lead at the top of the Championship, Dave reported. Aidan Morris and Amario Cozier-Duberry scored twice each, with Tommy Conway, Sam Byram and Kyle Joseph also on target, while Preston's only goal was an Alfie Jones own goal. Boro began the day three points ahead of Stoke.",
+    "Stoke then lost 1-0 at West Brom. West Ham won 2-1 at Bristol City through Valentín Castellanos and Mohamadou Kanté, stretching their unbeaten league run to five, while Bristol City have gone 11 games without a win and Aaron Ramsey lost his first game in charge. Southampton beat Cardiff 2-1 with two goals from Ryan Manning."
+   ],
+   "points": [
+    "Middlesbrough 7, Preston 1",
+    "Six points clear at the top",
+    "West Ham unbeaten in five"
+   ],
+   "source": "Dave",
+   "url": "https://dave.sport/news/championship-results-new-years-day-2027/"
+  },
+  {
+   "id": "culture-public-domain-2027",
+   "cat": "culture",
+   "title": "Free to All: 1931",
+   "headline": "Dracula, Frankenstein and City Lights enter the US public domain as a new year frees a vintage class of work",
+   "sub": "Books by Faulkner, Woolf and Pearl S. Buck, and songs such as As Time Goes By, are also now free to use",
+   "dek": "A vintage year of film and song now belongs to everyone",
+   "body": [
+    "A new class of creative works entered the US public domain on January 1, according to a list compiled by Duke University's Center for the Study of the Public Domain and reported by KSL. Under US law, books, films, art and sheet music are protected for 95 years. This year's films include Dracula, Frankenstein, City Lights, M and The Public Enemy.",
+    "Books joining them include William Faulkner's Sanctuary, Virginia Woolf's The Waves, Pearl S. Buck's The Good Earth, Dashiell Hammett's The Glass Key and The Joy of Cooking. Songs include As Time Goes By, Mood Indigo, All of Me and Minnie the Moocher. Salvador Dalí's The Persistence of Memory and Dr Seuss's first two published works are also on the list."
+   ],
+   "points": [
+    "Dracula and Frankenstein free",
+    "The Waves, The Good Earth too",
+    "95-year US copyright term"
+   ],
+   "source": "KSL",
+   "url": "https://www.ksl.com/article/51655253/these-notable-works-are-entering-the-public-domain-in-2027"
+  },
+  {
+   "id": "culture-vienna-new-year-concert",
+   "cat": "culture",
+   "title": "Waltzes for Josef",
+   "headline": "Tugan Sokhiev leads the Vienna Philharmonic's New Year's Concert, marking Josef Strauss's 200th birthday",
+   "sub": "The 18-work programme included four pieces never before played at the concert, one by Cécile Chaminade",
+   "dek": "Vienna greets the year in three-quarter time",
+   "body": [
+    "The Vienna Philharmonic's New Year's Concert at the Musikverein on January 1 was led by Tugan Sokhiev, with the 200th birthday of the composer Josef Strauss as its central theme, according to the programme published by Vienna.at. The concert, starting at about 11:15 am local time, featured 18 numbered works in two halves, several of them by Josef Strauss.",
+    "Four works were new to the concert's history: Eduard Strauss's Saat und Ernte, Philipp Fahrbach Jr.'s Storchschnäbel, Johann Strauss's Sophien-Quadrille and Cécile Chaminade's Callirhoë. As tradition dictates, the programme closed with the encores, the Blue Danube waltz and the Radetzky March."
+   ],
+   "points": [
+    "Conducted by Tugan Sokhiev",
+    "Josef Strauss at 200",
+    "Four concert premieres"
+   ],
+   "source": "Vienna.at",
+   "url": "https://www.vienna.at/the-programme-for-the-2027-new-years-concert-in-vienna/11708699"
+  }
+ ],
+ "briefs": [
+  {
+   "cat": "world",
+   "text": "Britain has temporarily withdrawn its diplomatic staff from Iran as a precaution; its embassy is now operating remotely.",
+   "url": "https://www.cp24.com/news/world/2027/01/02/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
+  },
+  {
+   "cat": "world",
+   "text": "Iranian state media reported blasts in Mashhad and Isfahan; the IDF says the strikes aim to stop Iran rebuilding its nuclear programme.",
+   "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"
+  },
+  {
+   "cat": "world",
+   "text": "Israeli strikes in Gaza killed at least 18 people, including seven members of one family in Gaza City, health officials said.",
+   "url": "https://www.cp24.com/news/world/2027/01/02/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
+  },
+  {
+   "cat": "india",
+   "text": "Karnataka Deputy CM DK Shivakumar said the state received ₹2,652 crore in drought relief against ₹22,400 crore sought for 226 taluks.",
+   "url": "https://www.outlookindia.com/national/breaking-news-india-live-updates-jammu-and-kashmir-avalanche-gurez-new-year-2027-wishes-imd-up-election-delimitation-commission-jan-1"
+  },
+  {
+   "cat": "india",
+   "text": "Srinagar Police banned vehicles, cycling, skating and other activity on the frozen Dal Lake.",
+   "url": "https://www.outlookindia.com/national/breaking-news-india-live-updates-jammu-and-kashmir-avalanche-gurez-new-year-2027-wishes-imd-up-election-delimitation-commission-jan-1"
+  },
+  {
+   "cat": "business",
+   "text": "Gold traded at about ₹1.24 lakh per 10 grams and silver near ₹1.5 lakh per kg on the first trading day of 2027.",
+   "url": "https://english.publictv.in/sensex-nifty-erase-opening-losses-end-flat-on-first-trading-day-of-2027-amid-geopolitical-concerns-elevated-crude/"
+  },
+  {
+   "cat": "tech",
+   "text": "Microsoft AI chief Mustafa Suleyman predicts more than 100,000 humanoid robots will ship in 2027, mostly from China.",
+   "url": "https://www.euronews.com/2027/01/01/from-job-losses-to-humanoid-robots-seven-things-experts-predict-for-ai-in-2027"
+  },
+  {
+   "cat": "sports",
+   "text": "Shubman Gill and KL Rahul skip the Zimbabwe ODIs to join a red-ball camp in Bengaluru from January 5 to 10 before the Australia Tests.",
+   "url": "https://www.cricketnews.com/en/cricket/news/india-squad-zimbabwe-odi-series-2027-team-lists-ind-vs-zim/1ccc528d85f17c8af035d639"
+  }
+ ]
+}
